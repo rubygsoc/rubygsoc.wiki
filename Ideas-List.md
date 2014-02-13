@@ -14,7 +14,7 @@ A partial implementation of [The Update Framework](http://theupdateframework.com
 
 ### Bundler
 
-...
+TBD
 
 ### OpenSSL
 
