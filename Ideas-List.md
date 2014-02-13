@@ -28,7 +28,7 @@ The default ciphersuite and other TLS configuration parameters for OpenSSL are n
 
 ### Sidekiq
 
-- Worker Metrics - Collect runtime metrics per worker type for historical performance tracking
+- Job Metrics - Collect runtime metrics per job type for historical performance tracking
 - Cron Jobs - implement a scheduling system which triggers jobs based on a cron schedule
 
 ### Adhearsion
