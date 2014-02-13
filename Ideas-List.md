@@ -14,7 +14,13 @@ Below is a list of ideas for improving Ruby during Google Summer of Code 2014:
 
 ### OpenSSL
 
-...
+#### Extract OpenSSL into a Gem
+
+This work would involve extracting OpenSSL from the MRI standard library and packaging it into a Gem. Optionally it could involve integrating the jruby-openssl gem and placing both under a single shared test suite.
+
+#### Hardening Work
+
+The default ciphersuite and other TLS configuration parameters for OpenSSL are not as good as they could be. This work would involve choosing better defaults for OpenSSL out-of-the-box.
 
 ### Krypt
 
