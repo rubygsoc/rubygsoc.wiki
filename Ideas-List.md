@@ -33,7 +33,7 @@ The default ciphersuite and other TLS configuration parameters for OpenSSL are n
 
 ### Adhearsion
 
-...
+http://adhearsion.com/gsoc
 
 ### Celluloid
 
