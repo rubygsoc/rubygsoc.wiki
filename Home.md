@@ -2,4 +2,4 @@ Welcome to the Wiki for the Ruby Google Summer of Code 2014 project! Ruby has ap
 
 For more information check out:
 
-* [Ideas List]: A list of potential GSoC projects for various Ruby applications and libraries
+* [[Ideas List]]: A list of potential GSoC projects for various Ruby applications and libraries
