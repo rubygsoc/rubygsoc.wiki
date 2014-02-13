@@ -1,25 +1,25 @@
 Below is a list of ideas for improving Ruby during Google Summer of Code 2014:
 
-## RubyGems
+### RubyGems
 
 ...
 
-## Bundler
+### Bundler
 
 ...
 
-## OpenSSL
+### OpenSSL
 
 ...
 
-## Krypt
+### Krypt
 
 ...
 
-## Sidekiq
+### Sidekiq
 
 ...
 
-## Adhearsion
+### Adhearsion
 
 ...
