@@ -2,7 +2,9 @@ Below is a list of ideas for improving Ruby during Google Summer of Code 2014:
 
 ### MRI
 
-...
+#### New C Extension API
+
+Prototype a C extension API which isn't tied to MRI internals and works better on Ruby VMs that utilize copying garbage collectors. Possible directions could include creating a minimal, "blessed" subset of the existing C extension API, or design a completely new C extension API from scratch which reflects Ruby's modern-day needs. The goal would be to produce a proof-of-concept implementation that works with at least MRI.
 
 ### RubyGems
 
