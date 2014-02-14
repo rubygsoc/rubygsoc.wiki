@@ -47,7 +47,7 @@ Create an API for TLS clients and servers which abstractly supports multiple bac
 - Job Metrics - Collect runtime metrics per job type for historical performance tracking
 - Cron Jobs - implement a scheduling system which triggers jobs based on a cron schedule
 
-### Adhearsion
+## Adhearsion
 
 See the Adhearsion GSoC page: http://adhearsion.com/gsoc
 
