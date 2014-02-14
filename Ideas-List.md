@@ -1,18 +1,18 @@
 Below is a list of ideas for improving Ruby during Google Summer of Code 2014:
 
-### MRI
+## MRI
 
 #### New C Extension API
 
 Prototype a C extension API which isn't tied to MRI internals and works better on Ruby VMs that utilize copying garbage collectors. Possible directions could include creating a minimal, "blessed" subset of the existing C extension API, or design a completely new C extension API from scratch which reflects Ruby's modern-day needs. The goal would be to produce a proof-of-concept implementation that works with at least MRI.
 
-### RubyGems
+## RubyGems
 
 #### Support The Update Framework with RubyGems
 
 A partial implementation of [The Update Framework](http://theupdateframework.com/) for RubyGems exists for both [RubyGems](https://github.com/square/rubygems/tree/tuf) and [RubyGems.org/Gemcutter](https://github.com/square/rubygems.org/tree/tuf). The goal of this project is to finish up the implementation and get it into a state where it could be deployed for the entire RubyGems ecosystem.
 
-### Bundler
+## Bundler
 
 #### Add support for The Update Framework to Bundler and the new index format
 
@@ -26,7 +26,7 @@ Bundler tries to support multiple platforms (Java, Windows, Unix) and multiple i
 
 Rubygems.org recently removed their download count analytics because they were too big of a maintenance burden for volunteers. A recent release of Bundler includes analytics information in requests to the server, but the server doesn't do anything with it. By capturing that information, it would be possible to build a public dashboard of the Ruby ecosystem, including Ruby version usage, Ruby platform and interpreter popularity, Gemfile sizes, and the popularity of individual gems. The Bundler team has already partnered with Heroku and Librato for the infrastructure needed for this project, it just needs to be implemented.
 
-### OpenSSL
+## OpenSSL
 
 #### Extract OpenSSL into a Gem
 
@@ -36,13 +36,13 @@ This work would involve extracting OpenSSL from the MRI standard library and pac
 
 The default ciphersuite and other TLS configuration parameters for OpenSSL are not as good as they could be. This work would involve choosing better defaults for OpenSSL out-of-the-box.
 
-### Krypt
+## Krypt
 
 #### Abstract TLS API
 
 Create an API for TLS clients and servers which abstractly supports multiple backend providers and isn't tied specifically to OpenSSL. At a minimum the project should provide a TLS implementation which works with Krypt's OpenSSL FFI backend. Ideally it should support one additional backend TLS provider to prove out whether the abstract API is leaky or solid.
 
-### Sidekiq
+## Sidekiq
 
 - Job Metrics - Collect runtime metrics per job type for historical performance tracking
 - Cron Jobs - implement a scheduling system which triggers jobs based on a cron schedule
@@ -51,7 +51,7 @@ Create an API for TLS clients and servers which abstractly supports multiple bac
 
 See the Adhearsion GSoC page: http://adhearsion.com/gsoc
 
-### Celluloid
+## Celluloid
 
 #### Celluloid "Turbo Mode" for JRuby
 
