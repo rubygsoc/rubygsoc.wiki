@@ -1,4 +1,4 @@
-Below is a list of ideas for improving Ruby during Google Summer of Code 2014:
+Below is a list of ideas for improving Ruby during Google Summer of Code 2015:
 
 ## MRI
 
