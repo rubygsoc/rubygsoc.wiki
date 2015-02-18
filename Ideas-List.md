@@ -8,7 +8,7 @@ Prototype a C extension API which isn't tied to MRI internals and works better o
 
 ## JRuby
 
-JRuby has been a toplevel GSoC organization in years past, but in 2014 their application was rejected. JRuby is again applying to be a toplevel GSoC organization, but in the event they're rejected again, they could still participate in GSoC under the toplevel Ruby organization if it's accepted instead.
+JRuby has been a toplevel GSoC organization in years past, but in 2014 their application was rejected. JRuby is again applying to be a toplevel GSoC organization in 2015, but in the event they're rejected again, they could still participate in GSoC under the toplevel Ruby organization if it's accepted instead.
 
 ## RubyGems
 
