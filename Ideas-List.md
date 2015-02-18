@@ -46,8 +46,11 @@ Create an API for TLS clients and servers which abstractly supports multiple bac
 
 ## Sidekiq
 
-- Job Metrics - Collect runtime metrics per job type for historical performance tracking
-- Cron Jobs - implement a scheduling system which triggers jobs based on a cron schedule
+[Sidekiq](http://sidekiq.org) is a full-featured background job framework for Ruby.
+
+### Historical Job Metrics
+
+Sidekiq provides basic runtime metrics around jobs but you can do better!  Create a data model in Redis and a Web UI visualizing job execution and performance over time.
 
 ## Adhearsion
 
