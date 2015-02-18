@@ -34,11 +34,7 @@ Rubygems.org recently removed their download count analytics because they were t
 
 #### Extract OpenSSL into a Gem
 
-This work would involve extracting OpenSSL from the MRI standard library and packaging it into a Gem. Optionally it could involve integrating the jruby-openssl gem and placing both under a single shared test suite.
-
-#### Hardening Work
-
-The default ciphersuite and other TLS configuration parameters for OpenSSL are not as good as they could be. This work would involve choosing better defaults for OpenSSL out-of-the-box.
+This work would involve extracting OpenSSL from the MRI standard library and packaging it into a Gem. Optionally it could involve integrating the jruby-openssl gem and placing both under a single shared test suite. Some of this work has been done already in the [Ruby OpenSSL project](https://github.com/ruby/openssl) but a great deal remains to be done to ensure this is a real-world replacement for OpenSSL as it exists in the standard library today.
 
 ## Krypt
 
