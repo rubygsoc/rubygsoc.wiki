@@ -6,6 +6,8 @@ Below is a list of ideas for improving Ruby during Google Summer of Code 2015:
 
 Prototype a C extension API which isn't tied to MRI internals and works better on Ruby VMs that utilize copying garbage collectors. Possible directions could include creating a minimal, "blessed" subset of the existing C extension API, or design a completely new C extension API from scratch which reflects Ruby's modern-day needs. The goal would be to produce a proof-of-concept implementation that works with at least MRI.
 
+Note that this would help much more than MRI, since a good C API could more easily be supported by alternative Ruby implementations.
+
 ## JRuby
 
 JRuby has been a toplevel GSoC mentoring organization in years past, but in 2014 their application was rejected. JRuby is again applying to be a toplevel GSoC organization in 2015, but in the event they're rejected again, they could still participate in GSoC under the toplevel Ruby organization if it's accepted instead.
