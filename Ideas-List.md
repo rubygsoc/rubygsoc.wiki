@@ -11,7 +11,7 @@ Develop a new locking model for MRI that splits the "GVL" (Global VM Lock, AKA G
 This is a challenging task which first involves mapping out which subsystems of MRI need separate locks and also potentially formalizing the Ruby Memory Model at a more abstract level. If successful, such a project would allow more than one MRI thread to run in parallel at a given time.
 
 * **Prerequisites**: Experience with multi-threaded programming, understanding of concurrent memory usage patterns
-* **Programming areas include**: C, concurrency, multi-threaded programming
+* **Programming areas include**: C, concurrency, multi-threaded programming. Familiarity with Ruby definitely helpful
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
 
