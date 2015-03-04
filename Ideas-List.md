@@ -11,7 +11,16 @@ Develop a new locking model for MRI that splits the "GVL" (Global VM Lock, AKA G
 This is a challenging task which first involves mapping out which subsystems of MRI need separate locks and also potentially formalizing the Ruby Memory Model at a more abstract level. If successful, such a project would allow more than one MRI thread to run in parallel at a given time.
 
 * **Prerequisites**: Experience with multi-threaded programming, understanding of concurrent memory usage patterns
-* **Programming areas include**: C, concurrency, multi-threaded programming. Familiarity with Ruby definitely helpful
+* **Programming areas include**: C, concurrency, multi-threaded programming. Ruby knowledge helpful
+* **Estimated difficulty level**: Difficult
+* **Potential mentors**: ???
+
+#### JIT Compiler
+
+MRI executes Ruby via an interpreted stack-machine bytecode language known as YARV (Yet Another Ruby VM) bytecode. The execution of this bytecode could be improved by a mixed-mode execution strategy which looks for frequently executed code and JITs the corresponding YARF bytecode to architecture-dependent machine language.
+
+* **Prerequisites**: C, familiarity with stack machines and compilers. Ruby knowledge helpful
+* **Programming areas include**: Compiler design
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
 
