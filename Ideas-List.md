@@ -1,6 +1,19 @@
 Below is a list of ideas for improving Ruby during Google Summer of Code 2015:
 
-## MRI
+## MRI (Matz Ruby Interpreter)
+
+MRI is the most commonly used Ruby interpreter and is also often referred to as "CRuby". As the de-facto Ruby implementation, MRI sets the standard for what "Ruby" as a language actually is. Changes to MRI effectively represent changes to the Ruby language itself.
+
+#### Fine-grained locking (a.k.a. removing the MRI global lock)
+
+Develop a new locking model for MRI that splits the "GVL" (Global VM Lock, AKA Global Interpreter Lock or GIL) into finer-grained locks for different subsystems of the VM.
+
+This is a challenging task which first involves mapping out which subsystems of MRI need separate locks and also potentially formalizing the Ruby Memory Model at a more abstract level. If successful, such a project would allow more than one MRI thread to run in parallel at a given time.
+
+* **Prerequisites**: Experience with multi-threaded programming, understanding of concurrent memory usage patterns
+* **Programming areas include**: C, concurrency, multi-threaded programming
+* **Estimated difficulty level**: Difficult
+* **Potential mentors**: ???
 
 #### New C Extension API
 
