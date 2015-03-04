@@ -17,7 +17,7 @@ This is a challenging task which first involves mapping out which subsystems of 
 
 #### JIT Compiler
 
-MRI executes Ruby via an interpreted stack-machine bytecode language known as YARV (Yet Another Ruby VM) bytecode. The execution of this bytecode could be improved by a mixed-mode execution strategy which looks for frequently executed code and JITs the corresponding YARF bytecode to architecture-dependent machine language.
+MRI executes Ruby via an interpreted stack-machine bytecode language known as YARV (Yet Another Ruby VM) bytecode. The execution of this bytecode could be improved by a mixed-mode execution strategy which looks for frequently executed code and JITs the corresponding YARV bytecode to architecture-dependent machine language.
 
 * **Prerequisites**: C, familiarity with stack machines and compilers. Ruby knowledge helpful
 * **Programming areas include**: Compiler design
