@@ -97,7 +97,7 @@ Building on the [above TUF project for Rubygems and Rubygems.org](#RubyGems), ad
 * **Prerequisites**: Familiarity with Rubygems
 * **Programming skills needed**: Competence in Ruby
 * **Estimated difficulty level**: hard
-* **Potential mentors**: @indirect, @bascule
+* **Potential mentors**: @indirect, @bascule, @JustinCappos, @vladimir-v-diaz
 
 #### Bundler and gem metrics, statistics, and analytics
 
