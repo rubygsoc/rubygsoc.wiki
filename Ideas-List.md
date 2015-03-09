@@ -88,7 +88,7 @@ Working on this project would mean joining other Bundler team developers on a pr
 * **Prerequisites**: Familiarity with Ruby, Bundler, and Rubygems
 * **Programming areas include**: Ruby (competence or willingness to learn)
 * **Estimated difficulty level**: medium to hard
-* **Potential mentors**: @indirect
+* **Potential mentors**: @indirect, @amitdotagarwal
 
 #### Add support for The Update Framework to Bundler and the new index format
 
