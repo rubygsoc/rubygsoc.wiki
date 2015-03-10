@@ -24,6 +24,17 @@ MRI executes Ruby via an interpreted stack-machine bytecode language known as YA
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
 
+### Type System
+
+Prototype a type system for Ruby. At RubyConf 2015 Matz said he was interested in exploring potential type systems for Ruby. Matz proposed [soft typing](https://scholarship.rice.edu/handle/1911/16439), but said he was open to other type system ideas.
+
+This project is to prototype a Ruby type system. It could potentially use soft typing, or explore other ideas like the gradual typing/optional typing systems seen in languages like [Clojure core.typed](https://github.com/clojure/core.typed), [Typed Racket](http://docs.racket-lang.org/ts-guide/), [TypeScript](http://www.typescriptlang.org/), [Flow](http://flowtype.org/) and [Hack](http://hacklang.org/).
+
+* **Prerequisites**: Intimate familiarity with type systems, preferably some knowledge of a dynamic language which has retrofitted types in some way
+* **Programming areas include**: Type theory, compiler design
+* **Estimated difficulty level**: Difficult
+* **Potential mentors**: ???
+
 #### New C Extension API
 
 Prototype a C extension API which isn't tied to MRI internals and works better on Ruby VMs that utilize copying garbage collectors. Possible directions could include creating a minimal, "blessed" subset of the existing C extension API, or design a completely new C extension API from scratch which reflects Ruby's modern-day needs. The goal would be to produce a proof-of-concept implementation that works with at least MRI.
