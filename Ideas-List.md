@@ -31,6 +31,7 @@ Prototype a type system for Ruby. At RubyConf 2014 Matz said he was interested i
 This project is to prototype a Ruby type system. It could potentially use soft typing, or explore other ideas like the gradual typing/optional typing systems seen in languages like [Clojure core.typed](https://github.com/clojure/core.typed), [Typed Racket](http://docs.racket-lang.org/ts-guide/), [TypeScript](http://www.typescriptlang.org/), [Flow](http://flowtype.org/) and [Hack](http://hacklang.org/).
 
 * **Prerequisites**: Intimate familiarity with type systems, preferably some knowledge of a dynamic language which has retrofitted types in some way
+
 * **Programming areas include**: Type theory, compiler design
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
@@ -40,6 +41,17 @@ This project is to prototype a Ruby type system. It could potentially use soft t
 Prototype a C extension API which isn't tied to MRI internals and works better on Ruby VMs that utilize copying garbage collectors. Possible directions could include creating a minimal, "blessed" subset of the existing C extension API, or design a completely new C extension API from scratch which reflects Ruby's modern-day needs. The goal would be to produce a proof-of-concept implementation that works with at least MRI.
 
 Note that this would help much more than MRI, since a good C API could more easily be supported by alternative Ruby implementations.
+
+#### Cross-thread Fiber support
+
+MRI supports coroutines through "Fibers", a lightweight cooperative concurrency context. However, Fibers are presently bound to a single thread, and cannot be resumed in a different thread from the one they were created in. This prevents scheduling runnable Fibers in a thread pool ala similar primitives like goroutines.
+
+This project involves mapping out the semantic implications of resuming Fibers in a different thread from the one they're created in, paying attention to all of the potential problems e.g. holding a mutex while suspended, then making the corresponding changes to MRI. The resulting project should allow Fibers to be resumed between different Ruby threads in a way that is safe and won't corrupt memory.
+
+* **Prerequisites**: C, concurrency
+* **Programming areas include**: C, concurrency, multi-threaded programming. Ruby knowledge helpful
+* **Estimated difficulty level**: Difficult
+* **Potential mentors**: @bascule
 
 ## JRuby
 
