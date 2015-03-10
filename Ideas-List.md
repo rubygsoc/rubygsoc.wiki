@@ -22,7 +22,7 @@ MRI executes Ruby via an interpreted stack-machine bytecode language known as YA
 * **Prerequisites**: C, familiarity with stack machines and compilers. Ruby knowledge helpful
 * **Programming areas include**: Compiler design
 * **Estimated difficulty level**: Difficult
-* **Potential mentors**: ???
+* **Potential mentors**: @amitdotagarwal
 
 #### Type System
 
