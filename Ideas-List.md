@@ -24,7 +24,7 @@ MRI executes Ruby via an interpreted stack-machine bytecode language known as YA
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
 
-### Type System
+#### Type System
 
 Prototype a type system for Ruby. At RubyConf 2015 Matz said he was interested in exploring potential type systems for Ruby. Matz proposed [soft typing](https://scholarship.rice.edu/handle/1911/16439), but said he was open to other type system ideas.
 
