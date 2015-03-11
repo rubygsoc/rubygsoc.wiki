@@ -31,7 +31,6 @@ Prototype a type system for Ruby. At RubyConf 2014 Matz said he was interested i
 This project is to prototype a Ruby type system. It could potentially use soft typing, or explore other ideas like the gradual typing/optional typing systems seen in languages like [Clojure core.typed](https://github.com/clojure/core.typed), [Typed Racket](http://docs.racket-lang.org/ts-guide/), [TypeScript](http://www.typescriptlang.org/), [Flow](http://flowtype.org/), [Hack](http://hacklang.org/), and [Crystal](http://crystal-lang.org/).
 
 * **Prerequisites**: Intimate familiarity with type systems, preferably some knowledge of a dynamic language which has retrofitted types in some way
-
 * **Programming areas include**: Type theory, compiler design
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
