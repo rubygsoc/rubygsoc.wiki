@@ -90,7 +90,7 @@ As you can probably imagine, after a few years of this, there are several featur
 * **Prerequisites**: Familiarity with Ruby and Bundler
 * **Programming areas include**: Ruby (competence or willingness to learn)
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect
+* **Potential mentors**: @indirect, @andremedeiros
 
 #### Maintain a very popular and widely-used open source project
 
@@ -110,7 +110,7 @@ Working on this project would mean joining other Bundler team developers on a pr
 * **Prerequisites**: Familiarity with Ruby, Bundler, and Rubygems
 * **Programming areas include**: Ruby (competence or willingness to learn)
 * **Estimated difficulty level**: medium to hard
-* **Potential mentors**: @indirect, @amitdotagarwal
+* **Potential mentors**: @indirect, @amitdotagarwal, @andremedeiros
 
 #### Add support for The Update Framework to Bundler and the new index format
 
@@ -119,7 +119,7 @@ Building on the [above TUF project for Rubygems and Rubygems.org](#RubyGems), ad
 * **Prerequisites**: Familiarity with Rubygems
 * **Programming skills needed**: Competence in Ruby
 * **Estimated difficulty level**: hard
-* **Potential mentors**: @indirect, @bascule, @JustinCappos, @vladimir-v-diaz
+* **Potential mentors**: @indirect, @bascule, @JustinCappos, @vladimir-v-diaz, @andremedeiros
 
 #### Bundler and gem metrics, statistics, and analytics
 
