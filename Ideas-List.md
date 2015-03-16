@@ -17,6 +17,8 @@ This is a challenging task which first involves mapping out which subsystems of 
 
 #### JIT Compiler
 
+*NOTE: This project is unlikely to be accepted due to many concerns about its feasibility, extreme difficulty, and overlap with other projects underway in ruby-core. Please get in touch with the Ruby GSoC Google Group if you think you have interesting proposals for this, but understand they're likely to be rejected, especially if there isn't a skilled mentor available.*
+
 MRI executes Ruby via an interpreted stack-machine bytecode language known as YARV (Yet Another Ruby VM) bytecode. The execution of this bytecode could be improved by a mixed-mode execution strategy which looks for frequently executed code and JITs the corresponding YARV bytecode to architecture-dependent machine language.
 
 * **Prerequisites**: C, familiarity with stack machines and compilers. Ruby knowledge helpful
