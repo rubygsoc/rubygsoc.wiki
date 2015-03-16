@@ -15,7 +15,7 @@ Proposals should include plans for the summer, including a development timeline,
 Group Chat
 ==========
 
-Do we have a public group chat room for students and mentors?
+A lot of mentors and students hang out at the `#rubygsoc` channel on Bundler's Slack account. You can join in by [filling your email in on this page](https://bundler-slackin.herokuapp.com).
 
 Mailing List
 ============
