@@ -94,7 +94,7 @@ As you can probably imagine, after a few years of this, there are several featur
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, @andremedeiros
 
-#### Maintain a very popular and widely-used open source project
+#### Maintain Bundler: a very popular and widely-used open source project
 
 Once an open source project has taken off and become popular and widely used, writing code and implementing new features has to take a back seat to accepting bug reports, assisting users, and ensuring that contributed changes work together without causing problems for a different set of users. This project idea basically consists of the chance to participate in the ongoing work of maintaining and administrating an extremely popular open source project. It will include triaging bug reports, updating documentation, managing fixes and features across multiple release branches, releasing new versions, and communicating with the public. This project is most suitable for students interested in continuing to work in open source, either as a hobby or a job, as they continue in their career as a software developer.
 
