@@ -219,7 +219,7 @@ A dashboard of your entire Celluloid system, ala http://typesafe.com/products/co
 
 An implementation of the [circuit breaker pattern](http://en.wikipedia.org/wiki/Circuit_breaker_design_pattern) for Celluloid and DCell, inspired by Netflix's [Hystrix](https://github.com/Netflix/Hystrix) library. This could potentially integrate with a Typesafe-style console.
 
-#### Lattice sprint
+#### Lattice sprint ([@digitalextremist](https://github.com/digitalextremist))
 
 Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloid-based web framework, and example apps. Ideas should be taken from other actor-based web frameworks, including the Nitrogen framework on Erlang, and the Play/Spray frameworks on Scala. This could form the basis of, or be extracted from, the Celluloid console implementation.
 
