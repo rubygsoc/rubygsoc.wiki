@@ -1,5 +1,3 @@
-## Ideas for MRI (Matz Ruby Interpreter)
-
 MRI is the most commonly used Ruby interpreter and is also often referred to as "CRuby". As the de-facto Ruby implementation, MRI sets the standard for what "Ruby" as a language actually is. Changes to MRI effectively represent changes to the Ruby language itself.
 
 #### Fine-grained locking (a.k.a. removing the MRI global lock)
