@@ -14,10 +14,6 @@ A dashboard of your entire Celluloid system, ala http://typesafe.com/products/co
 
 An implementation of the [circuit breaker pattern](http://en.wikipedia.org/wiki/Circuit_breaker_design_pattern) for Celluloid and DCell, inspired by Netflix's [Hystrix](https://github.com/Netflix/Hystrix) library. This could potentially integrate with a Typesafe-style console.
 
-#### Lattice sprint ([@digitalextremist](https://github.com/digitalextremist))
-
-Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloid-based web framework, and example apps. Ideas should be taken from other actor-based web frameworks, including the Nitrogen framework on Erlang, and the Play/Spray frameworks on Scala. This could form the basis of, or be extracted from, the Celluloid console implementation.
-
 #### Actor Supervision ([@halorgium](https://github.com/halorgium))
 
 Take the combined ideas of Erlang and Akka towards a supervision model for Celluloid. 
@@ -36,19 +32,6 @@ In systems with complex interaction between Actors, it is possible for deadlocks
 
 Current state of the art is to send messages, loop to check and timeout or sleep and then check stuff. Would be great to provide asynchronous expectations kit, ala `expectMsg` in Akka:
 http://doc.akka.io/docs/akka/2.1.0/scala/testing.html
-
-### Reel ([@digitalextremist](https://github.com/digitalextremist))
----
-
-#### Reel: `0.7.0` Milestone 
-* https://github.com/celluloid/reel/milestones/0.7.0
-
-#### Reel: Enhancements
-
-Examples of enhancement features needed:
-* Add a session handler to Reel, with a concurrent hash of hashes. #[173](https://github.com/celluloid/reel/issues/173)
-* Add multipart-form parsing to the server-side in both http.rb and Reel which would depend on it, for handling file-uploads and other multipart form data. #[149](https://github.com/celluloid/reel/issues/149)
-
 
 #### Celluloid "Turbo Mode" for JRuby
 
