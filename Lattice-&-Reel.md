@@ -5,6 +5,8 @@ Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloi
 ## Reel ([@digitalextremist](https://github.com/digitalextremist))
 
 #### `0.7.0` Milestone 
+
+Complete the already scheduled issues for this milestone:
 * https://github.com/celluloid/reel/milestones/0.7.0
 
 ####  Enhancements
