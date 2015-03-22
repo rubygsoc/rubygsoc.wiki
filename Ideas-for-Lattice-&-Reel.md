@@ -1,4 +1,4 @@
-Work on Celluloid's Web Server ( `Reel` ) or its future Web Framework ( `Lattice` )
+Work on [Celluloid](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Celluloid)'s future Web Framework ( `Lattice` ) or its existing Web Server ( `Reel` )
 
 #### Lattice sprint ([@digitalextremist](https://github.com/digitalextremist))
 
