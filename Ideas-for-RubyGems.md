@@ -1,0 +1,3 @@
+#### Support The Update Framework with RubyGems
+
+A partial implementation of [The Update Framework](http://theupdateframework.com/) for RubyGems exists for both [RubyGems](https://github.com/square/rubygems/tree/tuf) and [RubyGems.org/Gemcutter](https://github.com/square/rubygems.org/tree/tuf). The goal of this project is to finish up the implementation and get it into a state where it could be deployed for the entire RubyGems ecosystem.
