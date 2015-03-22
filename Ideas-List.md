@@ -10,5 +10,6 @@ Below is a list of ideas for improving Ruby during Google Summer of Code 2015:
 * [Adhearsion](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Adhearsion)
 * [nio4r](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-nio4r)
 * [Celluloid](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Celluloid)
+* [Lattice & Reel](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Lattice-&-Reel)
 * [Rails](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Rails)
 * [Cap'n Proto](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Cap'n-Proto)
