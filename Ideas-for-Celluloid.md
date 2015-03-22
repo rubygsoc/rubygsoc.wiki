@@ -38,6 +38,7 @@ Current state of the art is to send messages, loop to check and timeout or sleep
 http://doc.akka.io/docs/akka/2.1.0/scala/testing.html
 
 ### Reel ([@digitalextremist](https://github.com/digitalextremist))
+---
 
 #### Reel: `0.7.0` Milestone 
 * https://github.com/celluloid/reel/milestones/0.7.0
@@ -45,8 +46,8 @@ http://doc.akka.io/docs/akka/2.1.0/scala/testing.html
 #### Reel: Enhancements
 
 Examples of enhancement features needed:
-* Add a session handler to Reel, with a concurrent hash of hashes.
-* Add multipart-form parsing to the server-side in both http.rb and Reel which would depend on it, for handling file-uploads and other multipart form data.
+* Add a session handler to Reel, with a concurrent hash of hashes. #[173](https://github.com/celluloid/reel/issues/173)
+* Add multipart-form parsing to the server-side in both http.rb and Reel which would depend on it, for handling file-uploads and other multipart form data. #[149](https://github.com/celluloid/reel/issues/149)
 
 
 #### Celluloid "Turbo Mode" for JRuby
