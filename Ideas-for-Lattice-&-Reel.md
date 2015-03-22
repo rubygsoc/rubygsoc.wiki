@@ -1,3 +1,5 @@
+Work on Celluloid's Web Server ( `Reel` ) or its future Web Framework ( `Lattice` )
+
 #### Lattice sprint ([@digitalextremist](https://github.com/digitalextremist))
 
 Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloid-based web framework, and example apps. Ideas should be taken from other actor-based web frameworks, including the Nitrogen framework on Erlang, and the Play/Spray frameworks on Scala. This could form the basis of, or be extracted from, the Celluloid console implementation.
