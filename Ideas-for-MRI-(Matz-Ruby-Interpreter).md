@@ -1,5 +1,71 @@
 MRI is the most commonly used Ruby interpreter and is also often referred to as "CRuby". As the de-facto Ruby implementation, MRI sets the standard for what "Ruby" as a language actually is. Changes to MRI effectively represent changes to the Ruby language itself.
 
+### Automatic-selection mechanism for data structures
+
+MRI uses traditional data structures. However, we don't need to keep using them, if compatibility is not broken (Ruby and C level).
+
+Step zero is to consider data structure and computation complexity for each operations.
+
+Step one is to implement using different data structure and measure it. There is no data structure to fit everything, so that we can observe advantages and disadvantages.
+
+Step two is to introduce auto-selection mechanism for programs. We can change data structure dynamically.
+
+#### Introduce Rope into Sting data
+
+Rope is well-known algorithm to represent String like data structure. There are advantages and disadvantages.
+
+```ruby
+s = '....'
+s << x
+s << y # Rope is nice
+```
+
+#### Array as List/Tree and so on
+
+Ruby doesn't provide List data because Array class has several methods to use as List. However, we can implement Array class with List data structure.
+
+```ruby
+a = [...]
+b = [...]
+c = a + b # making [a, b] is lightweight (without copying everything)
+```
+
+#### Hash data structure
+
+Ruby use st (old-well maintained Hash data structure implementation).
+However, many of data structure are known.
+
+This topic is nice for CS students who know algorithms well.
+
+### File location data base support
+
+Loading libraries is overhead for invoking ruby interpreter. There are
+some bottoleneck. (a) finding file (b) read and parsing file (c)
+compiling file (includes optimization).
+
+This project aims to improve performance of (a) by making file location DB.
+
+Pre-compilation for (b) and (c) is nice idea, but they are difficult because we need to know iseq data structure deeply and I believe that we need to modify it for this purpose.
+
+### Improve coverage tool
+
+Improve coverage tool. Not sure 2 month is enough or not.
+
+Making continuous coverage site is nice. mame-san did for ruby 1.9.
+
+#### Add Queue features
+
+Queue is a key feature to communicate between threads.
+
+However, there are more space to improve.
+
+- wait for multiple Queues
+- Zero sized Queue
+- Observe other endpoint
+- Timeout support
+
+Maybe implementation is not so difficult. However, considering API is difficult. At first, they need to survey other languages.
+
 #### Fine-grained locking (a.k.a. removing the MRI global lock)
 
 Develop a new locking model for MRI that splits the "GVL" (Global VM Lock, AKA Global Interpreter Lock or GIL) into finer-grained locks for different subsystems of the VM.
