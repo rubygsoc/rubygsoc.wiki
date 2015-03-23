@@ -1,6 +1,6 @@
 MRI is the most commonly used Ruby interpreter and is also often referred to as "CRuby". As the de-facto Ruby implementation, MRI sets the standard for what "Ruby" as a language actually is. Changes to MRI effectively represent changes to the Ruby language itself.
 
-### Automatic-selection mechanism for data structures
+## Automatic-selection mechanism for data structures
 
 MRI uses traditional data structures. However, we don't need to keep using them, if compatibility is not broken (Ruby and C level).
 
@@ -37,7 +37,7 @@ However, many of data structure are known.
 
 This topic is nice for CS students who know algorithms well.
 
-### File location data base support
+## File location data base support
 
 Loading libraries is overhead for invoking ruby interpreter. There are
 some bottoleneck. (a) finding file (b) read and parsing file (c)
@@ -47,13 +47,13 @@ This project aims to improve performance of (a) by making file location DB.
 
 Pre-compilation for (b) and (c) is nice idea, but they are difficult because we need to know iseq data structure deeply and I believe that we need to modify it for this purpose.
 
-### Improve coverage tool
+## Improve coverage tool
 
 Improve coverage tool. Not sure 2 month is enough or not.
 
 Making continuous coverage site is nice. mame-san did for ruby 1.9.
 
-#### Add Queue features
+## Add Queue features
 
 Queue is a key feature to communicate between threads.
 
@@ -66,7 +66,7 @@ However, there are more space to improve.
 
 Maybe implementation is not so difficult. However, considering API is difficult. At first, they need to survey other languages.
 
-#### Fine-grained locking (a.k.a. removing the MRI global lock)
+## Fine-grained locking (a.k.a. removing the MRI global lock)
 
 Develop a new locking model for MRI that splits the "GVL" (Global VM Lock, AKA Global Interpreter Lock or GIL) into finer-grained locks for different subsystems of the VM.
 
@@ -77,7 +77,7 @@ This is a challenging task which first involves mapping out which subsystems of 
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
 
-#### JIT Compiler
+## JIT Compiler
 
 *NOTE: This project is unlikely to be accepted due to many concerns about its feasibility, extreme difficulty, and overlap with other projects underway in ruby-core. Please get in touch with the Ruby GSoC Google Group if you think you have interesting proposals for this, but understand they're likely to be rejected, especially if there isn't a skilled mentor available.*
 
@@ -88,7 +88,7 @@ MRI executes Ruby via an interpreted stack-machine bytecode language known as YA
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: @amitdotagarwal
 
-#### Type System
+## Type System
 
 Prototype a type system for Ruby. At RubyConf 2014 Matz said he was interested in exploring potential type systems for Ruby. Matz proposed [soft typing](https://scholarship.rice.edu/handle/1911/16439), but said he was open to other type system ideas.
 
@@ -99,13 +99,13 @@ This project is to prototype a Ruby type system. It could potentially use soft t
 * **Estimated difficulty level**: Difficult
 * **Potential mentors**: ???
 
-#### New C Extension API
+## New C Extension API
 
 Prototype a C extension API which isn't tied to MRI internals and works better on Ruby VMs that utilize copying garbage collectors. Possible directions could include creating a minimal, "blessed" subset of the existing C extension API, or design a completely new C extension API from scratch which reflects Ruby's modern-day needs. The goal would be to produce a proof-of-concept implementation that works with at least MRI.
 
 Note that this would help much more than MRI, since a good C API could more easily be supported by alternative Ruby implementations.
 
-#### Cross-thread Fiber support
+## Cross-thread Fiber support
 
 MRI supports coroutines through "Fibers", a lightweight cooperative concurrency context. However, Fibers are presently bound to a single thread, and cannot be resumed in a different thread from the one they were created in. This prevents scheduling runnable Fibers in a thread pool ala similar primitives like goroutines.
 
