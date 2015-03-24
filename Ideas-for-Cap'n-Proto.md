@@ -9,4 +9,4 @@ Interested students could either pick up this work, or start from scratch buildi
 * **Prerequisites**: Knowledge of any languages like C/C++, Ruby, and/or Java
 * **Programming areas include**: Creating language bindings for next-generation serialization and network protocols
 * **Estimated difficulty level**: medium
-* **Potential mentors**: @bascule
+* **Potential mentors**: @bascule, @andremedeiros
