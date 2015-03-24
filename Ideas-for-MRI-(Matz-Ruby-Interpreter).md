@@ -37,6 +37,11 @@ However, many of data structure are known.
 
 This topic is nice for CS students who know algorithms well.
 
+Prerequisites: Experience with hashing algorithms / structures
+Programming areas include: C
+Estimated difficulty level: Difficult
+Potential mentors: @andremedeiros, @ko1
+
 ## File location data base support
 
 Loading libraries is overhead for invoking ruby interpreter. There are
