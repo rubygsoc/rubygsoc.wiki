@@ -47,7 +47,7 @@ The goal of this project would be to implement a Celluloid `ActorSystem` which i
 * ***[LinkedTransferQueue](http://docs.oracle.com/javase/7/docs/api/java/util/concurrent/LinkedTransferQueue.html)***: Introduced in Java 7, LinkedTransferQueues are one of the most adaptable concurrency primitives available on the JVM today.
 * ***[Fork/Join](http://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html)***: a framework introduced in Java 7 for abstracting multicore execution on the JVM
 
-#### Celluloid::IMAP::Server ( & ::Client ), or Celluloid::SMTP::Server ( & ::Client )
+#### Celluloid IMAP::Server ( & ::Client ), or SMTP::Server ( & ::Client )
 
 Similarly to how Celluloid::DNS provides a bare-bones DNS Server, write a bare-bones IMAP or SMTP Server using Celluloid::IO, in pure Ruby. There are many existing servers offering IMAP, SMTP, etc -- but these tend to be extremely large applications which are relatively slow, use a tremendous amount of resources, and which fail to progress as the internet evolves.
 
