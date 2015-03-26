@@ -10,7 +10,7 @@ Step one is to implement using different data structure and measure it. There is
 
 Step two is to introduce auto-selection mechanism for programs. We can change data structure dynamically.
 
-#### Introduce Rope into Sting data
+#### Introduce Rope into String data
 
 Rope is well-known algorithm to represent String like data structure. There are advantages and disadvantages.
 
