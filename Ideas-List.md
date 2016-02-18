@@ -1,4 +1,4 @@
-Below is a list of ideas for improving Ruby during Google Summer of Code 2015:
+There are many Ruby and Ruby-related projects that could be a good Google Summer of Code project. Each link on this page goes to a list of ideas for a particular open source project or library.
 
 * [MRI (Matz Ruby Interpreter)](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-MRI-(Matz-Ruby-Interpreter))
 * [JRuby](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-JRuby)
