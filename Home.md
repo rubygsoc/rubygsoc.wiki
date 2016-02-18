@@ -1,4 +1,4 @@
-Welcome to the Wiki for the Ruby Google Summer of Code 2015 project! Ruby has been accepted as a toplevel GSoC mentoring organization!
+Welcome to the Wiki for the Ruby Google Summer of Code project!
 
 For more information check out:
 
