@@ -33,17 +33,6 @@ Once an open source project has taken off and become popular and widely used, wr
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, @TimMoore
 
-#### Work on the new index format
-
-As outlined in [a conference talk](https://vimeo.com/88941448) and two [blog](http://andre.arko.net/2013/12/09/extreme-makeover-rubygems-edition/) [posts](http://andre.arko.net/2014/03/28/the-new-rubygems-index-format/), there's a new index format planned for sharing gem metadata from rubygems.org to Rubygems and Bundler during gem installation. It fixes many existing problems, and paves the way for future features by adding arbitrarily extensible metadata to the index.
-
-Working on this project would mean joining other Bundler team developers on a project that includes changes to Bundler, the Bundler API webapp (hosted on Heroku, written in Sinatra), the Rubygems client, and the Rubygems.org webapp (hosted on AWS, written in Rails). It would also mean improving the lives of everyone who uses Ruby for years to come, so that's pretty cool, too.
-
-* **Prerequisites**: Familiarity with Ruby, Bundler, and Rubygems
-* **Programming areas include**: Ruby (competence or willingness to learn)
-* **Estimated difficulty level**: medium to hard
-* **Potential mentors**: @indirect, @amitdotagarwal, @andremedeiros
-
 #### Add support for The Update Framework to Bundler and the new index format
 
 Building on the [above TUF project for Rubygems and Rubygems.org](#RubyGems), add support to Bundler for TUF. This would include both testing integration (since Bundler uses Rubygems to download gems) and adding TUF metadata to the [new plaintext index format](https://gist.github.com/indirect/6305503) that has been implemented and is currently being integrated into Bundler, bundler.rubygems.org, and will soon be integrated into Rubygems and Rubygems.org.
