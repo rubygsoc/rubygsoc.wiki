@@ -5,7 +5,7 @@ This work would involve extracting OpenSSL from the MRI standard library and pac
 Prerequisites: Familiarity with Ruby
 Programming areas include: Ruby, C
 Estimated difficulty level: medium to hard
-Potential mentors: @//de
+Potential mentors: @digitalextremist, @bascule
 
 #### Merge openssl gem and jruby-openssl gem
 
@@ -16,4 +16,4 @@ If merged, they could share a test suite across both platforms, and also ensure 
 Prerequisites: Familiarity with Ruby and OpenSSL
 Programming areas include: Ruby, C
 Estimated difficulty level: medium to hard
-Potential mentors: @//de
+Potential mentors: @digitalextremist, @bascule
