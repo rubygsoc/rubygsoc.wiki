@@ -2,10 +2,10 @@
 
 [The Update Framework](http://theupdateframework.com/) is a way to verify and authenticate updates to packages. A partial implementation for RubyGems exists for both [RubyGems](https://github.com/square/rubygems/tree/tuf) and [RubyGems.org/Gemcutter](https://github.com/square/rubygems.org/tree/tuf). The goal of this project is to finish up the implementation and get it into a state where it could be deployed for the entire RubyGems ecosystem.
 
-Prerequisites: Familiarity with Ruby and RubyGems
-Programming areas include: Ruby
-Estimated difficulty level: likely hard
-Potential mentors: @indirect, @bascule
+* **Prerequisites**: Familiarity with Ruby and RubyGems
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: likely hard
+* **Potential mentors**: @indirect, @bascule?, @xaviershay?
 
 ### Add new kinds of Gem dependencies
 
@@ -50,10 +50,10 @@ Related, although not an entire summer project by itself, there is also:
     * https://github.com/rubygems/rubygems/pull/1468
     * https://github.com/rubygems/rubygems/issues/1263
 
-Prerequisites: Familiarity with Ruby and RubyGems
-Programming areas include: Ruby
-Estimated difficulty level: medium to hard
-Potential mentors: @indirect, @copiousfreetime
+* **Prerequisites**: Familiarity with Ruby and RubyGems
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: medium to hard
+* **Potential mentors**: @indirect, @copiousfreetime
 
 ### Updates to gem check --doctor
 
@@ -61,7 +61,7 @@ The `gem check` command validates installed gems. The `--doctor` option tries to
 
 * https://github.com/rubygems/rubygems/issues/184
 
-Prerequisites: Familiarity with Ruby and RubyGems
-Programming areas include: Ruby (competence or willingness to learn)
-Estimated difficulty level: medium
-Potential mentors: @indirect, @copiousfreetime
+* **Prerequisites**: Familiarity with Ruby and RubyGems
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: medium to hard
+* **Potential mentors**: @indirect, @copiousfreetime
