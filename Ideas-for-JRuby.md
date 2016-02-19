@@ -1,3 +1,3 @@
-JRuby has been a toplevel GSoC mentoring organization in years past, but in 2014 their application was rejected. JRuby is again applying to be a toplevel GSoC organization in 2015, but in the event they're rejected again, they could still participate in GSoC under the toplevel Ruby organization if it's accepted instead.
+In some years, JRuby has been a toplevel GSoC mentoring organization. In other years, JRuby has been rejected as a top-level organization, and participated in GSoC as part of Ruby. If JRuby accepted as a separate organization, these ideas should be used for applications to JRuby. If it is not accepted, these ideas can be used for applications to Ruby.
 
-* [JRuby GSoC 2015 Ideas List](https://github.com/jruby/jruby/wiki/Google-Summer-of-Code-2015)
+* [JRuby GSoC 2016 Ideas List](https://github.com/jruby/jruby/wiki/Google-Summer-of-Code-2016)
