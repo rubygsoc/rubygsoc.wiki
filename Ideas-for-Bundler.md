@@ -4,6 +4,26 @@ Bundler has a core team of approximately 6 people at any given time, although it
 
 With that out of the way, let's dig in to the available project ideas:
 
+#### Maintain Bundler: a very popular and widely-used open source project
+
+Once an open source project has taken off and become popular and widely used, writing code and implementing new features has to take a back seat to accepting bug reports, assisting users, and ensuring that contributed changes work together without causing problems for a different set of users. This project idea basically consists of the chance to participate in the ongoing work of maintaining and administrating an extremely popular open source project. It will include triaging bug reports, updating documentation, managing fixes and features across multiple release branches, releasing new versions, and communicating with the public. This project is most suitable for students interested in continuing to work in open source, either as a hobby or a job, as they continue in their career as a software developer.
+
+* **Prerequisites**: none
+* **Programming areas include**: Ruby, but no prior experience required
+* **Estimated difficulty level**: easy to medium
+* **Potential mentors**: @indirect, @TimMoore
+
+
+#### Rebuild bundler.io, the Bundler website
+
+The Bundler website, [bundler.io](http://bundler.io) contains most of the existing documentation for using Bundler. 
+
+* **Prerequisites**: none
+* **Programming areas include**: Ruby, HTML, CSS, JavaScript
+* **Estimated difficulty level**: easy to medium
+* **Potential mentors**: @indirect, @andremedeiros
+
+
 #### Plugin system
 
 Historically, Bundler has only allowed new features to be implemented as part of the core Bundler project. After a few weeks of planning work, we're ready to start work on command plugins (like `bundle grep`), on source plugins (like `gem "rack", svn: "http://some-url.com"`), and on lifecycle hooks (pre-install, post-install, and others).
@@ -56,6 +76,8 @@ We can evaluate the Gemfile once with only the `source` method defined, looking 
 
 Source plugins will need to register themselves with Bundler, but we're not yet sure where the hooks are. Extracting the Path and Git code into source plugins that are simply included with Bundler would be a good start.
 
+A few years ago, I wrote [a blog post with ideas for plugins](http://andre.arko.net/2012/07/23/towards-a-bundler-plugin-system/). There have been [several](https://github.com/bundler/bundler/issues/1945) [tickets](https://github.com/bundler/bundler-features/issues/8) [discussing plugins](https://github.com/bundler/bundler/issues/3463). There was also a GSoC project last year that produced [a proof-of-concept plugin system](https://github.com/bundler/bundler/pull/3807), but the project did not reach completion.
+
 * **Prerequisites**: Familiarity with Ruby and Bundler
 * **Programming areas include**: Ruby (competence or willingness to learn)
 * **Estimated difficulty level**: medium to hard
@@ -71,15 +93,6 @@ As you can probably imagine, after a few years of this, there are several featur
 * **Programming areas include**: Ruby (competence or willingness to learn)
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, @andremedeiros
-
-#### Maintain Bundler: a very popular and widely-used open source project
-
-Once an open source project has taken off and become popular and widely used, writing code and implementing new features has to take a back seat to accepting bug reports, assisting users, and ensuring that contributed changes work together without causing problems for a different set of users. This project idea basically consists of the chance to participate in the ongoing work of maintaining and administrating an extremely popular open source project. It will include triaging bug reports, updating documentation, managing fixes and features across multiple release branches, releasing new versions, and communicating with the public. This project is most suitable for students interested in continuing to work in open source, either as a hobby or a job, as they continue in their career as a software developer.
-
-* **Prerequisites**: none
-* **Programming areas include**: Ruby, but no prior experience required
-* **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, @TimMoore
 
 #### Add support for The Update Framework to Bundler and the new index format
 
