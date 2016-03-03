@@ -76,7 +76,7 @@ We can evaluate the Gemfile once with only the `source` method defined, looking 
 
 Source plugins will need to register themselves with Bundler, but we're not yet sure where the hooks are. Extracting the Path and Git code into source plugins that are simply included with Bundler would be a good start.
 
-A few years ago, I wrote [a blog post with ideas for plugins](http://andre.arko.net/2012/07/23/towards-a-bundler-plugin-system/). There have been [several](https://github.com/bundler/bundler/issues/1945) [tickets](https://github.com/bundler/bundler-features/issues/8) [discussing plugins](https://github.com/bundler/bundler/issues/3463). There was also a GSoC project last year that produced [a proof-of-concept plugin system](https://github.com/bundler/bundler/pull/3807), but the project did not reach completion.
+A few years ago, I wrote [a blog post with ideas for plugins](http://andre.arko.net/2012/07/23/towards-a-bundler-plugin-system/). There have been several tickets discussing plugins: [one](https://github.com/bundler/bundler/issues/1945) [two](https://github.com/bundler/bundler-features/issues/8) [three](https://github.com/bundler/bundler/issues/3463). There was also a GSoC project last year that produced [a proof-of-concept pull request](https://github.com/bundler/bundler/pull/3807), but the project did not reach completion.
 
 * **Prerequisites**: Familiarity with Ruby and Bundler
 * **Programming areas include**: Ruby (competence or willingness to learn)
