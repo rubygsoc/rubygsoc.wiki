@@ -96,7 +96,7 @@ As you can probably imagine, after a few years of this, there are several featur
 
 #### Add support for The Update Framework to Bundler and the new index format
 
-Building on the [above TUF project for Rubygems and Rubygems.org](#RubyGems), add support to Bundler for TUF. This would include both testing integration (since Bundler uses Rubygems to download gems) and adding TUF metadata to the [new plaintext index format](https://gist.github.com/indirect/6305503) that has been implemented and is currently being integrated into Bundler, bundler.rubygems.org, and will soon be integrated into Rubygems and Rubygems.org.
+Building on the [TUF project for Rubygems and Rubygems.org](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Bundler), add support to Bundler for TUF. This would include both testing integration (since Bundler uses Rubygems to download gems) and adding TUF metadata to the [new plaintext index format](https://gist.github.com/indirect/6305503) that has been implemented and is currently being integrated into Bundler, bundler.rubygems.org, and will soon be integrated into Rubygems and Rubygems.org.
 
 * **Prerequisites**: Familiarity with Rubygems
 * **Programming skills needed**: Competence in Ruby
