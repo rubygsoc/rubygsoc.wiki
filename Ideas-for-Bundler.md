@@ -16,7 +16,26 @@ Once an open source project has taken off and become popular and widely used, wr
 
 #### Rebuild bundler.io, the Bundler website
 
-The Bundler website, [bundler.io](http://bundler.io) contains most of the existing documentation for using Bundler. 
+The Bundler website, [bundler.io](http://bundler.io) contains most of the existing documentation for using Bundler. The website is built using [Middleman][1], a static site generator written in Ruby that offers a very similar environment to Rails. Goals for the site rebuild project include:
+
+ - Automating the deploy process so that every commit to master is deployed immediately
+ - Configuring the Heroku pipeline so every pull request is deployed and visible
+ - Writing Ruby code to integrate the [generated man pages][2], replacing the [hand-written command pages][3].
+ - Writing Ruby code to extract documentation examples and run them as part of the test suite, so that the documentation is guaranteed to always run successfully
+ - Creating a table of contents page, add "previous" and "next" links to each page for navigation
+ - Writing a new comprehensive tutorial for using Bundler in an application
+ - Writing a comprehensive tutorial for using Bundler to create a gem, based on [radar's guide][guide]
+ - Finishing a complete port of the site from Haml to Markdown
+ - Implementing a new design
+ - Creating a mobile-friendly, responsive layout
+ - Organizing existing documentation into tutorials, guides, and API docs
+ - Adding support for locales, so that the documentation site can be translated
+ - Implementing in-site search
+
+[1]: https://middlemanapp.com
+[2]: http://bundler.io/v1.11/man/bundle-install.1.html
+[3]: http://bundler.io/v1.11/bundle_install.html
+[guide]: https://github.com/radar/guides/blob/master/gem-development.md
 
 * **Prerequisites**: none
 * **Programming areas include**: Ruby, HTML, CSS, JavaScript
