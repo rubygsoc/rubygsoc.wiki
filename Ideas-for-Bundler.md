@@ -25,7 +25,7 @@ Once an open source project has taken off and become popular and widely used, wr
 * **Prerequisites**: none
 * **Programming areas include**: Ruby, but no prior experience required
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, @TimMoore
+* **Potential mentors**: @indirect, @TimMoore, @RochesterinNYC
 
 
 #### Rebuild bundler.io, the Bundler website
@@ -54,7 +54,7 @@ The Bundler website, [bundler.io](http://bundler.io) contains most of the existi
 * **Prerequisites**: none
 * **Programming areas include**: Ruby, HTML, CSS, JavaScript
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, @andremedeiros
+* **Potential mentors**: @indirect, @andremedeiros, @RochesterinNYC
 
 
 #### Plugin system
@@ -154,4 +154,4 @@ Bundler tries to support multiple platforms (Java, Windows, Unix) and multiple i
 * **Prerequisites**: Familiarity with Ruby, Bundler, Rubygems, Linux?, Windows?, Java?
 * **Programming areas include**: Ruby, cross-platform compilation
 * **Estimated difficulty level**: hard to ???
-* **Potential mentors**: @indirect
+* **Potential mentors**: @indirect, @RochesterinNYC
