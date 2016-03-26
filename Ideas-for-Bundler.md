@@ -25,7 +25,7 @@ Once an open source project has taken off and become popular and widely used, wr
 * **Prerequisites**: none
 * **Programming areas include**: Ruby, but no prior experience required
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, @TimMoore, @RochesterinNYC
+* **Potential mentors**: @indirect, @RochesterinNYC
 
 
 #### Rebuild bundler.io, the Bundler website
