@@ -26,7 +26,7 @@ You don't have to worry if no one else will find it interesting or if someone ha
 
 Before you hit the *publish* button, here is a checklist of things you should consider:
 
-* Checke your blog for spelling or grammatical mistakes.
+* Check your blog for spelling or grammatical mistakes.
 * Ask one of your friends to proofread your blog. If for some reason, you can't find anyone to proofread your blog, post the draft to [rubygsoc google group](https://groups.google.com/forum/?hl=en#!forum/rubygsoc) or hop over to [rubygsoc channel on slack](https://bundler.slack.com/messages/rubygsoc/).
 * Tag your blog (Example: `ruby`, `rails`, `programming`, `testing` etc)
 * (Optional) Include at least one relevant image.
@@ -41,7 +41,7 @@ Here are a few ways you can get some sweet views karma:
 * Earn post karma on [ruby subreddit](https://www.reddit.com/r/ruby).
 * Other place you can share your blog [RubyFlow](http://www.rubyflow.com/), [HackerNews](https://news.ycombinator.com/), [Ruby5](https://ruby5.codeschool.com/) etc.
 
-If you chose to share your post on one or all of the sources mentioned above, please make sure that you go back to reply to comments left by readers. There will be moments when someone would correct your spelling, code snippet or terminology. It can be a bit embarrassing but it won't be the end of the world. It happens to all of us, no one is perfect or knows it all.
+If you chose to share your post on one or more of the sources mentioned above, please make sure that you go back to reply to comments left by readers. There will be moments when someone would correct your spelling, code snippet or terminology. It can be a bit embarrassing but it won't be the end of the world. It happens to all of us, no one is perfect or knows it all.
 
 ## Ruby GSoC Student Blogs
 This list is far from complete. Feel free to edit this list to add your blog.
