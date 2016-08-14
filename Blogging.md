@@ -6,7 +6,7 @@ If you haven't started blogging already, this wiki might help you get over whate
 
 #### Read, Read, Read
 
-You are partly covered here as you might have already read lot of blogs. Here are a few websites you can     checkout if you don't already know them already:
+You are partly covered here as you might have already read lot of blogs. Here are a few websites you can     checkout if you don't know them already:
 * [google-opensource.blogspot.in](http://google-opensource.blogspot.in/search/label/gsoc)
 * [news.ycombinator.com](https://news.ycombinator.com/)
 * [medium.com](https://medium.com/tag/programming)
