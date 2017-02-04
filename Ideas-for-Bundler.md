@@ -4,20 +4,6 @@ Bundler has a core team of approximately 6 people at any given time, although it
 
 With that out of the way, let's dig in to the available project ideas:
 
-#### Move the Bundler API back into RubyGems.org
-
-Once upon a time, the dependency API used by Bundler and RubyGems was hosted on the RubyGems.org server. At some point, traffic went up too much, and the RubyGems.org of that time couldn't keep it working. The Bundler team re-implemented the API as [a Sinatra app][api] and moved it to Heroku.
-
-Now that [Ruby Together](https://rubytogether.org) is paying for ops work on RubyGems.org, we want to re-implement the [Bundler API][api] on [the Rails app that provides RubyGems.org][rgorg]. Then we can stop managing two separate infrastructures, databases, and other headaches.
-
-[api]: https://github.com/bundler/bundler-api
-[rgorg]: https://github.com/rubygems/rubygems.org
-
-* **Prerequisites**: Familiarity with Ruby, Sinatra, Rails
-* **Programming skills needed**: Ruby
-* **Estimated difficulty level**: medium
-* **Potential mentors**: @indirect, @segiddins
-
 #### Maintain Bundler: a very popular and widely-used open source project
 
 Once an open source project has taken off and become popular and widely used, writing code and implementing new features has to take a back seat to accepting bug reports, assisting users, and ensuring that contributed changes work together without causing problems for a different set of users. This project idea basically consists of the chance to participate in the ongoing work of maintaining and administrating an extremely popular open source project. It will include triaging bug reports, updating documentation, managing fixes and features across multiple release branches, releasing new versions, and communicating with the public. This project is most suitable for students interested in continuing to work in open source, either as a hobby or a job, as they continue in their career as a software developer.
