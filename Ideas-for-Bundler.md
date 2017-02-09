@@ -13,17 +13,6 @@ Once an open source project has taken off and become popular and widely used, wr
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, @RochesterinNYC
 
-#### Breaking changes for the 2.0 release
-
-Bundler launched version 1.0 with an extremely strong promise of backwards-compatibility. Every version of Rubygems, every version of Ruby, and every Gemfile that worked with Bundler 1.0 still works with Bundler 1.8 today. Alongside that iron-clad commitment to backwards compatibility has been a strong commitment to forwards compatibility. Every single `Gemfile.lock` created by Bundler 1.8 is backwards compatible with every version of Bundler back to 1.0. All new features from 1.0 to 1.8 have been incremental additions, with no removals or deprecations.
-
-As you can probably imagine, after a few years of this, there are several features we would dearly love to implement that do break backwards or forwards compatibility in some way. Those features are all slated for the Bundler 2.0 release, which will set the stage for the next few years of compatible and stable releases. Working on this project idea would mean some work implementing already-planned changes, some work planning and executing on new changes, and some work testing, interacting with the community, and making changes based on feedback given for preview releases.
-
-* **Prerequisites**: Familiarity with Ruby and Bundler
-* **Programming areas include**: Ruby (competence or willingness to learn)
-* **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, @andremedeiros
-
 #### Add support for The Update Framework to Bundler and the new index format
 
 Building on the [TUF project for Rubygems and Rubygems.org](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RubyGems#support-the-update-framework-with-rubygems), add support to Bundler for TUF. This would include both testing integration (since Bundler uses Rubygems to download gems) and adding TUF metadata to the [new plaintext index format](https://gist.github.com/indirect/6305503) that has been implemented and is currently being integrated into Bundler, bundler.rubygems.org, and will soon be integrated into Rubygems and Rubygems.org.
