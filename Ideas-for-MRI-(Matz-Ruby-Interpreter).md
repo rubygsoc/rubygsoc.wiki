@@ -1,67 +1,28 @@
 MRI is the most commonly used Ruby interpreter and is also often referred to as "CRuby". As the de-facto Ruby implementation, MRI sets the standard for what "Ruby" as a language actually is. Changes to MRI effectively represent changes to the Ruby language itself.
 
-## Automatic-selection mechanism for data structures
+## Better pre-compilation support
 
-MRI uses traditional data structures. However, we don't need to keep using them, if compatibility is not broken (Ruby and C level).
+Loading libraries is overhead for invoking ruby interpreter, especially it hurts bootstrap performance.
 
-Step zero is to consider data structure and computation complexity for each operations.
+There are some bottlenecks:
 
-Step one is to implement using different data structure and measure it. There is no data structure to fit everything, so that we can observe advantages and disadvantages.
+* (a) finding file
+* (b) read and parsing file
+* (c) compiling file (includes optimization)
 
-Step two is to introduce auto-selection mechanism for programs. We can change data structure dynamically.
+Bootsnap (and recent rails) uses these technique so this project will help many Ruby on Rails developers.
 
-#### Introduce Rope into String data
+* mentor: ko1
+* difficulty: medium
 
-Rope is well-known algorithm to represent String like data structure. There are advantages and disadvantages.
+### File location data base support
 
-```ruby
-s = '....'
-s << x
-s << y # Rope is nice
-```
+For (a), "File location DB" will help. We can build a db with `Gemfile` working with bundler.
 
-#### Array as List/Tree and so on
+### Improve packing algorithm for binary file
 
-Ruby doesn't provide List data because Array class has several methods to use as List. However, we can implement Array class with List data structure.
-
-```ruby
-a = [...]
-b = [...]
-c = a + b # making [a, b] is lightweight (without copying everything)
-```
-
-#### Hash data structure
-
-Ruby use st (old-well maintained Hash data structure implementation).
-However, many of data structure are known.
-
-This topic is nice for CS students who know algorithms well.
-
-- Prerequisites: Experience with hashing algorithms / structures
-- Programming areas include: C
-- Estimated difficulty level: Difficult
-- Potential mentors: @andremedeiros, @ko1
-
-## File location data base support
-
-Loading libraries is overhead for invoking ruby interpreter. There are
-some bottoleneck. (a) finding file (b) read and parsing file (c)
-compiling file (includes optimization).
-
-This project aims to improve performance of (a) by making file location DB.
-
-Pre-compilation for (b) and (c) is nice idea, but they are difficult because we need to know iseq data structure deeply and I believe that we need to modify it for this purpose.
-
-## JIT Compiler
-
-*NOTE: This project is unlikely to be accepted due to many concerns about its feasibility, extreme difficulty, and overlap with other projects underway in ruby-core. Please get in touch with the Ruby GSoC Google Group if you think you have interesting proposals for this, but understand they're likely to be rejected, especially if there isn't a skilled mentor available.*
-
-MRI executes Ruby via an interpreted stack-machine bytecode language known as YARV (Yet Another Ruby VM) bytecode. The execution of this bytecode could be improved by a mixed-mode execution strategy which looks for frequently executed code and JITs the corresponding YARV bytecode to architecture-dependent machine language.
-
-* **Prerequisites**: C, familiarity with stack machines and compilers. Ruby knowledge helpful
-* **Programming areas include**: Compiler design
-* **Estimated difficulty level**: Difficult
-* **Potential mentors**: @amitdotagarwal
+For (b) and (c), Ruby 2.4 was released with pre-compilation support (and bootsnap uses it).
+However, it makes big binary. We can shrink this data structure.
 
 ## Type System
 
