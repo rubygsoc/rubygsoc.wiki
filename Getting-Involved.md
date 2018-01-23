@@ -3,14 +3,12 @@ For Mentors
 
 We are very excited to be involved in Google Summer of Code, but we can't do anything without mentors. Anyone can be a mentor, but we ideally look for folks with some domain expertise in the projects they mentor. You will be expected to put in at least 5-10 hours per week communicating with your student, and it will be up to assist the students and keep them on task throughout the summer.
 
-You'll be able to apply to be a mentor once applications open for 2016.
-
 For Students
 ============
 
-Students will also be able to apply once applications open for 2016, but they can start working on proposals now! Proposals should include plans for the summer, including a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties.
+Students will be able to apply once applications open for 2018, but they can start working on proposals now! Proposals should include plans for the summer, including a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties.
 
-Have a look at our [ideas page](Ideas List) or come up with some ideas of your own.
+Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-list) or come up with some ideas of your own.
 
 Group Chat
 ==========
