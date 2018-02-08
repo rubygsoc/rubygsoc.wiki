@@ -8,8 +8,6 @@ There are many Ruby and Ruby-related projects that could be a good Google Summer
 * [Krypt](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Kypt)
 * [Sidekiq](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Sidekiq)
 * [nio4r](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-nio4r)
-* [Celluloid](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Celluloid)
-* [Lattice & Reel](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Lattice-&-Reel)
 * [Cap'n Proto](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Cap'n-Proto)
 * [RMagick](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RMagick)
 
