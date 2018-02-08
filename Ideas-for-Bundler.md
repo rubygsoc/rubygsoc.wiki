@@ -33,11 +33,11 @@ In addition, Bundler itself is currently uninstrumented. We are very interested 
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, @andremedeiros
 
-#### Add platform support to Bundler
+#### Integrate functionality from `bun` into Bundler
 
-Bundler tries to support multiple platforms (Java, Windows, Unix) and multiple interpreters (MRI, JRuby, Rubinius), with decidedly mixed results. At present, it is usually impossible to install a bundle that has been locked on a different platform. Adding proper platform support would mean separate lock files for each platform (when needed), and the ability to lock for a given list of platforms, instead of only the platform that Bundler is currently running on.
+The [`bun`](https://github.com/shime/bun) command provides a CLI interface to editing Gemfiles, allowing adding and removing gems in a given bundle, including managing what groups they are added into. It would be great for this functionality to be implemented inside Bundler itself. Porting the functionality into the Bundler codebase, adding tests, and including the new functionality in a release should take one student about one summer worth of work.
 
-* **Prerequisites**: Familiarity with Ruby, Bundler, Rubygems, Linux?, Windows?, Java?
-* **Programming areas include**: Ruby, cross-platform compilation
-* **Estimated difficulty level**: hard to ???
-* **Potential mentors**: @indirect, @RochesterinNYC
+* **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: easy to medium
+* **Potential mentors**: @indirect, bundler core team
