@@ -41,3 +41,12 @@ The [`bun`](https://github.com/shime/bun) command provides a CLI interface to ed
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, bundler core team
+
+#### Integrate `bootsnap` into Bundler
+
+The Shopify project [bootsnap](https://github.com/Shopify/bootsnap) dramatically increases require speeds for gems that are in a specific Gemfile. It would be a fantastic improvement if Bundler users could all automatically get those speed improvements. After implementing Bootsnap inside Bundler, this project would involve releasing the feature behind an opt-in config flag, accepting feedback and bug reports from users, and continuing to refine support.
+
+* **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: easy to medium
+* **Potential mentors**: @indirect, bundler core team
