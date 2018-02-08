@@ -10,3 +10,16 @@ This project would include extending Gemstash to support storing gems in other p
 * **Programming areas include**: Ruby, AWS S3
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, gemstash team
+
+### Implement full offline caching for Gemstash
+
+While Gemstash is intended to be a caching server, it was originally written to optimize the amount of time needed to transfer gem data to a given place. For example, Gemstash might run inside a data center, or inside an office of software developers, to allow many nearby machines extremely fast access to the gems that all of those servers use.
+
+Since Gemstash was released, it's become clear that many Ruby devs are interested in using Gemstash as a fully offline cache for gems they need. It might be because they're on an airplane, or camping somewhere without internet access, but whatever the reason, it would be great to ensure that Gemstash can continue working as a gem server when it no longer has an internet connection.
+
+This project would likely mean adding support for the RubyGems.org compact index to Gemstash, so it can continue to serve gem information to Bundler even when it has no internet connection.
+
+* **Prerequisites**: Familiarity with Ruby, familiarity with RubyGems a bonus
+* **Programming areas include**: Ruby, RubyGems.org
+* **Estimated difficulty level**: medium
+* **Potential mentors**: @indirect, gemstash team
