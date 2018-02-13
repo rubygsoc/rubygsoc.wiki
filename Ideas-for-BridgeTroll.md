@@ -3,7 +3,7 @@ BridgeTroll, hosted at [bridgetroll.org](http://bridgetroll.org) -- soon to be e
 In this project, you will use Ruby, Rails and JavaScript (along with HTML and CSS) to help volunteers create incredible events that are changing the tech industry!
 
 * prerequisites: Ruby, JavaScript, HTML
-* mentor: @ultrasaurus
+* Potential mentors: @ultrasaurus
 * difficulty: medium
 
 
