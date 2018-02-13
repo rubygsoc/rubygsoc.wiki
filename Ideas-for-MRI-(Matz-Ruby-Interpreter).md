@@ -24,6 +24,12 @@ For (a), "File location DB" will help. We can build a db with `Gemfile` working 
 For (b) and (c), Ruby 2.4 was released with pre-compilation support (and bootsnap uses it).
 However, it makes big binary. We can shrink this data structure.
 
+* **Recommendation**: This hack will be merged easily and make people happy :)
+* **Prerequisites**: C and Ruby
+* **Programming areas include**: Data structure
+* **Estimated difficulty level**: Medium
+* **Potential mentors**: @ko1
+
 ## Type System
 
 Prototype a type system for Ruby. At RubyConf 2014 Matz said he was interested in exploring potential type systems for Ruby. Matz proposed [soft typing](https://scholarship.rice.edu/handle/1911/16439), but said he was open to other type system ideas.
