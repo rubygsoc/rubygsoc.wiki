@@ -10,10 +10,7 @@ There are some bottlenecks:
 * (b) read and parsing file
 * (c) compiling file (includes optimization)
 
-Bootsnap (and recent rails) uses these technique so this project will help many Ruby on Rails developers.
-
-* mentor: ko1
-* difficulty: medium
+Bootsnap (and recent Rails) uses these technique so this project will help many Ruby on Rails developers.
 
 ### File location data base support
 
