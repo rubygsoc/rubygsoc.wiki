@@ -14,7 +14,7 @@ Today, RubyGems.org accounts to not offer any type of 2FA. This project would in
 * **Prerequisites**: Familiarity with Ruby
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy to medium (easier if experienced with RubyGems and/or Rails)
-* **Potential mentors**: @indirect, @dwradcliffe, the rubygems and rubygems.org teams
+* **Potential mentors**: @indirect, @dwradcliffe, @shayonj, the rubygems and rubygems.org teams
 
 ### Add new kinds of Gem dependencies
 
@@ -73,4 +73,4 @@ The `gem check` command validates installed gems. The `--doctor` option tries to
 * **Prerequisites**: Familiarity with Ruby and RubyGems
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: medium to hard
-* **Potential mentors**: @indirect, @copiousfreetime
+* **Potential mentors**: @indirect, @copiousfreetime, @shayonj
