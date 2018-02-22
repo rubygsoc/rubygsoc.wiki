@@ -31,7 +31,7 @@ In addition, Bundler itself is currently uninstrumented. We are very interested 
 * **Prerequisites**: Familiarity with Ruby, possibly metrics or instrumentation systems
 * **Programming areas include**: Ruby, Sinatra, web development
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, @andremedeiros
+* **Potential mentors**: @indirect, @andremedeiros, @shayonj
 
 #### Integrate functionality from `bun` into Bundler
 
@@ -40,7 +40,7 @@ The [`bun`](https://github.com/shime/bun) command provides a CLI interface to ed
 * **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, bundler core team
+* **Potential mentors**: @indirect, bundler core team, @shayonj
 
 #### Integrate `bootsnap` into Bundler
 
@@ -49,4 +49,4 @@ The Shopify project [bootsnap](https://github.com/Shopify/bootsnap) dramatically
 * **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, bundler core team
+* **Potential mentors**: @indirect, bundler core team, @shayonj
