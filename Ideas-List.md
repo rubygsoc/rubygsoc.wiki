@@ -9,6 +9,7 @@ There are many Ruby and Ruby-related projects that could be a good Google Summer
 * [Sidekiq](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Sidekiq)
 * [RMagick](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RMagick)
 * [BridgeTroll](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-BridgeTroll)
+* [RDoc/Hanna](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RDoc-Hanna-Hanna-Nouveau)
 
 ### Propose Your Own?
 
