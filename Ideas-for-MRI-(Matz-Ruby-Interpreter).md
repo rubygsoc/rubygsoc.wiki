@@ -58,4 +58,4 @@ Though this is a project to extend MRI, an Ruby language interpreter, since MRI 
 * **Prerequisites**: C, yacc or experience with similar (LA)LR parser generators a plus
 * **Programming areas include**: C, formal grammars, type theory
 * **Estimated difficulty level**: Difficult
-* **Potential mentors**: @bascule
+* **Potential mentors**: [@tarcieri](https://github.com/tarcieri/)
