@@ -53,7 +53,7 @@ The goal of this project is to implement a proposed patch to MRI which implement
 
 To reiterate: this project will not involve checking types: aside from exposing type information through the Ripper API, all type information will be ignored and silently discarded at parse time, even if it contains errors which even the most rudimentary type checker should catch. However, by adding this initial support to MRI itself, the goal is to provide a foundation for future research into writing Ruby type checkers.
 
-Though this is a project to extend MRI, an Ruby language interpreter, since MRI is a C language project the programming work will almost exclusively be in C. Students interested in undertaking this project should have a reasonably good familiarity with the C language.
+Though this is Ruby GSoC project, since MRI is written in C the programming work will almost exclusively be in C. Students interested in undertaking this project should have a reasonably good familiarity with the C language.
 
 * **Prerequisites**: C, yacc or experience with similar (LA)LR parser generators a plus
 * **Programming areas include**: C, formal grammars, type theory
