@@ -1,4 +1,4 @@
-Octopus is a database sharding implementation for ActiveRecord. 
+Octopus (https://github.com/thiagopradi/octopus) is a database sharding implementation for ActiveRecord. 
 
 # Rewrite Octopus Internals
 
