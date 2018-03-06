@@ -27,7 +27,7 @@ However, it makes big binary. We can shrink this data structure.
 * **Estimated difficulty level**: Medium
 * **Potential mentors**: @ko1
 
-## Ruby on huge memory machine
+## Ruby on a huge memory machine
 
 If you run memory consuming Ruby process (100GB+ for example) on huge memory machine, Ruby shows some performance issues. 
 
