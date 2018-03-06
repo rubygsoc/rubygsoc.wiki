@@ -27,6 +27,28 @@ However, it makes big binary. We can shrink this data structure.
 * **Estimated difficulty level**: Medium
 * **Potential mentors**: @ko1
 
+## Ruby on huge memory machine
+
+If you run memory consuming Ruby process (100GB+ for example) on huge memory machine, Ruby shows some performance issues. 
+
+### Termination
+
+The most clear issue is termination time. It consumes some seconds to terminate Ruby process though normal process finishes immediately.
+
+### Collection data type
+
+If you make a Hash object with millions of keys, you got huge overhead. This is because this behavior conflicts with GenGC algorithm. We can make GenGC friendly data structures.
+
+### Others
+
+Maybe nobody tries such memory eating ruby process so that you will be the first explorer.
+
+* **Recommendation**: Hack may be easy compare with other ideas.
+* **Prerequisites**: C and Ruby
+* **Programming areas include**: Data structure
+* **Estimated difficulty level**: Medium
+* **Potential mentors**: @ko1
+
 ## Experimental Type Annotation Syntax Support
 
 The [Crystal programming language](https://crystal-lang.org/) has demonstrated how a static type annotation syntax can be ergonomically and unambiguously added to a Ruby-like grammar, e.g.
