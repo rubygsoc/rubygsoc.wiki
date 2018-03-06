@@ -33,7 +33,8 @@ If you run memory consuming Ruby process (100GB+ for example) on huge memory mac
 
 ### Termination
 
-The most clear issue is termination time. It consumes some seconds to terminate Ruby process though normal process finishes immediately.
+The most clear issue is long termination time.
+It consumes some seconds to terminate Ruby process though normal process finishes immediately.
 
 ### Collection data type
 
