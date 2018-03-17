@@ -60,4 +60,4 @@ This project might involve adding features to CLAide (such as alias support and 
 * **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy
-* **Potential mentors**: @indirect, bundler core team, @shayonj
+* **Potential mentors**: [@segiddins](https://github.com/segiddins), bundler core team
