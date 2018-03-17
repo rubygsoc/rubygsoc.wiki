@@ -50,3 +50,14 @@ The Shopify project [bootsnap](https://github.com/Shopify/bootsnap) dramatically
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @indirect, bundler core team, @shayonj
+
+#### Refactor the Bundler CLI to use CLAide
+
+Right now, Bundler uses `thor` for it's command line interface. `thor` brings a lot of baggage, and [CLAide](https://github.com/CocoaPods/CLAide) (used in CocoaPods) has a lot of niceties, such as plugins to generate autocomplete definitions, nicely colored command help, and nested output.
+
+This project might involve adding features to CLAide (such as alias support and different strategies for processing flags), as well as [Cork](https://github.com/CocoaPods/Cork).
+
+* **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: easy
+* **Potential mentors**: @indirect, bundler core team, @shayonj
