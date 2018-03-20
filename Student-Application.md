@@ -30,4 +30,4 @@
 
 1. What else do you think we should have asked but didn't? **Propose a question of your own and answer it here.**
 
-1. Bonus question: How do you think we can we get more women interested in open source software development and science? How can we get more people from underrepresented groups involved?
+1. Bonus question: How do you think we can get more women interested in open source software development and science? How can we get more people from underrepresented groups involved?
