@@ -6,7 +6,11 @@ We are very excited to be involved in Google Summer of Code, but we can't do any
 For Students
 ============
 
-Students can submit proposals now! Applications will be accepted until until March 27, 2018, at 16:00 UTC. Proposals should include plans for the summer, including a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete list, check the [Student Application Guide](Student-Application).
+To learn more about being a student in Google Summer of Code, read the [Google Summer of Code Student Guide](https://google.github.io/gsocguides/student/).
+
+Students can submit proposals now! Applications will be accepted until until March 27, 2018, at 16:00 UTC. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
+
+Proposals should include plans for the summer, a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete guide to writing a proposal, check the [Student Application Guide](Student-Application).
 
 Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-list) or come up with some ideas of your own.
 
