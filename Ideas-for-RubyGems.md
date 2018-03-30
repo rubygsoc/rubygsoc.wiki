@@ -74,3 +74,12 @@ The `gem check` command validates installed gems. The `--doctor` option tries to
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: medium to hard
 * **Potential mentors**: @indirect, @copiousfreetime, @shayonj
+
+### Integrate functionality from `gem-web` into RubyGems gem CLI
+
+The `[gem-web](https://github.com/bitboxer/gem-web)` command provides a CLI interface to opening a gem's links in browser, allowing opening documentation, source code and website of a ruby gem provided the links are listed in the gemspec. It would be great for this functionality to be implemented inside RubyGems `gem` command itself. Porting the functionality into the RubyGems codebase, adding tests, and including the new functionality in a release should take one student about one summer worth of work.
+
+Prerequisites: Familiarity with Ruby, familiarity with RubyGems a bonus
+Programming areas include: Ruby
+Estimated difficulty level: easy
+Potential mentors: @zoras
