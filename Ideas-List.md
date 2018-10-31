@@ -5,7 +5,7 @@ There are many Ruby and Ruby-related projects that could be a good Google Summer
 * [Bundler](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Bundler)
 * [Gemstash](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Gemstash)
 * [OpenSSL](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-OpenSSL)
-* [Kypt](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Kypt)
+* [Krypt](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Krypt)
 * [Sidekiq](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Sidekiq)
 * [RMagick](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RMagick)
 * [BridgeTroll](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-BridgeTroll)
