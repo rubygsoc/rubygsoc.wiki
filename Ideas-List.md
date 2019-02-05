@@ -10,6 +10,7 @@ There are many Ruby and Ruby-related projects that could be a good Google Summer
 * [RMagick](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RMagick)
 * [BridgeTroll](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-BridgeTroll)
 * [RDoc/Hanna](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RDoc-Hanna-Hanna-Nouveau)
+* [Shrine](https://github.com/rubygsoc/rubygsoc/wiki/Shrine)
 
 ### Propose Your Own?
 
