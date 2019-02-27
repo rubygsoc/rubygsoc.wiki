@@ -7,15 +7,6 @@
 * **Estimated difficulty level**: likely hard
 * **Potential mentors**: @indirect, @bascule?, @xaviershay?
 
-### Add two-factor authentication to RubyGems.org and `gem push`
-
-Today, RubyGems.org accounts to not offer any type of 2FA. This project would involve adding support for 2FA to both the RubyGems.org Rails app and the `gem` command-line tool. Some examples of existing 2FA for command-line tools includes [npm 2fa](https://docs.npmjs.com/getting-started/using-two-factor-authentication) and [heroku 2fa](https://devcenter.heroku.com/articles/two-factor-authentication). Something similar to those would be ideal. At a minimum, that would involve a user flow to request adding 2FA, confirm the account password, display a QR code for scanning, confirm a valid code, and then update the user record in the database. It will also mean adding support to `gem push` for accounts that have 2FA.
-
-* **Prerequisites**: Familiarity with Ruby
-* **Programming areas include**: Ruby
-* **Estimated difficulty level**: easy to medium (easier if experienced with RubyGems and/or Rails)
-* **Potential mentors**: @indirect, @dwradcliffe, @shayonj, the rubygems and rubygems.org teams
-
 ### Add new kinds of Gem dependencies
 
 There have been a number of requests over the years to add in additional gem dependency categories. A full summer would probably mean implementing 2 or more of these new types of dependencies.
