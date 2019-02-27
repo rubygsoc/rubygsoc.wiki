@@ -36,7 +36,7 @@ In addition, Bundler itself is currently uninstrumented. We are very interested 
 #### Integrate functionality from `bun` into Bundler
 
 The [`bun`](https://github.com/shime/bun) command provides a CLI interface to editing Gemfiles, allowing adding and removing gems in a given bundle, including managing what groups they are added into. It would be great for this functionality to be implemented inside Bundler itself. Porting the functionality into the Bundler codebase, adding tests, and including the new functionality in a release should take one student about one summer worth of work. 
-A few commands have been already been implemented including remove and change. Work on `canonical` and `change` commands are in progress. Ideas for new features are welcome!
+A few commands have been already been implemented including [remove](https://github.com/bundler/bundler/pull/6513) and [change](https://github.com/bundler/bundler/pull/6597). Work on `canonical` and `change` commands are in progress. Ideas for new features are welcome!
 
 * **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
 * **Programming areas include**: Ruby
