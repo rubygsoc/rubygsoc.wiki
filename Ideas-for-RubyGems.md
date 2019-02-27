@@ -79,7 +79,7 @@ The [`gem-web`](https://github.com/bitboxer/gem-web) command provides a CLI inte
 
 As of this writing, rubygems.org is using rails 5.2.2. Since rails 5, rails update creates a file named `new_framework_defaults_<version>.rb` to ease migration to new default configs. You would need to find out why were the default config changed/introduced and what would be the impact on rubygems.org after each migration. With your help, we can make rubygems.org config in step with rails recommendations. 
 
-* https://github.com/rubygems/rubygems/issues/184
+* https://github.com/rubygems/rubygems.org/issues/1773
 
 * **Prerequisites**: Familiarity with Rails
 * **Programming areas include**: Rails
