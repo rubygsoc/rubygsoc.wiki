@@ -4,7 +4,7 @@
 
 1. What project do you want to work on? This can be a project that you came up with yourself, a project that you collaborated with a project maintainer or possible GSoC mentor with, or a project that you chose from [the ideas list](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List).
 
-1. Why do you like Ruby, and why do you want to work on a Ruby project in GSoC 2018?
+1. Why do you like Ruby, and why do you want to work on a Ruby project in GSoC 2019?
 
 1. Describe your **experience** with the following: Ruby, C, other languages. (No experience is okay! We use this to evaluate projects and mentors for a good fit.)
 
