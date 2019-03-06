@@ -41,7 +41,7 @@ A few commands have been already been implemented including [remove](https://git
 * **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
 * **Programming areas include**: Ruby
 * **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, bundler core team, @shayonj
+* **Potential mentors**: @indirect, bundler core team, @shayonj, @agrim123
 
 #### Integrate `bootsnap` into Bundler
 
