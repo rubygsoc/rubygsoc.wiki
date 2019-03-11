@@ -22,7 +22,7 @@ There have been a number of requests over the years to add in additional gem dep
     * https://github.com/rubygems/rubygems/issues/934
 * Exclusion dependencies - This is where gem A depends on gem B and some of the
   functionality of gem B depends on gem C. The author of gem A doesn't need
-  what is in gem C in order for gem C to work, and so doesn't want C to be
+  what is in gem C in order for gem B to work, and so doesn't want C to be
   installed.
     * https://github.com/rubygems/rubygems/issues/835
 * Build/install dependencies - these are dependencies that are necessary for the
