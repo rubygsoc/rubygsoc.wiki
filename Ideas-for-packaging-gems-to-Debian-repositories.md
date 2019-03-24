@@ -16,7 +16,7 @@ For this (can be considered this as an application task), we have wiki available
 - For any further details, feel free to text @utkarsh2102.
 
 
-* **Prerequisites**: Familiarity with Ruby, JavaScript, Debian machines and packaging (could be done during the projectm too).
-* **Programming areas include**: Ruby and a little of Javascript.
+* **Prerequisites**: Familiarity with Ruby, Debian machines and packaging (could be done during the projectm too).
+* **Programming areas include**: Ruby
 * **Estimated difficulty level**: Medium.
-* **Potential mentors**: @utkarsh2102
+* **Potential mentors**: @srudchandran
