@@ -4,7 +4,7 @@ one of the most important package among Debian ruby packages. The current versio
 In Debian, we maintain only one version of a package and since hundreds of packages are dependent on rails5, it is not easy to update to rails6. While updating, we should have a proper transition of these hundreds of packages to ensure support for rails6. The task is to fix packages that does not support rails6 which will involve intensive ruby coding, PRs to upstream etc. 
 
 **Debian Package**  
-Some useful links to Debian Packages
+Some useful links to Debian Packaging concepts.
 - https://wiki.debian.org/Packaging
 - https://wiki.debian.org/Teams/Ruby/Packaging
 - https://wiki.debian.org/PackageTransition
