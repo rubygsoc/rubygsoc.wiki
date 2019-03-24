@@ -11,7 +11,7 @@ There are many Ruby and Ruby-related projects that could be a good Google Summer
 * [BridgeTroll](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-BridgeTroll)
 * [RDoc/Hanna](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RDoc-Hanna-Hanna-Nouveau)
 * [Shrine](https://github.com/rubygsoc/rubygsoc/wiki/Shrine)
-* [Packaging gems to Debian](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-packaging-gems-to-Debian-repositories)
+* [Rails6 Package Transition in Debian](https://github.com/rubygsoc/rubygsoc/wiki/Rails6-Package-Transition-in-Debian)
 
 ### Propose Your Own?
 
