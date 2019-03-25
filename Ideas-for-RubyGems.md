@@ -75,13 +75,15 @@ The [`gem-web`](https://github.com/bitboxer/gem-web) command provides a CLI inte
 * **Estimated difficulty level**: easy
 * **Potential mentors**: @zoras
 
-### Finish Rails 5 update
+### Add autocomplete for rubygems.org search UI
 
-As of this writing, rubygems.org is using rails 5.2.2. Since rails 5, rails update creates a file named `new_framework_defaults_<version>.rb` to ease migration to new default configs. You would need to find out why were the default config changed/introduced and what would be the impact on rubygems.org after each migration. With your help, we can make rubygems.org config in step with rails recommendations. 
+We use Elasticsearch to provide search functionality used in [UI](https://rubygems.org/search/advanced) and [API](https://guides.rubygems.org/command-reference/#gem-search). A crucial missing feature is the autocomplete or Type-ahead search in UI. We hope to use [completion suggester](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-suggesters-completion.html) and Jquery. You are welcome to come up with your own ideas about ES API or JS library to use. If you chose to do so, please justify your rationale and long term maintainability of the implementation in detail.
 
-* https://github.com/rubygems/rubygems.org/issues/1773
+Bonus feature: Suggest search history on search bar focus.
 
-* **Prerequisites**: Familiarity with Rails
-* **Programming areas include**: Rails
+* https://github.com/rubygems/rubygems.org/issues/1246
+
+* **Prerequisites**: Familiarity with Rails, Elasticsearch
+* **Programming areas include**: Rails, JS, CSS
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @sonalkr132
