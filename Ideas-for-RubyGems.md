@@ -75,15 +75,19 @@ The [`gem-web`](https://github.com/bitboxer/gem-web) command provides a CLI inte
 * **Estimated difficulty level**: easy
 * **Potential mentors**: @zoras
 
-### Add autocomplete for rubygems.org search UI
+### Add autocomplete for rubygems.org search UI :mag: 
 
-We use Elasticsearch to provide search functionality used in [UI](https://rubygems.org/search/advanced) and [API](https://guides.rubygems.org/command-reference/#gem-search). A crucial missing feature is the autocomplete or Type-ahead search in UI. We hope to use [completion suggester](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-suggesters-completion.html) and Jquery. You are welcome to come up with your own ideas about ES API or JS library to use. If you chose to do so, please justify your rationale and long term maintainability of the implementation in detail.
+We use Elasticsearch for our [UI](https://rubygems.org/search/advanced) and [API](https://guides.rubygems.org/command-reference/#gem-search) search. A crucial missing feature is the autocomplete or Type-ahead feature in the UI search bar. We believe using [completion suggester](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-suggesters-completion.html) and JQuery should get the job done. However, you are free to choose an alternate Elasticsearch API and JavaScript library of your preference [[1](https://medium.com/wolox-driving-innovation/from-zero-to-hero-multimodel-autocompletion-search-with-elasticsearch-rails-3beff17fa8c6)][[2](https://hackernoon.com/elasticsearch-building-autocomplete-functionality-494fcf81a7cf)]. It would very helpful if you can justify long term maintainability of the options you are using in your proposal in detail.
 
-Bonus feature: Suggest search history on search bar focus.
+Bonus fake internet points for (Optional): 
+ - Using vanilla Javascript instead of JQuery
+ - Adding a [Javascript unit testing gem](https://www.sitepoint.com/integrate-jasmine-into-rails-for-solid-javascript-testing/) and writing Javascript tests.
+ - Suggesting search history on search bar [focus](https://developer.mozilla.org/en-US/docs/Web/API/Element/focus_event).
 
-Github Issue: [rubygems/rubygems.org#1246](https://github.com/rubygems/rubygems.org/issues/1246)
+
+Github Issue: [rubygems/rubygems.org#1246](https://github.com/rubygems/rubygems.org/issues/1246) 
 
 * **Prerequisites**: Familiarity with Rails, Elasticsearch
-* **Programming areas include**: Rails, JS, CSS
+* **Programming areas include**: Rails, Javascript/JQuery
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @sonalkr132
