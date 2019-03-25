@@ -81,7 +81,7 @@ We use Elasticsearch to provide search functionality used in [UI](https://rubyge
 
 Bonus feature: Suggest search history on search bar focus.
 
-* https://github.com/rubygems/rubygems.org/issues/1246
+Github Issue: [rubygems/rubygems.org#1246](https://github.com/rubygems/rubygems.org/issues/1246)
 
 * **Prerequisites**: Familiarity with Rails, Elasticsearch
 * **Programming areas include**: Rails, JS, CSS
