@@ -91,3 +91,17 @@ Github Issue: [rubygems/rubygems.org#1246](https://github.com/rubygems/rubygems.
 * **Programming areas include**: Rails, Javascript/JQuery
 * **Estimated difficulty level**: easy to medium
 * **Potential mentors**: @sonalkr132
+
+### Recursive tree view for gem dependencies :deciduous_tree:
+
+Gem users can make a better-informed decision about gem to pick if they can see the complete list of (recursive) dependencies they will be adding to their project. rubygems.org [gem page](https://rubygems.org/gems/activerecord) shows the direct dependencies (listed in gemspec) and it is only the second [level](https://en.wikipedia.org/wiki/Tree_(data_structure)#level) of the dependency tree of the gem. Direct dependencies may further have their own dependencies. We should recursively find all the [transitive dependencies](https://en.wikipedia.org/wiki/Transitive_dependency) of a gem and show the tree view on a separate page. Github [fork view](https://github.com/rubygems/rubygems.org/network/members) and [npmgraph.an](http://npm.anvaka.com/#/view/2d/waterline) are examples of what the view may look like. You can also propose your own design for it.
+
+Bonus Points for (Optional):
+- Considering performance implication and suggesting ways to deal with it.
+
+Github issue: [rubygems/rubygems.org#937](https://github.com/rubygems/rubygems.org/issues/937)
+
+* **Prerequisites**: Familiarity with Rails, [Tree ADT](https://en.wikipedia.org/wiki/Tree_(data_structure))
+* **Programming areas include**: Rails, CSS, JavaScript (Optional)
+* **Estimated difficulty level**: easy to medium
+* **Potential mentors**: @ecnelises, @sonalkr132
