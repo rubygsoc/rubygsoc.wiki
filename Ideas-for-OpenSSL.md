@@ -1,3 +1,21 @@
+#### Tidy up certificate chain loading
+
+https://github.com/ruby/openssl/issues/288
+
+* **Prerequisites**: Familiarity with Ruby, OpenSSL, and JRuby
+* **Programming areas include**: Ruby, C
+* **Estimated difficulty level**: medium to hard
+* **Potential mentors**: @ioquatix
+
+#### Improve cipher detection
+
+https://github.com/ruby/openssl/issues/304
+
+* **Prerequisites**: Familiarity with Ruby, OpenSSL, and JRuby
+* **Programming areas include**: Ruby, C
+* **Estimated difficulty level**: easy-medium
+* **Potential mentors**: @ioquatix
+
 #### Merge openssl gem and jruby-openssl gem
 
 These two gems implement the same gem with the same functionality, but are separate gems that do not share a test suite. Because of this, there is often inconsistent behavior between the two gems.
