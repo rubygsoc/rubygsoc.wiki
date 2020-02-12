@@ -49,36 +49,3 @@ Maybe nobody tries such memory eating ruby process so that you will be the first
 * **Programming areas include**: Data structure
 * **Estimated difficulty level**: Medium
 * **Potential mentors**: @ko1
-
-## Experimental Type Annotation Syntax Support
-
-The [Crystal programming language](https://crystal-lang.org/) has demonstrated how a static type annotation syntax can be ergonomically and unambiguously added to a Ruby-like grammar, e.g.
-
-```
-class Greeter
-  def initialize(name : String)
-    @name = name
-  end
-
-  def greet
-    puts "Hello, #{@name}"
-  end
-end
-```
-
-[Feature #9999 on bugs.ruby-lang.org](https://bugs.ruby-lang.org/issues/9999) proposes adding a similar syntax to Ruby. It has received a lot of skepticism from Ruby's core developers, but a concrete proposal of how to go about adding it in the form of running code may help make the argument, and also help foster additional research into static typing in Ruby. Similar features have landed in many languages similar to Ruby, such as Python's [PEP 484](https://www.python.org/dev/peps/pep-0484/) and [PEP 526](https://www.python.org/dev/peps/pep-0526/) or [PHP type declarations](http://php.net/manual/en/migration70.new-features.php).
-
-The goal of this project is to implement a proposed patch to MRI which implements "Feature #9999" with the suggestion of looking towards Crystal for inspiration. This would NOT involve writing a type checker: past Ruby GSoC projects in this space have shown that implementing actual type checking makes the project far too involved to be completed in the GSoC timeframe. Instead, the project would have the following concrete goals:
-
-- Extend MRI's [parse.y](https://github.com/ruby/ruby/blob/trunk/parse.y) with syntactic support for Crystal-like type annotations. Ideally the project would add most of the [type annotation syntax presently available in Crystal](https://crystal-lang.org/docs/syntax_and_semantics/types_and_methods.html)
-- Extend [Ripper](http://ruby-doc.org/stdlib-2.5.0/libdoc/ripper/rdoc/Ripper.html) (Ruby AST API) to emit type annotation information as part of the parse tree it produces. This will enable other Ruby tooling, including potential future Ruby type checkers, to consume the type information. A previous Ruby GSoC project, "StrongRuby", can be looked to for inspiration here, as it added similar type information to the AST produced by the pure Ruby [whitequark/parser](https://github.com/whitequark/parser/) project: https://github.com/strongruby/parser/compare/master...strongruby:gsoc
-- Produce a detailed proposal to include these changes in future (e.g. 3.0) releases of MRI by creating a new issue on https://bugs.ruby-lang.org in the spirit of PEP 484/526.
-
-To reiterate: this project will not involve checking types: aside from exposing type information through the Ripper API, all type information will be ignored and silently discarded at parse time, even if it contains errors which even the most rudimentary type checker should catch. However, by adding this initial support to MRI itself, the goal is to provide a foundation for future research into writing Ruby type checkers.
-
-Though this is Ruby GSoC project, since MRI is written in C the programming work will almost exclusively be in C. Students interested in undertaking this project should have a reasonably good familiarity with the C language.
-
-* **Prerequisites**: C, yacc or experience with similar (LA)LR parser generators a plus
-* **Programming areas include**: C, formal grammars, type theory
-* **Estimated difficulty level**: Difficult
-* **Potential mentors**: [@tarcieri](https://github.com/tarcieri/)
