@@ -25,3 +25,14 @@ You may find some tools already exist for Sorbet.
 
 * https://github.com/chanzuckerberg/sorbet-rails (from Rails DB schema to Sorbet RBI.)
 * https://github.com/AaronC81/sord (from YARD to Sorbet RBI.)
+
+#### XDG compliant for the toolchains
+
+The toolchains of the ruby language like rubygems, rdoc and irb is not compliant with [XDG configuration](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html). You code the users can use the XDG for their configurations
+
+You can take over https://github.com/ruby/ruby/pull/2174 or implement the new pull-request.
+
+* **Prerequisites**: Understand the linux configuration basics like dotfiles.
+* **Programming areas include**: Ruby.
+* **Estimated difficulty level**: easy-medium
+* **Potential mentors**: @hsbt and @aycabta
