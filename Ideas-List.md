@@ -2,15 +2,14 @@ There are many Ruby and Ruby-related projects that could be a good Google Summer
 
 * [MRI (Matz Ruby Interpreter)](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-MRI-(Matz-Ruby-Interpreter))
 * [RubyGems](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RubyGems)
-* [Bundler](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Bundler)
-* [Gemstash](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Gemstash)
 * [OpenSSL](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-OpenSSL)
 * [Async](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Async)
+* [Bundler](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Bundler)
+* [Shrine](https://github.com/rubygsoc/rubygsoc/wiki/Shrine)
+* [Gemstash](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Gemstash)
 * [Krypt](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Krypt)
 * [RMagick](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RMagick)
 * [BridgeTroll](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-BridgeTroll)
-* [Shrine](https://github.com/rubygsoc/rubygsoc/wiki/Shrine)
-* [Rails6 Package Transition in Debian](https://github.com/rubygsoc/rubygsoc/wiki/Rails6-Package-Transition-in-Debian)
 
 ### Propose Your Own?
 
