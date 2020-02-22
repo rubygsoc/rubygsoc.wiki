@@ -4,3 +4,4 @@ For more information check out:
 
 * [[Getting Involved]]: Onboarding instructions for students and mentors
 * [[Ideas List]]: A list of potential GSoC projects for various Ruby applications and libraries
+* [[Student Application]]: Proposal template with questions to answer
