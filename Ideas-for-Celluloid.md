@@ -8,7 +8,8 @@ These ideas are all eligible, for mentoring by [@digitalextremist](https://githu
 
 ## Overhaul Celluloid
 
-*Estimated Difficulty:* Medium
+**Estimated Difficulty:** Medium
+**Mentor Available:** @digitalextremist
 
 The process of reaching `0.18.0` got stalled mid-way through, and there are deprecation warnings and other difficulties which prevent `Celluloid` from functioning smoothly for all dependent gems.
 
