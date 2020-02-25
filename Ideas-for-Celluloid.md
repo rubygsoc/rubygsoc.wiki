@@ -6,7 +6,7 @@ The landmark gem is unmaintained now, but was its own GSoC organization in the p
 
 These ideas are all eligible, for mentoring by [@digitalextremist](https://github.com/digitalextremist), but ideally, you will propose an overhaul:
 
-# Overhaul Celluloid
+## Overhaul Celluloid
 
 The process of reaching `0.18.0` got stalled mid-way through, and there are deprecation warnings and other difficulties which prevent `Celluloid` from functioning smoothly for all dependent gems.
 
