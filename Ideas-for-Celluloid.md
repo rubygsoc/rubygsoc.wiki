@@ -1,10 +1,10 @@
-After `>60` million downloads to the main gem, the [Celluloid](https://github.com/celluloid/celluloid) suite needs an overhaul to reach `0.5.0`. The majority of these downloads are from `Ruby on Rails` and serving its community.
+After `>60` million downloads to the main gem, the [Celluloid](https://github.com/celluloid/celluloid) suite needs an overhaul to reach `0.5.0`. The majority of these downloads are from `Ruby on Rails` and serving its community, with `>17` million on `0.17.4` alone. But the landmark gem is unmaintained now.
 
-The landmark gem is unmaintained now, but was its own GSoC organization in the past, with an extensive Ideas List:
+It was its own GSoC organization in the past, with an extensive Ideas List:
 
 * https://github.com/celluloid/GSoC/wiki/Ideas-List
 
-These ideas are all eligible, for mentoring by [@digitalextremist](https://github.com/digitalextremist), but ideally, you will propose an overhaul:
+These ideas are all eligible for mentoring by [@digitalextremist](https://github.com/digitalextremist), but ideally, you will propose an overhaul to bring the gem back to life. `Celluloid` was one of the most pioneering and language-enhancing gems in all of `Ruby` and still can be, if it gets some special attention:
 
 ## Overhaul Celluloid
 
