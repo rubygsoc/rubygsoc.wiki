@@ -4,7 +4,7 @@
 Option of adding and removing owners through the web UI would facilitate friction-less transfer of gem ownership. 
 We will make owner add/remove events notifiable, ie users can opt-in to receive email notification about ownership changes of a gem.
 
-We are also hoping to add a new flow for ownership transfers, where users can make `ownership requests` for a gem with less than 100_000 downloads and updated_at time older than 12 months. when the gem owner approves the request, the requester would be added as an owner. Gem owners who are looking for new maintainers/owners would also be able to request `ownership application`.
+We are also hoping to add a new flow for ownership transfers, where users can make `ownership requests` for a gem with less than 100_000 downloads and updated_at time older than 12 months. when the gem owner approves the request, the requester would be added as an owner. Gem owners who are looking for new maintainers/owners would be able to request `ownership application`.
 
 * **Related**: [#2044](https://github.com/rubygems/rubygems.org/issues/2044), [#725](https://github.com/rubygems/rubygems.org/issues/725), [#1842](https://github.com/rubygems/rubygems.org/pull/1842)
 * **Prerequisites**: Familiarity with Ruby
