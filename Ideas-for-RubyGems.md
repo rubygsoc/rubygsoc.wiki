@@ -1,6 +1,6 @@
 ### Add gem owner add and remove in web UI of rubygems.org
 
-`gem owner -a/r` [command](https://guides.rubygems.org/command-reference/#gem-owner) is used to add or remove owners by email. This method requires that the user has `gem` CLI configures on a host.
+`gem owner -a/r` [command](https://guides.rubygems.org/command-reference/#gem-owner) is used to add or remove owners by an email. This method requires that the user has the `gem` CLI configures on a host.
 Option of adding and removing owners through the web UI would facilitate friction-less transfer of gem ownership. To avoid spamming, adding a new owner would require a confirmation from the user being added. We will update the existing [`POST - /api/v1/gems/[GEM NAME]/owners`](https://guides.rubygems.org/rubygems-org-api/) to follow the same process where a confirmation is required. Additionally,
 We will make owner add/remove events notifiable, ie users can opt-in to receive email notification about ownership changes of a gem. 
 
