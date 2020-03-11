@@ -1,11 +1,13 @@
 ### Add gem owner add and remove in web UI of rubygems.org
-- track gem ownership transfers
-- notification for gem owner change
 
-* https://github.com/rubygems/rubygems.org/pull/1842
+`gem owner -a/r` [command](https://guides.rubygems.org/command-reference/#gem-owner) is used to add or remove owners by email. This method requires that the user has `gem` CLI configures on a host.
+Option of adding and removing owners through the web UI would facilitate friction-less transfer of gem ownership. 
+We will make owner add/remove events notifiable, ie users can opt-in to receive email notification about ownership changes of a gem.
+We are also hoping to add a new flow for ownership transfers, where users can make `ownership requests` for a gem with less than 100_000 downloads and updated_at time older than 12 months. when the gem owner approves the request, the requester would be added as an owner. Gem owners who are looking for new maintainers/owners would also be able to request `ownership application`. Check [#725](https://github.com/rubygems/rubygems.org/issues/725) and [#1842](https://github.com/rubygems/rubygems.org/pull/1842) for more details about it.
+
 * **Prerequisites**: Familiarity with Ruby
 * **Programming areas include**: Ruby
-* **Estimated difficulty level**: easy
+* **Estimated difficulty level**: medium
 * **Potential mentors**: @sonalkr132
 
 ### Add new kinds of Gem dependencies
