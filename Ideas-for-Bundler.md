@@ -21,33 +21,3 @@ Building on the [TUF project for Rubygems and Rubygems.org](https://github.com/r
 * **Programming skills needed**: Competence in Ruby
 * **Estimated difficulty level**: hard
 * **Potential mentors**: @indirect, @bascule, @JustinCappos, @vladimir-v-diaz, @andremedeiros
-
-#### Integrate functionality from `bun` into Bundler
-
-The [`bun`](https://github.com/shime/bun) command provides a CLI interface to editing Gemfiles, allowing adding and removing gems in a given bundle, including managing what groups they are added into. It would be great for this functionality to be implemented inside Bundler itself. Porting the functionality into the Bundler codebase, adding tests, and including the new functionality in a release should take one student about one summer worth of work. 
-A few commands have been already been implemented including [remove](https://github.com/bundler/bundler/pull/6513) and [change](https://github.com/bundler/bundler/pull/6597). Work on `canonical` and `change` commands are in progress. Ideas for new features are welcome!
-
-* **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
-* **Programming areas include**: Ruby
-* **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, bundler core team, @shayonj, @agrim123
-
-#### Integrate `bootsnap` into Bundler
-
-The Shopify project [bootsnap](https://github.com/Shopify/bootsnap) dramatically increases require speeds for gems that are in a specific Gemfile. It would be a fantastic improvement if Bundler users could all automatically get those speed improvements. After implementing Bootsnap inside Bundler, this project would involve releasing the feature behind an opt-in config flag, accepting feedback and bug reports from users, and continuing to refine support.
-
-* **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
-* **Programming areas include**: Ruby
-* **Estimated difficulty level**: easy to medium
-* **Potential mentors**: @indirect, bundler core team, @shayonj
-
-#### Refactor the Bundler CLI to use CLAide
-
-Right now, Bundler uses `thor` for it's command line interface. `thor` brings a lot of baggage, and [CLAide](https://github.com/CocoaPods/CLAide) (used in CocoaPods) has a lot of niceties, such as plugins to generate autocomplete definitions, nicely colored command help, and nested output.
-
-This project might involve adding features to CLAide (such as alias support and different strategies for processing flags), as well as [Cork](https://github.com/CocoaPods/Cork).
-
-* **Prerequisites**: Familiarity with Ruby, familiarity with Bundler a bonus
-* **Programming areas include**: Ruby
-* **Estimated difficulty level**: easy
-* **Potential mentors**: [@segiddins](https://github.com/segiddins), bundler core team
