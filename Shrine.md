@@ -45,31 +45,3 @@ server errors. It needs to:
 * **Programming areas include:** Ruby
 * **Estimated difficulty level:** medium to hard
 * **Potential mentors:** @hmistry
-
-## 2. Image processing guide for [ImageProcessing] gem
-
-We would like to put together a guide on what are the best practices for web image processing, more specifically for generating different image versions from an original image to display on web and mobile clients. 
-
-### Problem
-
-For developers that are not familiar with various image processing techniques, it can be quite overwhelming to research as there is a lot to consider on how to generate different image versions. Yes, you can simply perform a resize of an original and call it a day, but that will work till you get complaints of artifacts or loss of image quality from users or increasing bandwidth costs due to poorly optimized file sizes as your app scales. 
-
-### Solution
-
-We would like to create a guide that discusses, at a high level, the image processing strategies, the trade offs, and the best practices. Some of the main things to consider are libraries (like libvps and ImageMagick), file size, file format, image quality, metadata, compatibility, etc. This involves  researching the different strategies and what are best practices used and what's the best way to implement it using ImageProcessing gem.
-
-Some references:
-
-https://github.com/janko/image_processing/issues/34 <br>
-https://www.smashingmagazine.com/2015/06/efficient-image-resizing-with-imagemagick/
-
-
-* **Prerequisites:** Ruby
-* **Programming areas include:** Ruby
-* **Estimated difficulty level:** medium
-* **Potential mentors:** @hmistry
-
-[Shrine]: https://github.com/shrinerb/shrine
-[Down]: https://github.com/janko/down
-[ImageProcessing]: https://github.com/janko/image_processing
-[Range requests]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Range_requests
