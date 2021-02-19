@@ -12,7 +12,7 @@ Students can submit proposals now! Applications will be accepted from March 31, 
 
 Proposals should include plans for the summer, a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete guide to writing a proposal, check the [Student Application Guide](Student-Application).
 
-Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-list) or come up with some ideas of your own.
+Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2021)) or come up with some ideas of your own.
 
 Group Chat
 ==========
