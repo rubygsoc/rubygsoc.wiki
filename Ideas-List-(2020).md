@@ -1,3 +1,5 @@
+This is the list of ideas for 2020. You may find a hint from the list too.
+
 * [[Past ideas (~2020) Ideas for Async]]
 * [[Past ideas (~2020) Ideas for BridgeTroll]]
 * [[Past ideas (~2020) Ideas for Bundler]]
