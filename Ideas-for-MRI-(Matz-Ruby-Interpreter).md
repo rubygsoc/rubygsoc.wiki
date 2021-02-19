@@ -61,3 +61,17 @@ You can take over https://github.com/ruby/ruby/pull/2174 or implement the new pu
 * **Programming areas include**: Ruby.
 * **Estimated difficulty level**: easy-medium
 * **Potential mentors**: @hsbt and @aycabta
+
+## Improve TypeProf
+
+TypeProf is a type analyzer which is bundled in Ruby 3.0. It is a kind of type inference tool; it reads a non-type-annotated Ruby program and generates a type signature of the program. See the following materials for TypeProf:
+
+* [Type Profiler: Ambitious Type Inference for Ruby 3](https://www.slideshare.net/mametter/type-profiler-ambitious-type-inference-for-ruby-3-238384550): A slide deck to introduce TypeProf (formerly known as Type Profiler)
+* [A documentation of TypeProf](https://github.com/ruby/typeprof/blob/master/doc/doc.md)
+* [TypeProf milestones and TODOs](https://github.com/ruby/typeprof/blob/master/doc/todo.md): Big milestones and random ideas to improve TypeProf
+
+As TypeProf is still preliminary, there is room for improvement. Please try TypeProf first, and propose any idea to enhance it.
+
+* Prerequisites: Ruby
+* Estimated difficulty level: Medium/Hard
+* Potential mentors: @mame
