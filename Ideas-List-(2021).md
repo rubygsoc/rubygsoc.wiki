@@ -131,9 +131,3 @@ Ask a person who is a candidate of the mentor and send an email to Koichi <ko1@a
 
 Please ask Koichi <ko1@atdot.net> about it and add your project in this project.
 Any Ruby-related projects (interpreter, eco-system, documentation, ...) are welcome.
-
-----
-
-# Past ideas (~2020)
-
-See "Past ideas (~2020)" prefix wiki pages from the right side-bar.
