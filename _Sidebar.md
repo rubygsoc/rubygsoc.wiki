@@ -1,2 +1,3 @@
-* Ideas for 2021
-* Ideas for 2020
+Ideas for 2021
+----
+Ideas for 2020
