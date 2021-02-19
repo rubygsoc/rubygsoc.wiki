@@ -38,7 +38,7 @@ The features we want to support are:
 * **Estimated difficulty level**: Medium/Hard
 * **Potential mentors**: @soutaro
 
-### Writing RBS of libraries
+### Write RBS of libraries
 
 [RBS](https://github.com/ruby/rbs) repository contains RBS files for core libraries and standard libraries. [gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) repository contains RBS files for gems.
 
