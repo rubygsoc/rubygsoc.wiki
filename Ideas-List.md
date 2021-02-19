@@ -136,16 +136,4 @@ Any Ruby-related projects (interpreter, eco-system, documentation, ...) are welc
 
 # Past ideas (~2020)
 
-There are many Ruby and Ruby-related projects that could be a good Google Summer of Code project. Each link on this page goes to a list of ideas for a particular open source project or library.
-
-* [MRI (Matz Ruby Interpreter)](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-MRI-(Matz-Ruby-Interpreter))
-* [RubyGems](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-RubyGems)
-* [Celluloid](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Celluloid)
-* [OpenSSL](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-OpenSSL)
-* [Async](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Async)
-* [Bundler](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Bundler)
-* [Shrine](https://github.com/rubygsoc/rubygsoc/wiki/Shrine)
-* [Gemstash](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Gemstash)
-* [Krypt](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-Krypt)
-* [BridgeTroll](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-for-BridgeTroll)
-
+See "Past ideas (~2020)" prefix wiki pages from the right side-bar.
