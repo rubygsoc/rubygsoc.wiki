@@ -27,7 +27,7 @@ You can propose any idea to improve the RBS toolchain. (You will find a missing 
 The features we want to support are:
 
 * Completion for type names.
-* Navigations (_jump to definition_) through RBS files.
+* Navigations (_jump to definition_) across RBS files.
 * _Find usages_ of types in RBS files.
 
 [Steep](https://github.com/soutaro/steep) provides some of the features above, and you can refer to the implementation to start working on this project.
