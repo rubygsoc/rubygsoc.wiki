@@ -8,7 +8,7 @@ For Students
 
 To learn more about being a student in Google Summer of Code, read the [Google Summer of Code Student Guide](https://google.github.io/gsocguides/student/).
 
-Students can submit proposals now! Applications will be accepted until until March 31, 2020, at 19:00 UTC. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
+Students can submit proposals now! Applications will be accepted from March 31, 2021 to April 14, 2021. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
 
 Proposals should include plans for the summer, a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete guide to writing a proposal, check the [Student Application Guide](Student-Application).
 
