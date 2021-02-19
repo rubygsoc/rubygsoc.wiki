@@ -122,10 +122,15 @@ Making new libraries which utilize Ractor (e.g. Rack-sever with Ractor) is also 
 * **Estimated difficulty level**: Easy/Medium
 * **Potential mentors**: @ko1/@hsbt
 
-## Propose Your Own?
+## [For students] Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own.
 Ask a person who is a candidate of the mentor and send an email to Koichi <ko1@atdot.net> about the project plan and mentor's recommendation.
+
+## [For mentor candidates] Propose your project?
+
+Please ask Koichi <ko1@atdot.net> about it and add your project in this project.
+Any Ruby-related projects (interpreter, eco-system, documentation, ...) are welcome.
 
 ----
 
