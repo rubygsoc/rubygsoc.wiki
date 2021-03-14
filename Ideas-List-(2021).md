@@ -122,6 +122,18 @@ Making new libraries which utilize Ractor (e.g. Rack-sever with Ractor) is also 
 * **Estimated difficulty level**: Easy/Medium
 * **Potential mentors**: @ko1/@hsbt
 
+### Tests for debugger
+
+@ko1 rewriting debug.rb, but it is hard to prepare the tests for this kind of tools.
+Please try to prepare test framework for it and write tests.
+Similar tools such as [deivid-rodriguez/byebug: Debugging in Ruby 2](https://github.com/deivid-rodriguez/byebug) will help you.
+
+* **Prerequisites**: Ruby
+* **Programming areas include**: Ruby
+* **Estimated difficulty level**: Easy/Medium
+* **Potential mentors**: @ko1
+
+
 ## [For students] Propose Your Own?
 
 If nothing on this list interests you, you can always propose your own.
