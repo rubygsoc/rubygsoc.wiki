@@ -1,4 +1,4 @@
-# Student application for Ruby GSOC 2020
+# Student application for Ruby GSOC
 
 1. **Contact information.** Please provide your email address, GitHub username, and general physical location.
 
