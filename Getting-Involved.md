@@ -1,3 +1,10 @@
+GSoC Timeline
+=============
+
+https://developers.google.com/open-source/gsoc/timeline
+
+Please respect and follow the deadlines strictly which you can see in the timeline above. Google doesn't make concession for missed deadlines or late submissions of project/reports by students/mentors.
+
 For Mentors
 ===========
 
@@ -8,7 +15,7 @@ For Students/Contributors
 
 To learn more about being a student (contributor) in Google Summer of Code, read the [Google Summer of Code Student Guide](https://google.github.io/gsocguides/student/).
 
-Students can submit proposals now! Applications will be accepted from March 31, 2021 to April 14, 2021. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
+Students can submit proposals now! Applications will be accepted from February 7, 2022 to February 21, 2022. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
 
 Proposals should include plans for the summer, a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete guide to writing a proposal, check the [Student Application Guide](Student-Application).
 
