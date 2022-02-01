@@ -3,16 +3,18 @@ For Mentors
 
 We are very excited to be involved in Google Summer of Code, but we can't do anything without mentors. Anyone can be a mentor, but we ideally look for folks with some domain expertise in the projects they mentor. You will be expected to put in at least 5-10 hours per week communicating with your student, and it will be up to assist the students and keep them on task throughout the summer.
 
-For Students
-============
+For Students/Contributors
+=========================
 
-To learn more about being a student in Google Summer of Code, read the [Google Summer of Code Student Guide](https://google.github.io/gsocguides/student/).
+To learn more about being a student (contributor) in Google Summer of Code, read the [Google Summer of Code Student Guide](https://google.github.io/gsocguides/student/).
 
 Students can submit proposals now! Applications will be accepted from March 31, 2021 to April 14, 2021. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
 
 Proposals should include plans for the summer, a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete guide to writing a proposal, check the [Student Application Guide](Student-Application).
 
-Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2021)) or come up with some ideas of your own.
+Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2022)) or come up with some ideas of your own.
+
+NB: This year, GSoC is no longer focused on only university students. It is open up to all newcomers of open source that are 18 years and older. See [this announce](https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html).
 
 Group Chat
 ==========
