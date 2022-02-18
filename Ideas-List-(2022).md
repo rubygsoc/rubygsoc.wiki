@@ -6,6 +6,12 @@ Ruby 3.0 introduced new type signature language RBS and type checking tools. Ple
 
 ## Ruby Interpreter (MRI)
 
+### Implement IO URing for Windows
+
+I would like to extend the `io-event` Ruby gem to support non-blocking IO on Windows. I have no idea whether this is possible or how much we can implement, but it looks like this is a thing that exists and in theory works: https://windows-internals.com/i-o-rings-when-one-i-o-operation-is-not-enough/ gives an overview of the new interface in Windows.
+
+Level of difficulty will be hard. Knowledge of Windows internals, C and Ruby are necessary. I can provide support and experience w.r.t. implementing non-blocking IO across a wide range of platforms, but you will need to have the necessary skills on Windows to build Ruby and the `io-event` gem extensions + use a preview build of Windows to get access to the relevant interfaces for testing.
+
 ### Make faster Ruby
 ...
 
