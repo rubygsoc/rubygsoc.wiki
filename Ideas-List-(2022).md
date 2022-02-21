@@ -22,6 +22,8 @@ Please try to make Rack applications with Ractors by solving issues.
   * Ractor compatibility: Some libraries are not Ractor compatible. Last year, a GSoC student improve this situation by solving standard libraries. However, maybe more efforts are needed for standard and 3rd party libraries.
   * Low performance: Now current Ractor has poor performance because of implementation. We will improve the performance by rewriting systems, but it is great if you find the bottleneck and improve it.
 
+This topic is not easy, and I welcome you who enjoy such difficulties.
+
 * **Prerequisites**: Ruby/C, Concurrent programming, Web application framework
 * **Programming areas include**: Concurrent programming on Ractor
 * **Estimated difficulty level**: Hard
