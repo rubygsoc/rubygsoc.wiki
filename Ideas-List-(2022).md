@@ -12,8 +12,20 @@ I would like to extend the `io-event` Ruby gem to support non-blocking IO on Win
 
 Level of difficulty will be hard. Knowledge of Windows internals, C and Ruby are necessary. I can provide support and experience w.r.t. implementing non-blocking IO across a wide range of platforms, but you will need to have the necessary skills on Windows to build Ruby and the `io-event` gem extensions + use a preview build of Windows to get access to the relevant interfaces for testing.
 
-### Make faster Ruby
-...
+### Make Rack applications with Ractors
+
+Ruby 3.0 introduced Ractor mechanism to support parallel computing.
+However, there is no Ruby servers using Ractors because of some reasons.
+Please try to make Rack applications with Ractors by solving issues.
+
+* Issues
+  * Ractor compatibility: Some libraries are not Ractor compatible. Last year, a GSoC student improve this situation by solving standard libraries. However, maybe more efforts are needed for standard and 3rd party libraries.
+  * Low performance: Now current Ractor has poor performance because of implementation. We will improve the performance by rewriting systems, but it is great if you find the bottleneck and improve it.
+
+* **Prerequisites**: Ruby/C, Concurrent programming, Web application framework
+* **Programming areas include**: Concurrent programming on Ractor
+* **Estimated difficulty level**: Hard
+* **Potential mentors**: @ko1
 
 ## JRuby
 
