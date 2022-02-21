@@ -29,6 +29,19 @@ This topic is not easy, and I welcome you who enjoy such difficulties.
 * **Estimated difficulty level**: Hard
 * **Potential mentors**: @ko1
 
+### Make a new profiler
+
+Profiling is an important technique to improve the software performance.
+Ruby has several profilers and it has several issues.
+
+Please design your best profiler compare with existing profilers.
+To apply this development topic, please explain the existing profilers and why your profiler can be better.
+
+* **Prerequisites**: Ruby/C/Profiler desgin
+* **Programming areas include**: Profiler tools
+* **Estimated difficulty level**: Medium/Hard
+* **Potential mentors**: @ko1
+
 ## JRuby
 
 ...
