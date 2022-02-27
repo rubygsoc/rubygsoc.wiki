@@ -52,7 +52,7 @@ This topic is not easy, and I welcome you who enjoy such difficulties.
 * **Estimated difficulty level**: Hard
 * **Expected outcomes**: Reference server application for next Ruby generations
 * **Expected size of project (175 or 350 hour)**: Both okay (depends on your progress)
-* **Potential mentors**: @ko1
+* **Potential mentors**: @ko1 (ko1 at atdot.net)
 
 ### Make a new profiler
 
@@ -63,11 +63,11 @@ Please design your best profiler compare with existing profilers.
 To apply this development topic, please explain the existing profilers and why your profiler can be better.
 
 * **Prerequisites**: Ruby/C/Profiler desgin
-* **Programming areas include**: Profiler tools, C, Ruby
+* **Programming areas include**: Profiler tools
 * **Expected outcomes**: Standard profiling tool for all Ruby users
 * **Estimated difficulty level**: Medium/Hard
 * **Expected size of project (175 or 350 hour)**: Both okay (depends on your progress)
-* **Potential mentors**: @ko1
+* **Potential mentors**: @ko1 (ko1 at atdot.net)
 
 ## JRuby
 
