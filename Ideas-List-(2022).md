@@ -50,6 +50,8 @@ This topic is not easy, and I welcome you who enjoy such difficulties.
 * **Prerequisites**: Ruby/C, Concurrent programming, Web application framework
 * **Programming areas include**: Concurrent programming on Ractor
 * **Estimated difficulty level**: Hard
+* **Expected outcomes**: Reference server application for next Ruby generations
+* **Expected size of project (175 or 350 hour)**: Both okay (depends on your progress)
 * **Potential mentors**: @ko1
 
 ### Make a new profiler
@@ -61,8 +63,10 @@ Please design your best profiler compare with existing profilers.
 To apply this development topic, please explain the existing profilers and why your profiler can be better.
 
 * **Prerequisites**: Ruby/C/Profiler desgin
-* **Programming areas include**: Profiler tools
+* **Programming areas include**: Profiler tools, C, Ruby
+* **Expected outcomes**: Standard profiling tool for all Ruby users
 * **Estimated difficulty level**: Medium/Hard
+* **Expected size of project (175 or 350 hour)**: Both okay (depends on your progress)
 * **Potential mentors**: @ko1
 
 ## JRuby
