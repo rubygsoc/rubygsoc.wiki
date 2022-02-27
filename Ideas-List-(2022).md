@@ -1,4 +1,27 @@
-The following ideas are examples of GSoC 2022.
+The following ideas are for GSoC 2022.
+
+Be sure you have done the following things: 
+
+1. Be sure to include whether the project is a 175 hour (medium sized) or 350 hour (large project). If it can be either please state that - per idea. This is missing from about 25% of the org apps right now. Please use the 175 hour and 350 hour designations instead of full time, half time, large, medium, or any other term.
+
+2. As stated in the [Defining a Project Idea List](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list) section of the Mentor guide, please provide the following information for each idea:
+
+
+a) a project title/description 
+
+b) more detailed description of the project (2-5+ sentences) 
+
+c) expected outcomes 
+
+d) skills required/preferred 
+
+e) possible mentors 
+
+f) expected size of project (175 or 350 hour) 
+
+g) an easy, medium or hard difficulty rating of each project.
+
+=====
 
 ## Ruby type systems
 
