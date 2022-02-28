@@ -85,7 +85,7 @@ See [the website](https://www.graalvm.org/ruby/) if you are not familiar with Tr
 
 * Optimization: Would you like to optimize some Ruby method or operation further than it has ever been? This is possible with TruffleRuby, where you can easily control what the compiler does. One can also analyze the performance of some existing program and optimize it based on built-in profilers (`--cpusampler`, `--cpusampler=flamegraph`), [compilation graphs](https://chrisseaton.com/truffleruby/basic-truffle-graphs/) and more.
 * Compatibility: Would you like to improve the compatibility of TruffleRuby so it matches CRuby even better and it's possible to run more applications on TruffleRuby? For instance by implementing Ruby 3.0 or 3.1 features?
-* Interoperability with other languages: would you like to enhance TruffleRuby's ability to interoperate with any other GraalVM language and make it more convenient? `ExecJS` and `mini_racer` backends based on GraalVM already exist. It would be interesting to add PyCall.rb.
+* Interoperability with other languages: would you like to enhance TruffleRuby's ability to interoperate with any other GraalVM language and make it more convenient? `ExecJS` and `mini_racer` backends based on GraalVM already exist. It would be interesting to add PyCall.rb, or to make more demos based on GraalVM Polyglot support.
 * Hash representation: Would you like to optimize TruffleRuby's Hash representation, to be more compact in memory and faster, similar to how it was done in CRuby? Currently Hash is a doubly-linked list + a buckets array in TruffleRuby, but we'd want something like https://blog.toit.io/hash-maps-that-dont-hate-you-1a96150b492a.
 
 For any of these:
