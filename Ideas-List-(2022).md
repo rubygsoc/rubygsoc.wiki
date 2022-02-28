@@ -93,7 +93,7 @@ For any of these:
 * Programming areas include: Performance and language semantics
 * Expected outcomes: Should be clear from each description.
 * Estimated difficulty level: Medium/Hard
-* Expected size of project (175 or 350 hour): Both OK
+* Expected size of project: 350 hours (175 hours is too short)
 * Potential mentors: @eregon
 
 Please chat with us on the [GraalVM Slack](https://www.graalvm.org/community/) channel `#truffleruby` if you are interested.
