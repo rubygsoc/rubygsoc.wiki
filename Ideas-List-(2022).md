@@ -95,7 +95,7 @@ For any of these:
 * Expected outcomes: Should be clear from each description.
 * Estimated difficulty level: Medium/Hard
 * Expected size of project: 350 hours (175 hours is too short)
-* Potential mentors: @eregon
+* Potential mentors: Benoit Daloze (@eregon)
 
 Please chat with us on the [GraalVM Slack](https://www.graalvm.org/community/) channel `#truffleruby` if you are interested.
 
