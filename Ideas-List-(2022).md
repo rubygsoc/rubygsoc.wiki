@@ -27,6 +27,18 @@ g) an easy, medium or hard difficulty rating of each project.
 
 Ruby 3.0 introduced new type signature language RBS and type checking tools. Please consider to extend the eco-system.
 
+### Let RDoc/YARD read RBS comments
+
+Currently RBS supports importing RDoc of classes and methods. This helps writing RBS files with documents and reading the docs through the RBS files, but it also causes duplications of docs in the repository.
+
+How about the opposite? Developers write documentation in RBS files and RDoc/YARD reads docs from the files. There is only one copy of the docs in the repository, tools reading docs through RBS works, and various output formats supported by RDoc/YARD will be available to RBS toolchain!
+
+- Expected Outcome: A working patch of RDoc or YARD which reads RBS comments
+- Skills required: Documentation writing experience using RDoc or YARD and Ruby coding.
+- Possible mentors: @soutaro
+- Expected size of project: 240 hours.
+- Level of difficulty: Medium
+
 ## Ruby Interpreter (MRI)
 
 ### Implement IO URing for Windows
