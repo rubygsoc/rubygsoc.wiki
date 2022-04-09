@@ -34,9 +34,9 @@ Currently RBS supports importing RDoc of classes and methods. This helps writing
 How about the opposite? Developers write documentation in RBS files and RDoc/YARD reads docs from the files. There is only one copy of the docs in the repository, tools reading docs through RBS works, and various output formats supported by RDoc/YARD will be available to RBS toolchain!
 
 - Expected Outcome: A working patch of RDoc or YARD which reads RBS comments
-- Skills required: Documentation writing experience using RDoc or YARD and Ruby coding.
+- Skills required: Documentation writing experience using RDoc or YARD and Ruby coding
 - Possible mentors: @soutaro
-- Expected size of project: 240 hours.
+- Expected size of project: Both okay (depends on your progress)
 - Level of difficulty: Medium
 
 ## Ruby Interpreter (MRI)
