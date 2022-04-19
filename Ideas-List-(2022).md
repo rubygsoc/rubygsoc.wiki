@@ -23,10 +23,6 @@ g) an easy, medium or hard difficulty rating of each project.
 
 =====
 
-## Ruby type systems
-
-Ruby 3.0 introduced new type signature language RBS and type checking tools. Please consider to extend the eco-system.
-
 ### Let RDoc/YARD read RBS comments
 
 Currently RBS supports importing RDoc of classes and methods. This helps writing RBS files with documents and reading the docs through the RBS files, but it also causes duplications of docs in the repository.
