@@ -1,10 +1,12 @@
+For [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html), the program is open to students and to expanded beginners in open source software development.
+
 The following ideas are for [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html).
 
 Be sure you have done the following things: 
 
 1. Be sure to include whether the project is a 175 hours (medium sized) or 350 hours (large project). If it can be either please state that - per idea. This is missing from about 25% of the org apps right now. Please use the 175 hours and 350 hours designations instead of full time, half time, large, medium, or any other term.
 
-2. As stated in the [Defining a Project Idea List](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list) section of the Mentor guide, please provide the following information for each idea:
+2. As stated in the [Defining a Project Idea List](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list) section of the [Mentor guide](https://google.github.io/gsocguides/mentor/), please provide the following information for each idea:
 
 a) A project title/description 
 
