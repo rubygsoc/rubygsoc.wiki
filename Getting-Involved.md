@@ -17,13 +17,13 @@ For Students/Contributors
 
 To learn more about being a student (contributor) in Google Summer of Code, read the [Google Summer of Code Student Guide](https://google.github.io/gsocguides/student/).
 
-Students can submit proposals now! Applications will be accepted from February 7, 2022 to February 21, 2022. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com) and click the "Students Apply Now" button.
+Students/Contributors can submit proposals from March 20 to April 4, 2023. Accepted applications will be announced on May 4, 2023. To submit an application, go to [the Summer of Code website](https://summerofcode.withgoogle.com).
 
 Proposals should include plans for the summer, a development timeline, time estimates with reasonable, frequent milestones, and a plan to mitigate unexpected difficulties. For a complete guide to writing a proposal, check the [Student Application Guide](Student-Application).
 
-Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2022)) or come up with some ideas of your own.
+Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2023)) or come up with some ideas of your own.
 
-NB: This year, GSoC is no longer focused on only university students. It is open up to all newcomers of open source that are 18 years and older. See [this announce](https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html).
+NB: From last year (2022), GSoC is no longer focused on only university students. It is open up to all newcomers of open source that are 18 years and older. See [this announce](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html).
 
 Group Chat
 ==========
