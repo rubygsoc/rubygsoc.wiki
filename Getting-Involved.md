@@ -10,7 +10,7 @@ For Mentors
 
 We are very excited to be involved in Google Summer of Code, but we can't do anything without mentors. Anyone can be a mentor, but we ideally look for folks with some domain expertise in the projects they mentor. You will be expected to put in at least 5-10 hours per week communicating with your student, and it will be up to assist the students and keep them on task throughout the summer.
 
-Here is a Mentor Guide from GSoC https://google.github.io/gsocguides/mentor/index
+Please have a look at the Mentor Guides from GSoC https://google.github.io/gsocguides/mentor/index
 
 For Students/Contributors
 =========================
