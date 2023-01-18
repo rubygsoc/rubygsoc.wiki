@@ -1,10 +1,12 @@
+Watch [‘Introduction to GSoC’ video](https://youtu.be/7jD2tChhrWM) to see a quick overview of the program. Read through our [contributor guide](https://google.github.io/gsocguides/student/) for important tips from past participants on preparing your proposal, what to think about if you wish to apply for the program, and everything you wanted to know about the program.
+
 # Student application for Ruby GSOC
 
 1. **Contact information.** Please provide your email address, GitHub username, and general physical location.
 
 1. What project do you want to work on? This can be a project that you came up with yourself, a project that you collaborated with a project maintainer or possible GSoC mentor with, or a project that you chose from [the ideas list](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List).
 
-1. Why do you like Ruby, and why do you want to work on a Ruby project in GSoC 2020?
+1. Why do you like Ruby, and why do you want to work on a Ruby project in GSoC?
 
 1. Describe your **experience** with the following: Ruby, C, other languages. (No experience is okay! We use this to evaluate projects and mentors for a good fit.)
 
