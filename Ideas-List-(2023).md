@@ -1,4 +1,4 @@
-For [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html), the program is open to students and to expanded beginners in open source software development.
+For [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html), the program is open to students and to beginners in open source software development.
 
 The following ideas are for [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html).
 
