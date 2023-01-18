@@ -10,6 +10,8 @@ For Open Source Organizations
 
 Check out GSoC [website](https://g.co/gsoc) to learn what it means to be a participating organization. Watch our new [GSoC Org Highlight videos](https://www.youtube.com/playlist?list=PLxNYxgaZ8RscKC8NFOyQK2YdMCrM9Gb5A) and get inspired about projects that contributors have worked on in the past.
 
+We welcome all open source organizations including ruby, ruby on rails and other alternate frameworks like sinatra, hanami, jekyll, etc. to participate under the Ruby umbrella. Please make sure you can provide a mentor for your project.
+
 For Mentors
 ===========
 
