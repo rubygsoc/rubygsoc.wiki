@@ -1,4 +1,4 @@
-The following ideas are for GSoC 2023.
+The following ideas are for [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html).
 
 Be sure you have done the following things: 
 
