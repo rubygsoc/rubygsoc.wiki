@@ -30,7 +30,7 @@ Proposals should include plans for the summer, a development timeline, time esti
 
 Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2023)) or come up with some ideas of your own.
 
-NB: From last year (2022), GSoC is no longer focused on only university students. It is open up to all newcomers of open source that are 18 years and older. See [this announce](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html).
+NB: From last year (2022), GSoC is no longer focused on only university students. It is open up to all newcomers of open source that are 18 years and older. See [this announcement](https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html).
 
 Group Chat
 ==========
