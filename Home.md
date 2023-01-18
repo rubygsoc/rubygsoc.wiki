@@ -8,7 +8,7 @@ For more information check out:
 
 ### Important dates
 
-You can find the timeline for GSoC 2023 here https://developers.google.com/open-source/gsoc/timeline
+You can find the timeline for [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html) here https://developers.google.com/open-source/gsoc/timeline
 
 * Mentoring organization application submissions: January 23 - February 7, 2023
 * **Contributor Application Period: March 20 - April 4, 2023**
