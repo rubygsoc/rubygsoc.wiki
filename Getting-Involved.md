@@ -5,12 +5,17 @@ https://developers.google.com/open-source/gsoc/timeline
 
 Please respect and follow the deadlines strictly which you can see in the timeline above. Google doesn't make concession for missed deadlines or late submissions of project/reports by students/mentors.
 
+For Open Source Organizations
+=============================
+
+Check out GSoC [website](https://g.co/gsoc) to learn what it means to be a participating organization. Watch our new [GSoC Org Highlight videos](https://www.youtube.com/playlist?list=PLxNYxgaZ8RscKC8NFOyQK2YdMCrM9Gb5A) and get inspired about projects that contributors have worked on in the past.
+
 For Mentors
 ===========
 
 We are very excited to be involved in Google Summer of Code, but we can't do anything without mentors. Anyone can be a mentor, but we ideally look for folks with some domain expertise in the projects they mentor. You will be expected to put in at least 5-10 hours per week communicating with your student, and it will be up to assist the students and keep them on task throughout the summer.
 
-Please have a look at the Mentor Guides from GSoC https://google.github.io/gsocguides/mentor/index
+Take a look through the GSoC [mentor guide](https://google.github.io/gsocguides/mentor/) to learn about what it means to be part of Google Summer of Code, how to prepare your community, gather excited mentors, create achievable project ideas, and tips for applying.
 
 For Students/Contributors
 =========================
