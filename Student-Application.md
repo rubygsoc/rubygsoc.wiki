@@ -1,6 +1,6 @@
 Watch [‘Introduction to GSoC’ video](https://youtu.be/7jD2tChhrWM) to see a quick overview of the program. Read through our [contributor guide](https://google.github.io/gsocguides/student/) for important tips from past participants on preparing your proposal, what to think about if you wish to apply for the program, and everything you wanted to know about the program.
 
-# Student application for Ruby GSOC
+# Student/Contributor application for Ruby GSOC
 
 1. **Contact information.** Please provide your email address, GitHub username, and general physical location.
 
