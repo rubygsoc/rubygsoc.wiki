@@ -3,16 +3,17 @@ Welcome to the Wiki for the Ruby Google Summer of Code project!
 For more information check out:
 
 * [[Getting Involved]]: Onboarding instructions for students and mentors
-* [[Ideas List (2022)]]: A list of potential GSoC projects for various Ruby applications and libraries
+* [[Ideas List (2023)]]: A list of potential GSoC projects for various Ruby applications and libraries
 * [[Student Application]]: Proposal template with questions to answer
 
 ### Important dates
 
-You can find the timeline for GSoC 2022 here https://developers.google.com/open-source/gsoc/timeline
+You can find the timeline for GSoC 2023 here https://developers.google.com/open-source/gsoc/timeline
 
-* Mentoring application submission deadline: February 21, 2022
-* **Student Application Period: April 4, 2022 - April 19, 2022**
-* Student Projects Announced: May 20, 2022
-* Coding: June 13, 2022 - September 12, 2022
-* Students Submit Code and Final Evaluations: September 12 - 19, 2022
-* Results Announced: September 22, 2022
+* Mentoring organization application submissions: January 23 - February 7, 2023
+* **Contributor Application Period: March 20, 2023 - April 4, 2023**
+* Accepted Contributor Projects Announced: May 4, 2023
+* Coding: May 29 - July 10 - August 21, 2023
+* Contributor Submit Code and Final Evaluations Deadline: August 28, 2023
+* Results Announced: September 5, 2023
+* Contributor evaluation submission deadline for extended projects: November 6, 2023
