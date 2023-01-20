@@ -96,7 +96,7 @@ There are always projects to work on for JRuby. Stop by our [Matrix chat](https:
 * **Expected outcomes**: See project descriptions
 * **Estimated difficulty level**: Medium/Hard
 * **Expected size of project (175 or 350 hour)**: 175 is allowable but priority would be given to students that can commit to 350 hours
-* **Potential mentors**: @headius, @enebo, @kares
+* **Potential mentors**: [Charles Oliver Nutter (@headius)](https://github.com/headius), [Tom Enebo (@enebo)](https://github.com/enebo), [Karol Bucek (@kares)](https://github.com/kares)
 
 ## TruffleRuby
 
