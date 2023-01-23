@@ -38,26 +38,6 @@ I can provide support and experience w.r.t. implementing non-blocking IO across 
 - Expected size of project: 240 hours.
 - Level of difficulty: Hard.
 
-### Make Rack applications with Ractors
-
-Ruby 3.0 introduced Ractor mechanism to support parallel computing.
-However, there is no Ruby servers using Ractors because of some reasons.
-Please try to make Rack applications with Ractors by solving issues.
-
-* Issues
-  * Ractor compatibility: Some libraries are not Ractor compatible. Last year, a GSoC student had improved this situation by solving standard libraries. However, maybe more efforts are needed for standard and 3rd party libraries.
-  * Low performance: Now current Ractor has poor performance because of implementation. We will improve the performance by rewriting systems, but it is great if you find the bottleneck and improve it.
-  * You may need to make new web server (http1 or http2) with Ractors.
-
-This topic is not easy, and I welcome you who enjoy such difficulties.
-
-* **Prerequisites**: Ruby/C, Concurrent programming, Web application framework
-* **Programming areas include**: Concurrent programming on Ractor
-* **Estimated difficulty level**: Hard
-* **Expected outcomes**: Reference server application for next Ruby generations
-* **Expected size of project (175 or 350 hour)**: Both okay (depends on your progress)
-* **Potential mentors**: @ko1 (ko1 at atdot.net)
-
 ### Make a new profiler
 
 Profiling is an important technique to improve the software performance.
