@@ -22,7 +22,7 @@ f) Expected size of project (175 or 350 hours)
 
 g) An easy, medium or hard difficulty rating of each project.
 
-=====
+***
 
 ## Ruby Interpreter (MRI)
 
@@ -96,6 +96,8 @@ For any of these:
 * Potential mentors: Benoit Daloze (@eregon), Duncan MacGregor
 
 Please chat with us on the [GraalVM Slack](https://www.graalvm.org/community/) channel `#truffleruby` if you are interested.
+
+***
 
 ## [For contributors] Propose Your Own?
 
