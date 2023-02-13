@@ -35,7 +35,7 @@ I can provide support and experience w.r.t. implementing non-blocking IO across 
 - Expected Outcome: A working implementation of IO URing in the `io-event` gem for Windows.
 - Skills required: Knowledge of Windows internals, C and Ruby are necessary.
 - Possible mentors: @ioquatix
-- Expected size of project: 240 hours.
+- Expected size of project: 175 hours.
 - Level of difficulty: Hard.
 
 ### Make a new profiler
