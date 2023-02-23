@@ -2,7 +2,11 @@ For [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-s
 
 The following ideas are for [GSoC 2023](https://opensource.googleblog.com/2022/11/get-ready-for-google-summer-of-code-2023.html).
 
-Be sure you have done the following things: 
+* [Ideas for the standard Ruby Interpreter (MRI)](#mri)
+* [Ideas for JRuby](#jruby)
+* [Ideas for TruffleRuby](#truffleruby)
+
+When adding an idea, be sure you have done the following things: 
 
 1. Be sure to include whether the project is a 175 hours (medium sized) or 350 hours (large project). If it can be either please state that - per idea. This is missing from about 25% of the org apps right now. Please use the 175 hours and 350 hours designations instead of full time, half time, large, medium, or any other term.
 
@@ -24,7 +28,7 @@ g) An easy, medium or hard difficulty rating of each project.
 
 ***
 
-## Ruby Interpreter (MRI)
+## Ruby Interpreter (MRI) <a id="mri"></a>
 
 ### Implement IO URing for Windows
 
@@ -53,7 +57,7 @@ To apply this development topic, please explain the existing profilers and why y
 * **Expected size of project (175 or 350 hour)**: Both okay (depends on your progress)
 * **Potential mentors**: @ko1 (ko1 at atdot.net)
 
-## JRuby
+## JRuby <a id="jruby"></a>
 
 [JRuby home page](https://www.jruby.org) | [JRuby github](https://github.com/jruby/jruby)
 
@@ -78,7 +82,7 @@ There are always projects to work on for JRuby. Stop by our [Matrix chat](https:
 * **Expected size of project (175 or 350 hour)**: 175 is allowable but priority would be given to students that can commit to 350 hours
 * **Potential mentors**: [Charles Oliver Nutter (@headius)](https://github.com/headius), [Tom Enebo (@enebo)](https://github.com/enebo), [Karol Bucek (@kares)](https://github.com/kares)
 
-## TruffleRuby
+## TruffleRuby <a id="truffleruby"></a>
 
 See [the website](https://www.graalvm.org/ruby/) if you are not familiar with TruffleRuby.
 
