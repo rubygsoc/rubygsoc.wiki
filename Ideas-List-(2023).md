@@ -63,24 +63,35 @@ To apply this development topic, please explain the existing profilers and why y
 
 There are always projects to work on for JRuby. Stop by our [Matrix chat](https://matrix.to/#/#jruby:matrix.org) if you have ideas or questions!
 
-### Ideas
+### General Expectations
 
-* **Conversion of JRuby's OpenSSL library away from Bouncy Castle** - JRuby has an API-compatible Ruby OpenSSL API ([jruby-openssl](https://github.com/jruby/jruby-openssl) that heavily leans on the Bouncy Castle cryptography library. However, Bouncy Castle maintenance has slowed in recent years, and we would like to get closer to a pure JDK solution or use one of the available wrappers around the real OpenSSL or other commonly used equivalents. Project scale would be partial conversion, since there's a lot of library here.
-* **Optimization of unoptimized call paths** - JRuby performance has been very good for many years, but there remains a large number of Ruby patterns that are unoptimized. These have started to become more important as users lean heavily on features like prepend, refinements, and Java integration. This project would take key benchmarks and profile them for method calls and allocations, looking to find opportunities to optimize code that has not been given much attention. The full complement of JVM profiling tools will work fine with JRuby.
-* **Missing features from Ruby 2.7-3.1** - The current version of JRuby, 9.4, is compatible with Ruby 3.1. The previous version was compatible with 2.6, so we had to implement three versions worth of features to release 9.4. Some of those features were left behind: [3.0](https://github.com/jruby/jruby/issues/7459), [3.1](https://github.com/jruby/jruby/issues/7460). This project would choose a few major features to implement. Java or Ruby would be acceptable implementation languages for most features.
-* **Ruby 3.2 features and spec tests** - Ruby 3.2 was released in December 2022, shortly after the release of JRuby 9.4. We would like to have support for [Ruby 3.2 features](https://github.com/jruby/jruby/issues/7517) in our next big release, currently planned as JRuby 9.5 later this year.
-* **Comprehensive benchmarking suite and reporting system** - The focus of the JRuby team has always been compatibility first and performance second, but we have a need for a more complete, trackable benchmarking rig. There are many available benchmarks spread across many repositories. This project would leverage those repositories and work done by other Ruby implementations to build a trackable benchmark report we can use to measure progress on optimization goals.
-* **Multi-backend Ruby Hash** - Currently JRuby has a single bucket-style Hash implementation. Many times in recent years we have had a need for other implementations: small hashes for passing keyword arguments; concurrency-safe hashes for threaded environments; Java Map-based hashes to wrap standard Java Maps with Ruby logic; direct-addressing hashes for memory locality and compactness. These would all require that our Hash be broken into an abstract base and child implementations that can vary depending on needs.
-* **Specialized String types** - JRuby implements string in one way, as a wrapper around a ByteList that contains an array of bytes, a length, and a starting offset. We have a need for a way to wrap other types of String data with the same Ruby API, such as for passing Java String around without converting to bytes, or implementing "packed" Strings that contain all of their characters within the object itself. This project would require breaking our String into an abstract base and child implementations to suit different situations.
-
-### Expectations
-
-* **Prerequisites**: Java and Ruby language familiarity
+* **Prerequisites**:
+  * Java language familiarity at a Java 8 or higher level (lambdas, etc)
+  * Ruby language familiarity, at least beginner to moderate level
+  * Ability to install, run, and build JVM-based projects (our build is complicated but well-automated)
 * **Programming areas include**: Data structures, object-oriented design, cryptography, compilation strategies (as needed per project)
 * **Expected outcomes**: See project descriptions
 * **Estimated difficulty level**: Medium/Hard
-* **Expected size of project (175 or 350 hour)**: 175 is allowable but priority would be given to students that can commit to 350 hours
 * **Potential mentors**: [Charles Oliver Nutter (@headius)](https://github.com/headius), [Tom Enebo (@enebo)](https://github.com/enebo), [Karol Bucek (@kares)](https://github.com/kares)
+
+### Ideas
+
+Most projects could be either medium or large scale (175 or 350 hours) but priority will be given to students that commit to larger projects.
+
+* **Optimization of unoptimized call paths** - JRuby performance has been very good for many years, but there remains a large number of Ruby patterns that are unoptimized. These have started to become more important as users lean heavily on features like prepend, refinements, and Java integration. This project would take key benchmarks and profile them for method calls and allocations, looking to find opportunities to optimize code that has not been given much attention. The full complement of JVM profiling tools will work fine with JRuby.
+  * Level of difficulty: Advanced, will require the use of Java's bytecode, method handles, and invokedynamic. Work will be in JRuby's JIT compiler.
+* **Missing features from Ruby 2.7-3.1** - The current version of JRuby, 9.4, is compatible with Ruby 3.1. The previous version was compatible with 2.6, so we had to implement three versions worth of features to release 9.4. Some of those features were left behind: [3.0](https://github.com/jruby/jruby/issues/7459), [3.1](https://github.com/jruby/jruby/issues/7460). This project would choose a few major features to implement. Java or Ruby would be acceptable implementation languages for most features.
+  * Level of difficulty: Moderate to advanced, depending on the features
+* **Ruby 3.2 features and spec tests** - Ruby 3.2 was released in December 2022, shortly after the release of JRuby 9.4. We would like to have support for [Ruby 3.2 features](https://github.com/jruby/jruby/issues/7517) in our next big release, currently planned as JRuby 9.5 later this year.
+  * Level of difficulty: Moderate to advanced, depending on the features
+* **Comprehensive benchmarking suite and reporting system** - The focus of the JRuby team has always been compatibility first and performance second, but we have a need for a more complete, trackable benchmarking rig. There are many available benchmarks spread across many repositories. This project would leverage those repositories and work done by other Ruby implementations to build a trackable benchmark report we can use to measure progress on optimization goals.
+  * Level of difficulty: Moderate; many solutions exist, so part of this project will evaluate options, setting something up for JRuby and part will be increasing the set of benchmarks.
+* **Multi-backend Ruby Hash** - Currently JRuby has a single bucket-style Hash implementation. Many times in recent years we have had a need for other implementations: small hashes for passing keyword arguments; concurrency-safe hashes for threaded environments; Java Map-based hashes to wrap standard Java Maps with Ruby logic; direct-addressing hashes for memory locality and compactness. These would all require that our Hash be broken into an abstract base and child implementations that can vary depending on needs.
+  * Level of difficulty: Moderate to advanced; knowledge of Java refactoring tools and patterns will be necessary.
+* **Specialized String types** - JRuby implements string in one way, as a wrapper around a ByteList that contains an array of bytes, a length, and a starting offset. We have a need for a way to wrap other types of String data with the same Ruby API, such as for passing Java String around without converting to bytes, or implementing "packed" Strings that contain all of their characters within the object itself. This project would require breaking our String into an abstract base and child implementations to suit different situations.
+  * Level of difficult: Moderate to advanced; Refactoring etc.
+* **Conversion of JRuby's OpenSSL library away from Bouncy Castle** - JRuby has an API-compatible Ruby OpenSSL API ([jruby-openssl](https://github.com/jruby/jruby-openssl) that heavily leans on the Bouncy Castle cryptography library. However, Bouncy Castle maintenance has slowed in recent years, and we would like to get closer to a pure JDK solution or use one of the available wrappers around the real OpenSSL or other commonly used equivalents. Project scale would be partial conversion, since there's a lot of library here.
+  * Level of difficulty: Advanced; knowledge of cryptography, public/private keys, certificate validation may be necessary.
 
 ## TruffleRuby <a id="truffleruby"></a>
 
