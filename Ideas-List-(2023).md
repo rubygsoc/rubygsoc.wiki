@@ -5,6 +5,7 @@ The following ideas are for [GSoC 2023](https://opensource.googleblog.com/2022/1
 * [Ideas for the standard Ruby Interpreter (MRI)](#mri)
 * [Ideas for JRuby](#jruby)
 * [Ideas for TruffleRuby](#truffleruby)
+* [Ideas for Scarpe](#scarpe)
 
 When adding an idea, be sure you have done the following things: 
 
@@ -115,6 +116,21 @@ For any of these:
 * Potential mentors: Benoit Daloze (@eregon), Duncan MacGregor
 
 Please chat with us on the [GraalVM Slack](https://www.graalvm.org/community/) channel `#truffleruby` if you are interested.
+
+## Scarpe <a id="scarpe"></a>
+
+[Scrape](https://github.com/scarpe-team/scarpe) is an early prototype to resurrect the [shoes library](https://github.com/shoes/shoes3) on top of an html/css/js stack. Shoes is a graphical app kit for ruby; we can build GUI apps using it and run it anywhere ruby runs (which is basically everywhere from windows, mac, linux, Raspberry Pi, IoT devices, etc). 
+"Scarpe" means shoes in Italian. "Scarpe" also means [Shoes](https://github.com/shoes/shoes-deprecated) in modern Ruby and webview!
+
+### Ideas
+
+Scarpe isn't feature complete with any version of Shoes (yet?). We're initially targeting Shoes Classic.
+
+- Expected Outcome: Add features to make Scarpe feature complete wrt Shoes Classic
+- Skills required: Knowledge of HTML,CSS/JS and Ruby are necessary.
+- Possible mentors: @Maaarcocr
+- Expected size of project: 350 hours.
+- Level of difficulty: Easy.
 
 ***
 
