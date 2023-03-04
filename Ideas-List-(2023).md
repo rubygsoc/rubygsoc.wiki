@@ -129,7 +129,7 @@ Scarpe isn't feature complete with any version of Shoes (yet?). We're initially 
 - Expected Outcome: Add features to make Scarpe feature complete wrt Shoes Classic
 - Skills required: Knowledge of HTML,CSS/JS and Ruby are necessary.
 - Possible mentors: @Maaarcocr
-- Expected size of project: 350 hours.
+- Expected size of project: 175 hours.
 - Level of difficulty: Easy.
 
 ***
