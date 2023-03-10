@@ -119,7 +119,7 @@ Please chat with us on the [GraalVM Slack](https://www.graalvm.org/community/) c
 
 ## Scarpe <a id="scarpe"></a>
 
-[Scrape](https://github.com/scarpe-team/scarpe) is an early prototype to resurrect the [shoes library](https://github.com/shoes/shoes3) on top of an html/css/js stack. Shoes is a graphical app kit for ruby; we can build GUI apps using it and run it anywhere ruby runs (which is basically everywhere from windows, mac, linux, Raspberry Pi, IoT devices, etc). 
+[Scarpe](https://github.com/scarpe-team/scarpe) is an early prototype to resurrect the [shoes library](https://github.com/shoes/shoes3) on top of an html/css/js stack. Shoes is a graphical app kit for ruby; we can build GUI apps using it and run it anywhere ruby runs (which is basically everywhere from windows, mac, linux, Raspberry Pi, IoT devices, etc). 
 "Scarpe" means shoes in Italian. "Scarpe" also means [Shoes](https://github.com/shoes/shoes-deprecated) in modern Ruby and webview!
 
 ### Ideas
