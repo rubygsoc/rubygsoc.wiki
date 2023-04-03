@@ -126,10 +126,10 @@ Please chat with us on the [GraalVM Slack](https://www.graalvm.org/community/) c
 
 Scarpe isn't feature complete with any version of Shoes (yet?). We're initially targeting Shoes Classic.
 
-- Expected Outcome: Add features to make Scarpe feature complete wrt Shoes Classic
+- Expected Outcome: Add features to make Scarpe feature complete wrt Shoes Classic and make Scarpe user friendly (docs, examples, website)
 - Skills required: Knowledge of HTML,CSS/JS and Ruby are necessary.
 - Possible mentors: @Maaarcocr
-- Expected size of project: 175 hours.
+- Expected size of project: 350 hours.
 - Level of difficulty: Easy.
 
 ***
