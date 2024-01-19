@@ -1,0 +1,74 @@
+The following ideas are for [GSoC 2024](https://opensource.googleblog.com/2023/11/google-summer-of-code-2024-celebrating-20th-year.html).
+
+* [Ideas for the standard Ruby Interpreter (MRI)](#mri)
+* [Ideas for JRuby](#jruby)
+* [Ideas for TruffleRuby](#truffleruby)
+* [Ideas for Scarpe](#scarpe)
+
+When adding an idea, be sure you have done the following things: 
+
+1. Be sure to include whether the project is a 175 hours (medium sized) or 350 hours (large project). If it can be either please state that - per idea. This is missing from about 25% of the org apps right now. Please use the 175 hours and 350 hours designations instead of full time, half time, large, medium, or any other term.
+
+2. As stated in the [Defining a Project Idea List](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list) section of the [Mentor guide](https://google.github.io/gsocguides/mentor/), please provide the following information for each idea:
+
+a) A project title/description 
+
+b) More detailed description of the project (2-5+ sentences) 
+
+c) Expected outcomes 
+
+d) Skills required/preferred 
+
+e) Possible mentor(s)
+
+f) Expected size of project (175 or 350 hours) 
+
+g) An easy, medium or hard difficulty rating of each project.
+
+***
+
+## Ruby Interpreter (MRI) <a id="mri"></a>
+
+## JRuby <a id="jruby"></a>
+
+[JRuby home page](https://www.jruby.org) | [JRuby github](https://github.com/jruby/jruby)
+
+There are always projects to work on for JRuby. Stop by our [Matrix chat](https://matrix.to/#/#jruby:matrix.org) if you have ideas or questions!
+
+### General Expectations
+
+* **Prerequisites**:
+  * Java language familiarity at a Java 8 or higher level (lambdas, etc)
+  * Ruby language familiarity, at least beginner to moderate level
+  * Ability to install, run, and build JVM-based projects (our build is complicated but well-automated)
+* **Programming areas include**: Data structures, object-oriented design, cryptography, compilation strategies (as needed per project)
+* **Expected outcomes**: See project descriptions
+* **Estimated difficulty level**: Medium/Hard
+* **Potential mentors**: [Charles Oliver Nutter (@headius)](https://github.com/headius), [Tom Enebo (@enebo)](https://github.com/enebo), [Karol Bucek (@kares)](https://github.com/kares)
+
+### Ideas
+
+Most projects could be either medium or large scale (175 or 350 hours) but priority will be given to students that commit to larger projects.
+
+* **Fixing Rails test failures** - Ruby on Rails is a large and complex framework that exercises a huge portion of Ruby's features. Because of this, it serves as one of the key compatibility tests for a Ruby implementation. JRuby runs most of Rails' own test cases, but we have never achieved 100% compatibility. Sometimes this is due to small behavior differences (float rounding, for example) and other times it's due to features that JRuby has never implemented. Start at the top and work your way down, and improve JRuby's compatibility for Rails users.
+  * **Level of difficulty:** Moderate to advanced, depending on the test failures and work required.
+* **Update the Warbler app-in-a-WAR-file utility** - Because it is a JVM-based application, JRuby makes it possible to package up an entire Ruby application in a JAR or WAR file, including all dependencies. This is usually done using the Warbler library, but Warbler has not been updated in many years. We would like to work with a student to clean up, update, and get a fresh release of Warbler out for users deploying JRuby apps in a single file.
+  * **Level of difficulty:** Moderate
+* **Optimization of unoptimized call paths** - JRuby performance has been very good for many years, but there remains a large number of Ruby patterns that are unoptimized. These have started to become more important as users lean heavily on features like prepend, refinements, and Java integration. This project would take key benchmarks and profile them for method calls and allocations, looking to find opportunities to optimize code that has not been given much attention. The full complement of JVM profiling tools will work fine with JRuby.
+  * **Level of difficulty:** Advanced, will require the use of Java's bytecode, method handles, and invokedynamic. Work will be in JRuby's JIT compiler.
+* **Missing features from Ruby 2.7-3.1** - The current version of JRuby, 9.4, is compatible with Ruby 3.1. The previous version was compatible with 2.6, so we had to implement three versions worth of features to release 9.4. Some of those features were left behind: [3.0](https://github.com/jruby/jruby/issues/7459), [3.1](https://github.com/jruby/jruby/issues/7460). This project would choose a few major features to implement. Java or Ruby would be acceptable implementation languages for most features.
+  * **Level of difficulty:** Moderate to advanced, depending on the features
+* **Ruby 3.2 and 3.3 features and spec tests** - Ruby 3.2 was released in December 2022, shortly after the release of JRuby 9.4. Ruby 3.3 was released in December 2023. We would like to have support for [Ruby 3.2 features](https://github.com/jruby/jruby/issues/7517) and [Ruby 3.3 features](https://github.com/jruby/jruby/issues/8029) in our next big release, currently planned as JRuby 9.5 later this year.
+  * **Level of difficulty:** Moderate to advanced, depending on the features
+* **Comprehensive benchmarking suite and reporting system** - The focus of the JRuby team has always been compatibility first and performance second, but we have a need for a more complete, trackable benchmarking rig. There are many available benchmarks spread across many repositories. This project would leverage those repositories and work done by other Ruby implementations to build a trackable benchmark report we can use to measure progress on optimization goals.
+  * **Level of difficulty:** Moderate; many solutions exist, so part of this project will evaluate options, setting something up for JRuby and part will be increasing the set of benchmarks.
+* **Multi-backend Ruby Hash** - Currently JRuby has a single bucket-style Hash implementation. Many times in recent years we have had a need for other implementations: small hashes for passing keyword arguments; concurrency-safe hashes for threaded environments; Java Map-based hashes to wrap standard Java Maps with Ruby logic; direct-addressing hashes for memory locality and compactness. These would all require that our Hash be broken into an abstract base and child implementations that can vary depending on needs.
+  * **Level of difficulty:** Moderate to advanced; knowledge of Java refactoring tools and patterns will be necessary.
+* **Specialized String types** - JRuby implements string in one way, as a wrapper around a ByteList that contains an array of bytes, a length, and a starting offset. We have a need for a way to wrap other types of String data with the same Ruby API, such as for passing Java String around without converting to bytes, or implementing "packed" Strings that contain all of their characters within the object itself. This project would require breaking our String into an abstract base and child implementations to suit different situations.
+  * **Level of difficulty:** Moderate to advanced; Refactoring etc.
+* **Conversion of JRuby's OpenSSL library away from Bouncy Castle** - JRuby has an API-compatible Ruby OpenSSL API ([jruby-openssl](https://github.com/jruby/jruby-openssl) that heavily leans on the Bouncy Castle cryptography library. However, Bouncy Castle maintenance has slowed in recent years, and we would like to get closer to a pure JDK solution or use one of the available wrappers around the real OpenSSL or other commonly used equivalents. Project scale would be partial conversion, since there's a lot of library here.
+  * **Level of difficulty:** Advanced; knowledge of cryptography, public/private keys, certificate validation may be necessary.
+
+## TruffleRuby <a id="truffleruby"></a>
+
+## Scarpe <a id="scarpe"></a>
