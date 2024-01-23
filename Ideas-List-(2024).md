@@ -7,7 +7,11 @@ The following ideas are for [GSoC 2024](https://opensource.googleblog.com/2023/1
 
 When adding an idea, be sure you have done the following things: 
 
-1. Be sure to include whether the project is a 175 hours (medium sized) or 350 hours (large project). If it can be either please state that - per idea. This is missing from about 25% of the org apps right now. Please use the 175 hours and 350 hours designations instead of full time, half time, large, medium, or any other term.
+1. Be sure to include whether the size of the project
+  * 90 hours (small project)
+  * 175 hours (medium sized)
+  * 350 hours (large project)
+If it can be either please state that - per idea. Please use the 90 hours, 175 hours or 350 hours designations instead of full time, half time, large, medium, small or any other term.
 
 2. As stated in the [Defining a Project Idea List](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list) section of the [Mentor guide](https://google.github.io/gsocguides/mentor/), please provide the following information for each idea:
 
@@ -21,7 +25,7 @@ d) Skills required/preferred
 
 e) Possible mentor(s)
 
-f) Expected size of project (175 or 350 hours) 
+f) Expected size of project (90, 175 or 350 hours) 
 
 g) An easy, medium or hard difficulty rating of each project.
 
