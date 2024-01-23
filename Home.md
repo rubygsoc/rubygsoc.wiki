@@ -8,7 +8,7 @@ For more information check out:
 
 ### Important dates
 
-You can find the timeline for [GSoC 2024](https://developers.google.com/open-source/gsoc/timeline) here https://developers.google.com/open-source/gsoc/timeline
+You can find the timeline for [GSoC 2024](https://opensource.googleblog.com/2023/11/google-summer-of-code-2024-celebrating-20th-year.html) here https://developers.google.com/open-source/gsoc/timeline
 
 * Mentoring organization application submissions: January 22 - February 6, 2024
 * **Contributor Application Period: March 18 - April 2, 2024**
