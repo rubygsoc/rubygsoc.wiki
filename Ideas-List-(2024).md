@@ -50,7 +50,7 @@ The `IO#close` method is a fundamental part of Ruby's IO operations, responsible
 - **Expected Outcome**: The successful completion of this project will result in a working implementation of IO#close that significantly improves the efficiency of closing IO streams in Ruby. This implementation should demonstrate a noticeable performance improvement in IO-heavy applications, particularly those that involve numerous blocking operations.
 - **Skills required**: : Applicants should have a deep understanding of Ruby, particularly its IO subsystem and performance optimization techniques. Proficiency in C, as Ruby's core is written in C, is also necessary to implement changes at the interpreter level. Familiarity with algorithm optimization and complexity analysis is essential to successfully redesign the `IO#close` method for better performance.
 - **Possible mentors**: @ioquatix
-- **Expected size of project**: 175-350 hours.
+- **Expected size of project**: 175 hours.
 - **Level of difficulty**: Medium to Hard. This project presents a challenging problem that requires a moderate understanding of Ruby's internals.
 
 ## JRuby <a id="jruby"></a>
