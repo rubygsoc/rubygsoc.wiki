@@ -51,7 +51,7 @@ The `IO#close` method is a fundamental part of Ruby's IO operations, responsible
 - **Skills required**: : Applicants should have a deep understanding of Ruby, particularly its IO subsystem and performance optimization techniques. Proficiency in C, as Ruby's core is written in C, is also necessary to implement changes at the interpreter level. Familiarity with algorithm optimization and complexity analysis is essential to successfully redesign the `IO#close` method for better performance.
 - **Possible mentors**: @ioquatix
 - **Expected size of project**: 175-350 hours.
-- **Level of difficulty**: Medium to Hard.
+- **Level of difficulty**: Medium to Hard. This project presents a challenging problem that requires a moderate understanding of Ruby's internals.
 
 ## JRuby <a id="jruby"></a>
 
