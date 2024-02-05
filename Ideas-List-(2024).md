@@ -35,24 +35,22 @@ g) An easy, medium or hard difficulty rating of each project.
 
 ### Implement `IO::Buffer` RubySpec specifications
 
-Convert existing tests to a RubySpec.
+Ruby's `IO::Buffer` is a crucial component for efficient input/output operations, providing a buffer between Ruby applications and the underlying operating systems. This project aims to convert existing tests for `IO::Buffer` into a comprehensive RubySpec specification. RubySpec is a project aimed at writing a complete, executable specification of the Ruby programming language, ensuring compatibility and consistency across different Ruby implementations. By converting existing tests into RubySpec, we can provide a more standardized set of tests which can be executed on different Ruby implementations and thus progress towards a standardised interface for Ruby.
 
-[More detailed description of the project (2-5+ sentences)]
-
-- **Expected Outcome**: [A working implementation of ...]
-- **Skills required**: [Knowledge of Ruby(, .. and ...) is necessary.]
+- **Expected Outcome**: The successful completion of this project will result in a RubySpec test suite for the `IO::Buffer` class, covering all its critical functionalities and behaviors.
+- **Skills required**: Applicants should have a solid understanding of Ruby, including its syntax, semantics, and standard library, particularly the IO classes. Familiarity with test writing, especially in the context of RubySpec or RSpec, is highly beneficial.
 - **Possible mentors**: @ioquatix
-- **Expected size of project**: 90 or 175 or 350 hours.
-- **Level of difficulty**: Easy.
+- **Expected size of project**: 90 hours.
+- **Level of difficulty**: Easy. This project is an excellent opportunity for individuals looking to contribute to Ruby's core with a focus on standardization and documentation, without the need for deep technical changes to the language itself.
 
 ### Improve implementation of `IO#close`
 
-The current implementation is O(N) where N is the number of blocking operations. Partial implementation (past PR) is available.
+The `IO#close` method is a fundamental part of Ruby's IO operations, responsible for closing an IO stream and freeing up system resources. However, the current implementation of `IO#close` exhibits O(N) complexity, where N is the number of blocking operations. This inefficiency can lead to performance bottlenecks in IO-heavy applications. A past pull request (PR) attempted to address this issue but was only a partial solution. This project aims to revisit the problem, analyze the shortcomings of the previous implementation, and develop a more efficient solution that reduces the complexity of closing IO streams.
 
-- **Expected Outcome**: [A working implementation of ...]
-- **Skills required**: [Knowledge of Ruby(, .. and ...) is necessary.]
+- **Expected Outcome**: The successful completion of this project will result in a working implementation of IO#close that significantly improves the efficiency of closing IO streams in Ruby. This implementation should demonstrate a noticeable performance improvement in IO-heavy applications, particularly those that involve numerous blocking operations.
+- **Skills required**: : Applicants should have a deep understanding of Ruby, particularly its IO subsystem and performance optimization techniques. Proficiency in C, as Ruby's core is written in C, is also necessary to implement changes at the interpreter level. Familiarity with algorithm optimization and complexity analysis is essential to successfully redesign the `IO#close` method for better performance.
 - **Possible mentors**: @ioquatix
-- **Expected size of project**: 90 or 175 or 350 hours.
+- **Expected size of project**: 175-350 hours.
 - **Level of difficulty**: Medium to Hard.
 
 ## JRuby <a id="jruby"></a>
@@ -94,6 +92,16 @@ Most projects could be either medium or large scale (175 or 350 hours) but prior
     * **Level of difficulty:** Moderate to advanced; Refactoring etc.
 9. **Conversion of JRuby's OpenSSL library away from Bouncy Castle** - JRuby has an API-compatible Ruby OpenSSL API ([jruby-openssl](https://github.com/jruby/jruby-openssl) that heavily leans on the Bouncy Castle cryptography library. However, Bouncy Castle maintenance has slowed in recent years, and we would like to get closer to a pure JDK solution or use one of the available wrappers around the real OpenSSL or other commonly used equivalents. Project scale would be partial conversion, since there's a lot of library here.
     * **Level of difficulty:** Advanced; knowledge of cryptography, public/private keys, certificate validation may be necessary.
+
+### Implement a Native IO Event Loop for the `io-event` Gem for JRuby
+
+The `io-event` gem currently lacks a native IO event loop for JRuby, which is essential for efficient non-blocking IO operations. This project aims to implement a native IO event loop by adapting the efficient selector code from the `NIO4r` codebase to the `io-event` gem. This implementation will not only enhance the performance of non-blocking IO operations in JRuby but also expand the implementations functionality to include features such as efficient `process_wait`, efficient context switching of fibers, and handling ready lists.
+
+- **Expected Outcome**: The successful completion of this project will result in the `io-event` gem having a native IO event loop for JRuby, significantly improving the efficiency and performance of non-blocking IO operations. In addition, the full interface of the `io-event` selector interface should be implemented.
+- **Skills required**: : Applicants should possess a strong understanding of Ruby, particularly JRuby, and its IO subsystem. Experience with Java, as JRuby runs on the JVM, is crucial for integrating native extensions. Familiarity with the `NIO4r` codebase or similar event-driven IO libraries will be highly beneficial.
+- **Possible mentors**: @ioquatix
+- **Expected size of project**: 175-350 hours.
+- **Level of difficulty**: Medium to Hard.
 
 ## TruffleRuby <a id="truffleruby"></a>
 
