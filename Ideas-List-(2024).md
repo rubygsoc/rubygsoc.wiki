@@ -33,8 +33,27 @@ g) An easy, medium or hard difficulty rating of each project.
 
 ## Ruby Interpreter (MRI) <a id="mri"></a>
 
-* Implement `IO::Buffer` RubySpec specifications (easy). Convert existing tests to a RubySpec. @ioquatix is the mentor.
-* Improve implementation of `IO#close` (medium-hard). The current implementation is O(N) where N is the number of blocking operations. Partial implementation (past PR) is available. @ioquatix is the mentor.
+### Implement `IO::Buffer` RubySpec specifications
+
+Convert existing tests to a RubySpec.
+
+[More detailed description of the project (2-5+ sentences)]
+
+- Expected Outcome: [A working implementation of ...]
+- Skills required: [Knowledge of Ruby(, .. and ...) is necessary.]
+- Possible mentors: @ioquatix
+- Expected size of project: 90 or 175 or 350 hours.
+- Level of difficulty: Easy.
+
+### Improve implementation of `IO#close`
+
+The current implementation is O(N) where N is the number of blocking operations. Partial implementation (past PR) is available.
+
+- Expected Outcome: [A working implementation of ...]
+- Skills required: [Knowledge of Ruby(, .. and ...) is necessary.]
+- Possible mentors: @ioquatix
+- Expected size of project: 90 or 175 or 350 hours.
+- Level of difficulty: Medium to Hard.
 
 ## JRuby <a id="jruby"></a>
 
