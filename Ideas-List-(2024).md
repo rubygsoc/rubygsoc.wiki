@@ -39,21 +39,21 @@ Convert existing tests to a RubySpec.
 
 [More detailed description of the project (2-5+ sentences)]
 
-- Expected Outcome: [A working implementation of ...]
-- Skills required: [Knowledge of Ruby(, .. and ...) is necessary.]
-- Possible mentors: @ioquatix
-- Expected size of project: 90 or 175 or 350 hours.
-- Level of difficulty: Easy.
+- **Expected Outcome**: [A working implementation of ...]
+- **Skills required**: [Knowledge of Ruby(, .. and ...) is necessary.]
+- **Possible mentors**: @ioquatix
+- **Expected size of project**: 90 or 175 or 350 hours.
+- **Level of difficulty**: Easy.
 
 ### Improve implementation of `IO#close`
 
 The current implementation is O(N) where N is the number of blocking operations. Partial implementation (past PR) is available.
 
-- Expected Outcome: [A working implementation of ...]
-- Skills required: [Knowledge of Ruby(, .. and ...) is necessary.]
-- Possible mentors: @ioquatix
-- Expected size of project: 90 or 175 or 350 hours.
-- Level of difficulty: Medium to Hard.
+- **Expected Outcome**: [A working implementation of ...]
+- **Skills required**: [Knowledge of Ruby(, .. and ...) is necessary.]
+- **Possible mentors**: @ioquatix
+- **Expected size of project**: 90 or 175 or 350 hours.
+- **Level of difficulty**: Medium to Hard.
 
 ## JRuby <a id="jruby"></a>
 
