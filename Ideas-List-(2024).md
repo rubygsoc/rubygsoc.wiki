@@ -2,8 +2,6 @@ The following ideas are for [GSoC 2024](https://opensource.googleblog.com/2023/1
 
 * [Ideas for the standard Ruby Interpreter (MRI)](#mri)
 * [Ideas for JRuby](#jruby)
-* [Ideas for TruffleRuby](#truffleruby)
-* [Ideas for Scarpe](#scarpe)
 
 When adding an idea, be sure you have done the following things: 
 
@@ -102,7 +100,3 @@ The `io-event` gem currently lacks a native IO event loop for JRuby, which is es
 - **Possible mentors**: @ioquatix
 - **Expected size of project**: 175-350 hours.
 - **Level of difficulty**: Medium to Hard.
-
-## TruffleRuby <a id="truffleruby"></a>
-
-## Scarpe <a id="scarpe"></a>
