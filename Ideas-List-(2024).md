@@ -67,7 +67,7 @@ Ideas:
 * And more
 
 The achievements will help Ruby newbies to try Ruby language.
-If you want to join this idea, please send me your ideas *and* what the differences between current irb console, debug.gem console and VSCode debug console.
+If you want to join this idea, please send me your ideas and how to make it.
 
 - **Skills required**: Ruby, Rails and VSCode extension. The person who knows what difference with irb console and Ruby debugger's console on VSCode.
 - **Possible mentors**: @ko1
