@@ -51,6 +51,29 @@ The `IO#close` method is a fundamental part of Ruby's IO operations, responsible
 - **Expected size of project**: 175 hours.
 - **Level of difficulty**: Medium to Hard. This project presents a challenging problem that requires a moderate understanding of Ruby's internals.
 
+### VSCode Ruby REPL
+
+debug.gem provides REPL functionality on VSCode. However this feature is only used on debugging.
+This project implement lovely REPL functionality on VSCode with debug.gem.
+
+Ideas:
+
+* Implement easy way to launch Ruby REPL on VSCode
+* Implement attractive programming features
+  * Ruby programming interactive tutorial tour
+  * Canvas programming features on VSCode with [Processing](https://processing.org/) like features
+* Integrate with Rails console
+* Advanced ideas: Integration with Wasm compiled Ruby with VSCode.
+* And more
+
+The achievements will help Ruby newbies to try Ruby language.
+If you want to join this idea, please send me your ideas *and* what the differences between current irb console, debug.gem console and VSCode debug console.
+
+- **Skills required**: Ruby, Rails and VSCode extension. The person who knows what difference with irb console and Ruby debugger's console on VSCode.
+- **Possible mentors**: @ko1
+- **Expected size of project**: 90 hours.
+- **Level of difficulty**: Easy.
+
 ## JRuby <a id="jruby"></a>
 
 [JRuby home page](https://www.jruby.org) | [JRuby github](https://github.com/jruby/jruby)
