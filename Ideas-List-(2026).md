@@ -1,4 +1,4 @@
-Welcome! This is the central hub for project ideas for the **Ruby Organization** in Google Summer of Code (GSoC) 2026.
+Welcome! This is the central hub for project ideas for the **Ruby Organization** in [Google Summer of Code (GSoC) 2026](https://opensource.googleblog.com/2025/12/shape-future-with-google-summer-of-code.html).
 
 We are looking for mentors and sub-projects from across the Ruby ecosystem (including Rails, Hanami, SciRuby, etc.) to submit project proposals. This year, Google is placing a special emphasis on projects within the **AI, Security, and Machine Learning** domains. We highly encourage ideas that help Ruby stay at the forefront of these fields.
 
@@ -19,6 +19,8 @@ To ensure our application is successful, every project idea **must** follow the 
 ---
 
 ### 🛠 How to add your idea
+
+Follow the format layout while [Defining a Project Idea List](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list) specified in the [Mentor guide](https://google.github.io/gsocguides/mentor/), please provide the following information for each idea:
 
 Please copy the template below, create a new section under the appropriate category (AI/ML, Security, or General Ruby), and fill in the details.
 
