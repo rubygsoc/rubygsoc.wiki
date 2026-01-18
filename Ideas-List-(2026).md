@@ -33,6 +33,12 @@ g) An easy, medium or hard difficulty rating of each project.
 
 ## Ruby AI <a id="rubyai"></a>
 
+###
+
 ## Ruby Security <a id="rubysecurity"></a>
 
+###
+
 ## Ruby ML <a id="rubyml"></a>
+
+###
