@@ -5,6 +5,9 @@ For more information check out:
 * [[Getting Involved]]: Onboarding instructions for contributors and mentors
 * [[Ideas List (2026)]]: A list of potential GSoC projects for various Ruby applications and libraries
 * [[Student Application]]: Proposal template with questions to answer
+* [[GSoC 2026 Mentor Guide]:(https://google.github.io/gsocguides/mentor/)](https://google.github.io/gsocguides/mentor/) 
+* [[Roles and Responsibilities]:(https://developers.google.com/open-source/gsoc/help/responsibilities)](https://developers.google.com/open-source/gsoc/help/responsibilities)
+* [[Defining a Great Project Ideas List]: (https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
 
 ### Important dates
 
