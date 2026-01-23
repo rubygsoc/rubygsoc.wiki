@@ -58,7 +58,7 @@ Please copy the template below, create a new section under the appropriate categ
 
 *(Add your general ideas here...)*
 
-## Rage
+## Rage Framework
 
 [Rage Homepage](https://rage-rb.dev) | [Rage GitHub](https://github.com/rage-rb/rage)
 
