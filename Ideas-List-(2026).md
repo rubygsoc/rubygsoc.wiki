@@ -122,6 +122,86 @@ Please copy the template below, create a new section under the appropriate categ
 * **Mentors**: @tonekk @daz-codes
 * **Domain**: Core Ruby
 
+## LowType
+
+LowType provides optional inline type annotations and type checking in Ruby, all without a build step. Simply include LowType in a class and types are checked per environment, or ignored and just treated as type annotations, depending on user configuration.
+
+[LowType GitHub](https://github.com/low-rb/low_type)
+
+### 1. Support boolean and enum types
+
+* **Description**: LowType supports Ruby's standard types (String, Array, Integer, etc.) as well as "complex types" that are defined by LowType itself (Tuple, Status, Headers) which allow more complex behaviour from a type. For example `Status` type is a subclass of `Integer` and will check that the number provided is a valid HTTP Status Code. Complex types are defined in `lib/types/complex_types.rb` and can be added to using the existing types as a guide.
+
+* **Expected Outcome**:
+A boolean type in a method definition will look like:
+```ruby
+def my_method(my_var: Boolean | false)
+```
+Where `Boolean` is the type and `false` is the default value if the arg is not supplied.
+
+An enum type in a method defintion will look like:
+```ruby
+def my_method(my_var: Enum["red", "orange", "yellow"] | "red")
+```
+Where `"blue"` is the default value and `"red", "orange", "yellow"` are the allowed values for the enum.
+
+An enum type in a `type()` method will look like:
+```ruby
+color = type Enum["red", "orange", "yellow"] | arg
+```
+Where `arg` is the name of the variable representing the value or argument that we are validating and `"red", "orange", "yellow"` are the allowed values for the enum.
+
+* **Skills Required**: Ruby, understanding of [Type Expressions](https://github.com/low-rb/low_type?tab=readme-ov-file#lowtype)
+* **Difficulty**: Easy
+* **Project Size**: Small (90h)
+* **Mentors**: @maedi
+* **Domain**: Core Ruby
+
+### 2. Evaluate constants in their original binding
+
+* **Description**: Currently types are evaluated in the binding of LowType, which uses refinements (avoids monkey patching) to implement Array/Hash types with a collection style Array[T]/Hash[T] syntax. We need to evaluate user supplied types like `CustomClass` in the binding of the class from where the type was originally defined. This can be done by getting the constant's full namespace via `FileParser` and evaluating that (`::CustomModule::CustomClass`) or evaluating the type in its original binding/context:
+
+> "Ruby constants can be evaluated in another namespace by utilizing module_eval or const_get on the target module, or by passing a binding to eval. To access TargetModule::CONST from a different scope, use TargetModule.const_get(:CONST) or TargetModule::CONST"
+
+See [Scope](https://github.com/low-rb/low_type?tab=readme-ov-file#scope) and research "ruby refinements" and "ruby execution context" for more information.
+
+* **Expected Outcome**: Use `const_get` and `class_eval` to evaluate user-defined constants in their original binding.
+* **Skills Required**: Ruby, Ruby modules/namespaces, Ruby bindings (execution context)
+* **Difficulty**: Medium
+* **Project Size**: Small (90h)
+* **Mentors**: @maedi
+* **Domain**: Core Ruby
+
+### 3. Re-evaluate typed arguments without types
+
+* **Description**:  When `config.type_checking` is disabled we currently prepend a "shim" method that ignores validating the types in the user's code. So when calling a previously typed method there is always a guard method to go through. This impacts performance by adding additional method calls in the prepended "shim" method. Instead let's rewrite the method to contain no types at all.
+
+Benefits:
+- Improve performance (no "shim" method)
+- Simplify debugging (one less step)
+- Shorten stack traces (one less line)
+
+* **Expected Outcome**: Rewrite the method's params to be "untyped". We would likely use eval() to do this, which allows us override the method in memory on class load. We can also mirror the line numbers of the original method by suppling them to eval(). Use `low_methods` available on the class to find metadata on the method params and their types, and/or use `FileParser` to access the original method definition as a string and rewrite this string to be without types.
+
+* **Skills Required**: Ruby, Ruby's PRISM, Ruby's eval()
+* **Difficulty**: Medium
+* **Project Size**: Medium (175h)
+* **Mentors**: @maedi
+* **Domain**: Core Ruby
+
+### 4. Integrate LowType with RBS
+
+* **Description**: Ruby Signature files are the standard Ruby way to define the types of your class, via a corresponding file that just contains type definitions. These files are traditionally generated manually or inferred via certain tools to varying degrees of accuracy. Exporting LowType's inline type annotations to RBS sig files will allow LowType to be integrated into the core Ruby ecosystem and be integrated with other type checking tools such as Steep.
+
+What makes this project hard is the familiarity needed with RBS, and the skillset needed to generate sig files using PRISM, from the metadata supplied by LowType.
+
+* **Expected Outcome**: A very simple command line tool (CLI) that when called generates the mirrored sig versions of our typed files when run. Ruby Gems provide a way to easily install a CLI command for your gem when the gem is installed. Call this command `lowtype`.
+* **Skills Required**: Ruby, RBS, PRISM, CLI
+* **Difficulty**: Hard
+* **Project Size**: Large (350h)
+* **Mentors**: @maedi
+* **Domain**: Core Ruby
+
 ---
 
 ### 💡 Pro-Tip for Mentors:
