@@ -69,7 +69,7 @@ Please copy the template below, create a new section under the appropriate categ
 * **Skills Required**: Ruby, Ruby on Rails, Cryptography fundamentals
 * **Difficulty**: Hard
 * **Project Size**: Large (350h)
-* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny)
+* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny), Josef Šimánek (@simi)
 * **Domain**: Security
 
 ### Bundle Audit
@@ -79,7 +79,7 @@ Please copy the template below, create a new section under the appropriate categ
 * **Skills Required**: Ruby, Bundler internals
 * **Difficulty**: Medium
 * **Project Size**: Medium (175h)
-* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny)
+* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny), Josef Šimánek (@simi)
 * **Domain**: Security
 
 ---
