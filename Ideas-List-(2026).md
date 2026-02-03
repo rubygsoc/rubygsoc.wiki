@@ -58,6 +58,32 @@ Please copy the template below, create a new section under the appropriate categ
 
 *(Add your general ideas here...)*
 
+---
+
+## RubyGems.org 
+
+### Event Transparency Logs
+
+* **Description**: RubyGems.org currently lacks transparency into critical package registry events such as gem publications, ownership changes, and deletions, making it difficult to detect supply chain compromises or unauthorized modifications. This project proposes implementing a Merkle tree–based transparency log that records these events in an immutable, append-only structure. The log will provide cryptographically verifiable records that allow maintainers to detect unexpected changes and enable security researchers to audit the Ruby ecosystem.
+* **Expected Outcome**: A working proof-of-concept transparency log system integrated into RubyGems.org that captures and cryptographically logs critical registry events, with verification APIs and a basic interface for maintainers to monitor their packages.
+* **Skills Required**: Ruby, Ruby on Rails, Cryptography fundamentals
+* **Difficulty**: Hard
+* **Project Size**: Large (350h)
+* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny)
+* **Domain**: Security
+
+### Bundle Audit
+
+* **Description**: Ruby developers currently lack official tooling to automatically detect known vulnerabilities in their dependencies, leaving many unaware of security risks. Although the community-maintained bundler-audit tool exists, it requires separate installation and manual execution, resulting in inconsistent adoption. This project aims to integrate ruby-advisory-db directly into Bundler to provide automatic vulnerability scanning as part of the standard workflow.
+* **Expected Outcome**: Bundler ships with built-in `bundle audit` functionality that checks dependencies against ruby-advisory-db and optionally warns users during `bundle install` when vulnerable gems are detected.
+* **Skills Required**: Ruby, Bundler internals
+* **Difficulty**: Medium
+* **Project Size**: Medium (175h)
+* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny)
+* **Domain**: Security
+
+---
+
 ## Rage Framework
 
 [Rage Homepage](https://rage-rb.dev) | [Rage GitHub](https://github.com/rage-rb/rage)
@@ -121,6 +147,8 @@ Please copy the template below, create a new section under the appropriate categ
 * **Project Size**: Medium (175h)
 * **Mentors**: @tonekk @daz-codes
 * **Domain**: Core Ruby
+
+---
 
 ## LowType
 
