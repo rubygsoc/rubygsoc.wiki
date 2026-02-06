@@ -44,19 +44,13 @@ Please copy the template below, create a new section under the appropriate categ
 
 *Focus: Libraries for LLMs, data processing, tensor manipulation, and AI-driven automation.*
 
-*(Add your AI/ML ideas here...)*
-
 ## 🛡 Security & Infrastructure Ideas
 
 *Focus: Cryptography, vulnerability scanning, secure Gem management, and Ruby core security improvements.*
 
-*(Add your Security ideas here...)*
-
 ## 💎 General Ruby & Ecosystem Ideas
 
 *Focus: Performance improvements, developer tooling, and community-driven features.*
-
-*(Add your general ideas here...)*
 
 ---
 
