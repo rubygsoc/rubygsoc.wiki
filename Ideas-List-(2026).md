@@ -163,7 +163,7 @@ Where `Boolean` is the type and `false` is the default value if the arg is not s
 
 An enum type in a method defintion will look like:
 ```ruby
-def my_method(my_var: Enum["red", "orange", "yellow"] | "red")
+def my_method(my_var: Enum["red", "orange", "yellow"] | "blue")
 ```
 Where `"blue"` is the default value and `"red", "orange", "yellow"` are the allowed values for the enum.
 
