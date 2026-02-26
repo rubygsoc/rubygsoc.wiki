@@ -230,4 +230,4 @@ What makes this project hard is the familiarity needed with RBS, and the skillse
 
 When drafting your ideas, think about the "First 5 Minutes" for a contributor. Providing a small "warm-up" task or a link to relevant documentation in your description helps attract the best candidates early on!
 
-For any questions, please reach out via our [Discord Channel](https://discord.gg/W2YeZ3sE) or DM [zoras](https://www.linkedin.com/in/zoras/).
+For any questions, please reach out via our [Discord Channel](https://discord.gg/QhtN8Deeub) or DM [zoras](https://www.linkedin.com/in/zoras/).
