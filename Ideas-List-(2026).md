@@ -63,17 +63,17 @@ Please copy the template below, create a new section under the appropriate categ
 * **Skills Required**: Ruby, Ruby on Rails, Cryptography fundamentals
 * **Difficulty**: Hard
 * **Project Size**: Large (350h)
-* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny), Josef Šimánek (@simi)
+* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny)
 * **Domain**: Security
 
-### Bundle Audit
+### Ruby Vulnerability Warnings
 
-* **Description**: Ruby developers currently lack official tooling to automatically detect known vulnerabilities in their dependencies, leaving many unaware of security risks. Although the community-maintained bundler-audit tool exists, it requires separate installation and manual execution, resulting in inconsistent adoption. This project aims to integrate ruby-advisory-db directly into Bundler to provide automatic vulnerability scanning as part of the standard workflow.
-* **Expected Outcome**: Bundler ships with built-in `bundle audit` functionality that checks dependencies against ruby-advisory-db and optionally warns users during `bundle install` when vulnerable gems are detected.
-* **Skills Required**: Ruby, Bundler internals
+* **Description**: Users of gems don’t have an official way to be notified when using vulnerable gems.  In this project, we will start with surfacing vulnerability warnings in RubyGems.org.  We will explore how best to integrate with https://github.com/rubysec. Note: Due to their GPL licensing, we cannot directly incorporate their functionality.
+* **Expected Outcome**: RubyGems.org will present vulnerability warnings on gems that have known vulnerabilities.
+* **Skills Required**: Ruby, Ruby on Rails
 * **Difficulty**: Medium
 * **Project Size**: Medium (175h)
-* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny), Josef Šimánek (@simi)
+* **Mentors**: Colby Swandale (@colby-swandale), Jenny Shen (@jenshenny)
 * **Domain**: Security
 
 ---
