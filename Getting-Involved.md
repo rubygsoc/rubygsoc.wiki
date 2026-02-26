@@ -32,12 +32,14 @@ Have a look at our [ideas page](https://github.com/rubygsoc/rubygsoc/wiki/Ideas-
 
 NB: From last year (2022), GSoC is no longer focused on only university students. It is open up to all newcomers of open source that are 18 years and older. See [this announcement](https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html).
 
-Group Chat
+Discord Server
 ==========
 
-A lot of mentors and students hang out at the `#rubygsoc` channel on the Bundler/RubyGems Slack account. You can join in by [filling your email in on this page](https://bundler-slackin.herokuapp.com).
+We strongly encourage you to join our Discord server to connect with mentors and the community, ask questions and refine your proposal: https://discord.gg/QhtN8Deeub
 
 Mailing List
 ============
 
 Ruby's GSoC also has a mailing list, the [rubygsoc google group](https://groups.google.com/forum/?hl=en#!forum/rubygsoc).
+
+Looking forward to your participation 🚀
