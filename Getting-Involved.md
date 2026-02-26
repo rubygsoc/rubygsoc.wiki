@@ -35,7 +35,7 @@ NB: From last year (2022), GSoC is no longer focused on only university students
 Discord Server
 ==========
 
-We strongly encourage you to join our Discord server to connect with mentors and the community, ask questions and refine your proposal: https://discord.gg/QhtN8Deeub
+We strongly encourage you to [join our Discord server](https://discord.gg/QhtN8Deeub) to connect with mentors and the community, ask questions and refine your proposal: 
 
 Mailing List
 ============
