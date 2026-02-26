@@ -80,7 +80,7 @@ Please copy the template below, create a new section under the appropriate categ
 
 ## Rage Framework
 
-[Rage Homepage](https://rage-rb.dev) | [Rage GitHub](https://github.com/rage-rb/rage)
+[Rage Homepage](https://rage-rb.dev) | [Rage GitHub](https://github.com/rage-rb/rage) | [GSoC 2026: Getting Started with Rage](https://github.com/rage-rb/rage/discussions/211)
 
 ### Observability: Metrics & Context Propagation
 * **Description**: To run Rage in production at scale, it needs robust observability. This project addresses two critical gaps in running Rage at scale: Context Propagation and Runtime Metrics. This project aims to close these gaps, making Rage fully observable out of the box.
@@ -97,8 +97,8 @@ Please copy the template below, create a new section under the appropriate categ
 * **Domain**: Core Ruby
 
 ### HTTP Streaming
-* **Description**: Modern applications (like ChatGPT) rely heavily on HTTP Streaming to deliver content incrementally. Rage is built on fibers, making it a perfect candidate for handling long-running requests. Currently, Rage buffers responses, which prevents this behavior. This project aims to unlock real-time capabilities in Rage by implementing support for Chunked Transfer Encoding and, potentially, Server-Sent Events (SSE). Crucially, the API must be designed to be protocol agnostic: while the underlying transport will initially be HTTP/1.1, the interface must be abstract enough to support HTTP/2 streams in the future.
-* **Expected Outcome**: Core support for Chunked Transfer Encoding within the Rage engine, and a developer-friendly public API for streaming data (including a helper for Server-Sent Events) that abstracts away the underlying transport protocol.
+* **Description**: Modern applications (like ChatGPT) rely heavily on HTTP Streaming to deliver content incrementally. Rage is built on fibers, making it a perfect candidate for handling long-running requests. Currently, Rage buffers responses, which prevents this behavior. This project aims to unlock real-time capabilities in Rage by implementing support for Chunked Transfer Encoding. Crucially, the API must be designed to be protocol agnostic: while the underlying transport will initially be HTTP/1.1, the interface must be abstract enough to support HTTP/2 streams in the future.
+* **Expected Outcome**: Core support for Chunked Transfer Encoding within the Rage engine, and a developer-friendly public API for streaming data that abstracts away the underlying transport protocol.
 * **Skills Required**:
   * **Networking:** Understanding HTTP/1.1 and HTTP/2 protocols, buffering, and sockets.
   * **Rack:** Understanding the Rack interface and body proxies.
