@@ -226,6 +226,19 @@ What makes this project hard is the familiarity needed with RBS, and the skillse
 
 ---
 
+### Bring Scarpe (shoes) to the TUI
+* **Description**: Scarpe is a revival of shoes, a GUI library from _why. Scarpe was originally developed to target the web platform and as such it mostly runs on browsers. We are now in a revival of TUIs and I think the Shoes DSL would actually be really good to make simple (and complex) TUIs. Let's build that future then. 
+* **Expected Outcome**: By the end of the project I would like to see 2 main deliverables: 
+- a scarpe/shoes implementation that targets TUIs, we should be able to write demo apps of different complexity, but the ideal end state here is to deliver something akin to claude code (not as feature-full, as it's anyway a demo). 
+- ideally we should also contribute a low level library to create higher level TUI libraries. Currently I see the environment begin quite fragmented and we do not seem to have a sweet medium for a simple C API that can act at the common medium for most TUIs. An example of a similar effort is opentui, but it seems to be possibly too interlinked with React. 
+* **Skills Required**: Ruby, C (or Rust/Zig with C FFI bindings), TUIs
+* **Difficulty**: Medium or Hard, depending how deep we go into creating a general use tui low level library. 
+* **Project Size**: Medium / Large, same as aboce
+* **Mentors**: Marco Concetto Rudilosso, GitHub handle: Maaarcocr
+* **Domain**: Core Ruby / TUIs
+
+---
+
 ### 💡 Pro-Tip for Mentors:
 
 When drafting your ideas, think about the "First 5 Minutes" for a contributor. Providing a small "warm-up" task or a link to relevant documentation in your description helps attract the best candidates early on!
