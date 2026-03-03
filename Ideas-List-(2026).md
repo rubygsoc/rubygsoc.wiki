@@ -226,7 +226,7 @@ What makes this project hard is the familiarity needed with RBS, and the skillse
 
 ---
 
-### Bring Scarpe (shoes) to the TUI
+### Bring Scarpe (shoes) to the TUI (https://github.com/scarpe-team/scarpe)
 * **Description**: Scarpe is a revival of shoes, a GUI library from _why. Scarpe was originally developed to target the web platform and as such it mostly runs on browsers. We are now in a revival of TUIs and I think the Shoes DSL would actually be really good to make simple (and complex) TUIs. Let's build that future then. 
 * **Expected Outcome**: By the end of the project I would like to see 2 main deliverables: 
 - a scarpe/shoes implementation that targets TUIs, we should be able to write demo apps of different complexity, but the ideal end state here is to deliver something akin to claude code (not as feature-full, as it's anyway a demo). 
