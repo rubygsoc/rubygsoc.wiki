@@ -161,11 +161,11 @@ def my_method(my_var: Boolean | false)
 ```
 Where `Boolean` is the type and `false` is the default value if the arg is not supplied.
 
-An enum type in a method defintion will look like:
+An enum type in a method definition will look like:
 ```ruby
 def my_method(my_var: Enum["red", "orange", "yellow"] | "blue")
 ```
-Where `"blue"` is the default value and `"red", "orange", "yellow"` are the allowed values for the enum.
+Where `"blue"` is the default value and `"red", "orange", "yellow"` are the allowed values for the enum (it will error on class load because "blue" is not allowed by the Enum).
 
 An enum type in a `type()` method will look like:
 ```ruby
@@ -181,7 +181,7 @@ Where `arg` is the name of the variable representing the value or argument that 
 
 ### 2. Evaluate constants in their original binding
 
-* **Description**: Currently types are evaluated in the binding of LowType, which uses refinements (avoids monkey patching) to implement Array/Hash types with a collection style Array[T]/Hash[T] syntax. We need to evaluate user supplied types like `CustomClass` in the binding of the class from where the type was originally defined. This can be done by getting the constant's full namespace via `FileParser` and evaluating that (`::CustomModule::CustomClass`) or evaluating the type in its original binding/context:
+* **Description**: Currently types are evaluated in the binding of LowType, which uses refinements (avoids monkey patching) to implement Array/Hash types with a collection style Array[T]/Hash[T] syntax. We need to evaluate user supplied types like `CustomClass` in the binding of the class from where the type was originally defined. This can be done by getting the constant's full namespace via [Lowkey](https://github.com/low-rb/lowkey) and evaluating that (`::CustomModule::CustomClass`) or evaluating the type in the `binding` of the class that LowType was included in:
 
 > "Ruby constants can be evaluated in another namespace by utilizing module_eval or const_get on the target module, or by passing a binding to eval. To access TargetModule::CONST from a different scope, use TargetModule.const_get(:CONST) or TargetModule::CONST"
 
@@ -203,9 +203,9 @@ Benefits:
 - Simplify debugging (one less step)
 - Shorten stack traces (one less line)
 
-* **Expected Outcome**: Rewrite the method's params to be "untyped". We would likely use eval() to do this, which allows us override the method in memory on class load. We can also mirror the line numbers of the original method by suppling them to eval(). Use `low_methods` available on the class to find metadata on the method params and their types, and/or use `FileParser` to access the original method definition as a string and rewrite this string to be without types.
+* **Expected Outcome**: Rewrite the method's params to be "untyped". This involves redefining the method using `class_eval`, or `eval` if that's the only way we can mirror the line numbers of the original method. We will the `MethodProxy` for the method supplied by [Lowkey](https://github.com/low-rb/lowkey) to get the method params and their types which we will rewrite to be untyped.
 
-* **Skills Required**: Ruby, Ruby's PRISM, Ruby's eval()
+* **Skills Required**: Ruby, Prism, Lowkey, Ruby's eval()
 * **Difficulty**: Medium
 * **Project Size**: Medium (175h)
 * **Mentors**: @maedi
@@ -215,7 +215,7 @@ Benefits:
 
 * **Description**: Ruby Signature files are the standard Ruby way to define the types of your class, via a corresponding file that just contains type definitions. These files are traditionally generated manually or inferred via certain tools to varying degrees of accuracy. Exporting LowType's inline type annotations to RBS sig files will allow LowType to be integrated into the core Ruby ecosystem and be integrated with other type checking tools such as Steep.
 
-What makes this project hard is the familiarity needed with RBS, and the skillset needed to generate sig files using PRISM, from the metadata supplied by LowType.
+What makes this project hard is the familiarity needed with RBS, and the skillset needed to generate sig files using PRISM, from the metadata supplied by LowType/Lowkey. It is however made easier because we have Lowkey, which will be able to [export classes/methods to a file](https://github.com/low-rb/lowkey?tab=readme-ov-file#exports), but the implementation for this hasn't been finished (you could finish it).
 
 * **Expected Outcome**: A very simple command line tool (CLI) that when called generates the mirrored sig versions of our typed files when run. Ruby Gems provide a way to easily install a CLI command for your gem when the gem is installed. Call this command `lowtype`.
 * **Skills Required**: Ruby, RBS, PRISM, CLI
