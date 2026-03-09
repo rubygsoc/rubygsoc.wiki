@@ -146,9 +146,7 @@ Please copy the template below, create a new section under the appropriate categ
 
 ## LowType
 
-LowType provides optional inline type annotations and type checking in Ruby, all without a build step. Simply include LowType in a class and types are checked per environment, or ignored and just treated as type annotations, depending on user configuration.
-
-[LowType GitHub](https://github.com/low-rb/low_type)
+[LowType](https://github.com/low-rb/low_type) is a type checker that looks as if Ruby had native types. It's included per file, requires no build step, and can be turned off per environment (just annotations). The 4 ideas I have for GSoC are to add a couple more types, evaluate types/expressions in multiple bindings, removing "shim" methods completely, and exporting to RBS. It's all metaprogramming (via [lowkey](https://github.com/low-rb/lowkey)) and evaluation of variables at runtime (lowtype). Metaprogramming is fun and it's an artform to hijack behaviour without monkey-patching (globally overriding) existing code.
 
 ### 1. Support boolean and enum types
 
