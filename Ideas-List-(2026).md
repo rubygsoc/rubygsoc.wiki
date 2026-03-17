@@ -185,8 +185,6 @@ Where `arg` is the name of the variable representing the value or argument that 
 
 See [Scope](https://github.com/low-rb/low_type?tab=readme-ov-file#scope) and research "ruby refinements" and "ruby execution context" for more information.
 
-LowType will use Lowkey in the "redefiner" phase to alter each ParamProxy in a MethodProxy to be untyped, and to delete its ReturnProxy if it exists. Then you do "method_proxy.export" to export the modified code, and eval() that code or similar to overwrite existing typed methods. Lowkey is very good at understanding the start_line/end_line and has an array of "lines" just for your particular proxy. So you can easily target the right spot in the source code, but I've only just finished this feature and it needs more work.
-
 * **Expected Outcome**: Use `const_get` and `class_eval` to evaluate user-defined constants in their original binding.
 * **Skills Required**: Ruby, Ruby modules/namespaces, Ruby bindings (execution context)
 * **Difficulty**: Medium
@@ -203,7 +201,7 @@ Benefits:
 - Simplify debugging (one less step)
 - Shorten stack traces (one less line)
 
-* **Expected Outcome**: Rewrite the method's params to be "untyped". This involves redefining the method using `class_eval`, or `eval` if that's the only way we can mirror the line numbers of the original method. We will the `MethodProxy` for the method supplied by [Lowkey](https://github.com/low-rb/lowkey) to get the method params and their types which we will rewrite to be untyped.
+* **Expected Outcome**: Rewrite the method's params to be "untyped". This involves redefining the method using `class_eval`, or `eval` if that's the only way we can mirror the line numbers of the original method. LowType will use [Lowkey](https://github.com/low-rb/lowkey) in the "redefiner" phase to alter each ParamProxy in a MethodProxy to be untyped, and to delete its ReturnProxy if it exists. Then you do "method_proxy.export" to export the modified code, and eval() that code or similar to overwrite existing typed methods. Lowkey is very good at understanding the start_line/end_line and has an array of "lines" just for your particular proxy. So you can easily target the right spot in the source code, but I've only just finished this feature and it needs more work.
 
 * **Skills Required**: Ruby, Prism, Lowkey, Ruby's eval()
 * **Difficulty**: Medium
