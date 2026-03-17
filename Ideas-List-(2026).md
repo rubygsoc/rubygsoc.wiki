@@ -185,6 +185,8 @@ Where `arg` is the name of the variable representing the value or argument that 
 
 See [Scope](https://github.com/low-rb/low_type?tab=readme-ov-file#scope) and research "ruby refinements" and "ruby execution context" for more information.
 
+LowType will use Lowkey in the "redefiner" phase to alter each ParamProxy in a MethodProxy to be untyped, and to delete its ReturnProxy if it exists. Then you do "method_proxy.export" to export the modified code, and eval() that code or similar to overwrite existing typed methods. Lowkey is very good at understanding the start_line/end_line and has an array of "lines" just for your particular proxy. So you can easily target the right spot in the source code, but I've only just finished this feature and it needs more work.
+
 * **Expected Outcome**: Use `const_get` and `class_eval` to evaluate user-defined constants in their original binding.
 * **Skills Required**: Ruby, Ruby modules/namespaces, Ruby bindings (execution context)
 * **Difficulty**: Medium
